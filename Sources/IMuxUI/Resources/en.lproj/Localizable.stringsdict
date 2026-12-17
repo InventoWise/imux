@@ -1,0 +1,518 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@, %lld sessions</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%2$#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%1$@, %2$lld session</string>
+			<key>other</key>
+			<string>%1$@, %2$lld sessions</string>
+		</dict>
+	</dict>
+	<key>%lld commands</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld command</string>
+			<key>other</key>
+			<string>%lld commands</string>
+		</dict>
+	</dict>
+	<key>%lld days</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld day</string>
+			<key>other</key>
+			<string>%lld days</string>
+		</dict>
+	</dict>
+	<key>%lld days ago</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld day ago</string>
+			<key>other</key>
+			<string>%lld days ago</string>
+		</dict>
+	</dict>
+	<key>%lld hours</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld hour</string>
+			<key>other</key>
+			<string>%lld hours</string>
+		</dict>
+	</dict>
+	<key>%lld hours ago</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld hour ago</string>
+			<key>other</key>
+			<string>%lld hours ago</string>
+		</dict>
+	</dict>
+	<key>%lld items</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld item</string>
+			<key>other</key>
+			<string>%lld items</string>
+		</dict>
+	</dict>
+	<key>%lld minutes</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld minute</string>
+			<key>other</key>
+			<string>%lld minutes</string>
+		</dict>
+	</dict>
+	<key>%lld minutes ago</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld minute ago</string>
+			<key>other</key>
+			<string>%lld minutes ago</string>
+		</dict>
+	</dict>
+	<key>%lld months ago</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld month ago</string>
+			<key>other</key>
+			<string>%lld months ago</string>
+		</dict>
+	</dict>
+	<key>%lld open panes still use the old shell hook, so features like click-to-move-cursor aren't active yet.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld open pane still uses the old shell hook, so features like click-to-move-cursor aren't active yet.</string>
+			<key>other</key>
+			<string>%lld open panes still use the old shell hook, so features like click-to-move-cursor aren't active yet.</string>
+		</dict>
+	</dict>
+	<key>%lld panes are running a program and will reload once they return to the prompt.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld pane is running a program and will reload once it returns to the prompt.</string>
+			<key>other</key>
+			<string>%lld panes are running a program and will reload once they return to the prompt.</string>
+		</dict>
+	</dict>
+	<key>%lld results in all commands</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld result in all commands</string>
+			<key>other</key>
+			<string>%lld results in all commands</string>
+		</dict>
+	</dict>
+	<key>%lld running</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld running</string>
+			<key>other</key>
+			<string>%lld running</string>
+		</dict>
+	</dict>
+	<key>%lld sessions can be restored from Auto Backup</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>%lld session can be restored from Auto Backup</string>
+			<key>other</key>
+			<string>%lld sessions can be restored from Auto Backup</string>
+		</dict>
+	</dict>
+	<key>All %lld sessions end immediately, along with every program in them. This cannot be undone, and unsaved work will be lost.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>The %lld session ends immediately, along with every program in it. This cannot be undone, and unsaved work will be lost.</string>
+			<key>other</key>
+			<string>All %lld sessions end immediately, along with every program in them. This cannot be undone, and unsaved work will be lost.</string>
+		</dict>
+	</dict>
+	<key>Detach %lld Other Terminals (Fixes a Shrunken Screen)</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Detach %lld Other Terminal (Fixes a Shrunken Screen)</string>
+			<key>other</key>
+			<string>Detach %lld Other Terminals (Fixes a Shrunken Screen)</string>
+		</dict>
+	</dict>
+	<key>Homebrew didn't finish (exit code %lld). The output is below; you can also run the command in Terminal.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Homebrew didn't finish (exit code %lld). The output is below; you can also run the command in Terminal.</string>
+			<key>other</key>
+			<string>Homebrew didn't finish (exit code %lld). The output is below; you can also run the command in Terminal.</string>
+		</dict>
+	</dict>
+	<key>Its %lld windows stop immediately, along with every program in them. This cannot be undone, and unsaved work will be lost.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Its %lld window stops immediately, along with every program in it. This cannot be undone, and unsaved work will be lost.</string>
+			<key>other</key>
+			<string>Its %lld windows stop immediately, along with every program in them. This cannot be undone, and unsaved work will be lost.</string>
+		</dict>
+	</dict>
+	<key>Open %lld folders in iMux?</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Open %lld folder in iMux?</string>
+			<key>other</key>
+			<string>Open %lld folders in iMux?</string>
+		</dict>
+	</dict>
+	<key>Ran %lld times</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Ran %lld time</string>
+			<key>other</key>
+			<string>Ran %lld times</string>
+		</dict>
+	</dict>
+	<key>Ran %lld times, last at %@</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Ran %lld time, last at %@</string>
+			<key>other</key>
+			<string>Ran %lld times, last at %@</string>
+		</dict>
+	</dict>
+	<key>Reloaded the hook in %lld panes; it takes effect from the next prompt.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Reloaded the hook in %lld pane; it takes effect from the next prompt.</string>
+			<key>other</key>
+			<string>Reloaded the hook in %lld panes; it takes effect from the next prompt.</string>
+		</dict>
+	</dict>
+	<key>Restart the %lld Commands That Were Running…</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Restart the %lld Command That Was Running…</string>
+			<key>other</key>
+			<string>Restart the %lld Commands That Were Running…</string>
+		</dict>
+	</dict>
+	<key>Restore the Last %lld Sessions…</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Restore the Last Session…</string>
+			<key>other</key>
+			<string>Restore the Last %lld Sessions…</string>
+		</dict>
+	</dict>
+	<key>Restored %lld sessions and their commands from the auto backup.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Restored %lld session and its commands from the auto backup.</string>
+			<key>other</key>
+			<string>Restored %lld sessions and their commands from the auto backup.</string>
+		</dict>
+	</dict>
+	<key>Restored %lld sessions from the auto backup.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Restored %lld session from the auto backup.</string>
+			<key>other</key>
+			<string>Restored %lld sessions from the auto backup.</string>
+		</dict>
+	</dict>
+	<key>Restored %lld sessions from the auto backup. The commands that were running can be restarted from the card in the sidebar.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Restored %lld session from the auto backup. The commands that were running can be restarted from the card in the sidebar.</string>
+			<key>other</key>
+			<string>Restored %lld sessions from the auto backup. The commands that were running can be restarted from the card in the sidebar.</string>
+		</dict>
+	</dict>
+	<key>Restored sessions from the auto backup, but %lld windows couldn't be created. See Runbook ▸ Auto Backup.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Restored sessions from the auto backup, but %lld window couldn't be created. See Runbook ▸ Auto Backup.</string>
+			<key>other</key>
+			<string>Restored sessions from the auto backup, but %lld windows couldn't be created. See Runbook ▸ Auto Backup.</string>
+		</dict>
+	</dict>
+	<key>Start All (%lld)</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>Start All (%lld)</string>
+			<key>other</key>
+			<string>Start All (%lld)</string>
+		</dict>
+	</dict>
+	<key>The last upgrade didn't finish (exit code %lld). The output is in the %@ session.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>The last upgrade didn't finish (exit code %lld). The output is in the %@ session.</string>
+			<key>other</key>
+			<string>The last upgrade didn't finish (exit code %lld). The output is in the %@ session.</string>
+		</dict>
+	</dict>
+	<key>tmux upgrade didn't finish (exit code %lld). The output is in the %@ session; close it when you're done.</key>
+	<dict>
+		<key>NSStringLocalizedFormatKey</key>
+		<string>%#@value@</string>
+		<key>value</key>
+		<dict>
+			<key>NSStringFormatSpecTypeKey</key>
+			<string>NSStringPluralRuleType</string>
+			<key>NSStringFormatValueTypeKey</key>
+			<string>lld</string>
+			<key>one</key>
+			<string>tmux upgrade didn't finish (exit code %lld). The output is in the %@ session; close it when you're done.</string>
+			<key>other</key>
+			<string>tmux upgrade didn't finish (exit code %lld). The output is in the %@ session; close it when you're done.</string>
+		</dict>
+	</dict>
+</dict>
+</plist>

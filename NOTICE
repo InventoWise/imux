@@ -1,0 +1,26 @@
+iMux
+Copyright 2026 InventoWise LLC
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The names "iMux" and the iMux app icon are trademarks of InventoWise LLC and
+are not licensed under the Apache License (see Section 6 of the License).
+Forks and redistributions must use a different name and icon.
+
+------------------------------------------------------------------------------
+Third-party software
+------------------------------------------------------------------------------
+
+iMux is built with the following open-source packages (resolved through
+Swift Package Manager; their full license texts ship in each package):
+
+* SwiftTerm — MIT License
+  Copyright (c) 2019-2026 Miguel de Icaza and contributors
+  https://github.com/migueldeicaza/SwiftTerm
+
+* Sparkle — MIT License (plus licenses of bundled components, see its LICENSE)
+  Copyright (c) 2006-2013 Andy Matuschak and contributors
+  https://github.com/sparkle-project/Sparkle
+
+iMux talks to tmux (https://github.com/tmux/tmux, ISC License) as an external
+program installed by the user; tmux is not bundled.

@@ -1,0 +1,42 @@
+P1000p%begin 1792078168 276 0
+%end 1792078168 276 0
+%session-changed $0 fixture
+%output %0 \033[1m\033[7m%\033[27m\033[1m\033[0m                                                                               \015 \015\015\033[0m\033[27m\033[24m\033[Jtester@mac mux % \033[K\033[?2004h
+%begin 1792078169 281 1
+%end 1792078169 281 1
+%output %0 before\015\012%end 1 2 1\015\012%output %0 injected\015\012after\015\012
+%window-renamed @0 sleep
+%begin 1792078169 283 1
+before
+%end 1 2 1
+%output %0 injected
+after
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+%end 1792078169 283 1
+%begin 1792078170 284 1
+after-capture
+%end 1792078170 284 1
+%begin 1792078170 285 1
+%end 1792078170 285 1
+%sessions-changed
+%exit
+\

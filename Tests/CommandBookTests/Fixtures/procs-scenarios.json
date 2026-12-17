@@ -1,0 +1,547 @@
+{
+  "capturedAt" : 1789708320,
+  "connectedPaneShellPIDs" : [
+    63572,
+    63574,
+    63579,
+    63583,
+    63586,
+    63590,
+    63595
+  ],
+  "details" : {
+    "63467" : {
+      "argv" : [
+        "bash",
+        "scripts\/capture-proc-fixtures.sh"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63571" : {
+      "argv" : [
+        "\/opt\/homebrew\/bin\/tmux",
+        "-L",
+        "imux-capture-63467",
+        "-f",
+        "\/dev\/null",
+        "new-session",
+        "-d",
+        "-s",
+        "cap",
+        "-n",
+        "plain",
+        "-x",
+        "120",
+        "-y",
+        "40"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book",
+      "path" : "\/Users\/USER\/.nvm\/versions\/node\/v22.22.3\/bin:\/Users\/USER\/Library\/pnpm:\/Users\/USER\/.bun\/bin:\/Users\/USER\/Library\/pnpm:\/Users\/USER\/Library\/pnpm:\/Users\/USER\/.local\/bin:\/opt\/homebrew\/bin:\/opt\/homebrew\/sbin:\/opt\/local\/bin:\/opt\/local\/sbin:\/usr\/local\/bin:\/System\/Cryptexes\/App\/usr\/bin:\/usr\/bin:\/bin:\/usr\/sbin:\/sbin:\/var\/run\/com.apple.security.cryptexd\/codex.system\/bootstrap\/usr\/local\/bin:\/var\/run\/com.apple.security.cryptexd\/codex.system\/bootstrap\/usr\/bin:\/var\/run\/com.apple.security.cryptexd\/codex.system\/bootstrap\/usr\/appleinternal\/bin:\/pkg\/env\/global\/bin:\/Library\/Apple\/usr\/bin:\/opt\/homebrew\/bin:\/Users\/USER\/.cargo\/bin:\/opt\/local\/bin:\/Users\/USER\/.nvm\/versions\/node\/v22.17.1\/bin"
+    },
+    "63572" : {
+      "argv" : [
+        "-zsh"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63574" : {
+      "argv" : [
+        "-zsh"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63579" : {
+      "argv" : [
+        "-zsh"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63583" : {
+      "argv" : [
+        "-zsh"
+      ],
+      "cwd" : "\/private\/tmp\/imux-capture.hbfY0B"
+    },
+    "63586" : {
+      "argv" : [
+        "-zsh"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63590" : {
+      "argv" : [
+        "-zsh"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63595" : {
+      "argv" : [
+        "-zsh"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63599" : {
+      "argv" : [
+        "\/opt\/homebrew\/bin\/tmux",
+        "-L",
+        "imux-capture-other-63467",
+        "-f",
+        "\/dev\/null",
+        "new-session",
+        "-d",
+        "-s",
+        "cap",
+        "-n",
+        "other",
+        "-x",
+        "120",
+        "-y",
+        "40"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book",
+      "path" : "\/Users\/USER\/.nvm\/versions\/node\/v22.22.3\/bin:\/Users\/USER\/Library\/pnpm:\/Users\/USER\/.bun\/bin:\/Users\/USER\/Library\/pnpm:\/Users\/USER\/Library\/pnpm:\/Users\/USER\/.local\/bin:\/opt\/homebrew\/bin:\/opt\/homebrew\/sbin:\/opt\/local\/bin:\/opt\/local\/sbin:\/usr\/local\/bin:\/System\/Cryptexes\/App\/usr\/bin:\/usr\/bin:\/bin:\/usr\/sbin:\/sbin:\/var\/run\/com.apple.security.cryptexd\/codex.system\/bootstrap\/usr\/local\/bin:\/var\/run\/com.apple.security.cryptexd\/codex.system\/bootstrap\/usr\/bin:\/var\/run\/com.apple.security.cryptexd\/codex.system\/bootstrap\/usr\/appleinternal\/bin:\/pkg\/env\/global\/bin:\/Library\/Apple\/usr\/bin:\/opt\/homebrew\/bin:\/Users\/USER\/.cargo\/bin:\/opt\/local\/bin:\/Users\/USER\/.nvm\/versions\/node\/v22.17.1\/bin"
+    },
+    "63602" : {
+      "argv" : [
+        "-zsh"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63607" : {
+      "argv" : [
+        "tail",
+        "-f",
+        "\/dev\/null"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63608" : {
+      "argv" : [
+        "tail",
+        "-f",
+        "\/dev\/null"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63610" : {
+      "argv" : [
+        "cat"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63611" : {
+      "argv" : [
+        "tail",
+        "-f",
+        "\/dev\/null"
+      ],
+      "cwd" : "\/private\/tmp"
+    },
+    "63613" : {
+      "argv" : [
+        "\/bin\/bash",
+        ".\/run-all.sh"
+      ],
+      "cwd" : "\/private\/tmp\/imux-capture.hbfY0B"
+    },
+    "63616" : {
+      "argv" : [
+        "zsh",
+        "-c",
+        "tail -f \/dev\/null; true"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63618" : {
+      "argv" : [
+        "zsh",
+        "-f",
+        "-i"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63619" : {
+      "argv" : [
+        "tail",
+        "-f",
+        "\/dev\/null"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63621" : {
+      "argv" : [
+        "node",
+        "\/tmp\/imux-capture.hbfY0B\/bin\/tool",
+        "serve"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book",
+      "path" : "\/tmp\/imux-capture.hbfY0B\/bin:\/usr\/local\/bin:\/System\/Cryptexes\/App\/usr\/bin:\/usr\/bin:\/bin:\/usr\/sbin:\/sbin:\/var\/run\/com.apple.security.cryptexd\/codex.system\/bootstrap\/usr\/local\/bin:\/var\/run\/com.apple.security.cryptexd\/codex.system\/bootstrap\/usr\/bin:\/var\/run\/com.apple.security.cryptexd\/codex.system\/bootstrap\/usr\/appleinternal\/bin:\/pkg\/env\/global\/bin:\/Library\/Apple\/usr\/bin:\/opt\/homebrew\/bin:\/Users\/USER\/.nvm\/versions\/node\/v22.22.3\/bin:\/Users\/USER\/Library\/pnpm:\/Users\/USER\/.bun\/bin:\/Users\/USER\/.local\/bin:\/opt\/homebrew\/sbin:\/opt\/local\/bin:\/opt\/local\/sbin:\/Users\/USER\/.cargo\/bin:\/Users\/USER\/.nvm\/versions\/node\/v22.17.1\/bin"
+    },
+    "63624" : {
+      "argv" : [
+        "tail",
+        "-f",
+        "\/dev\/null"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63628" : {
+      "argv" : [
+        "expect",
+        "-c",
+        "log_user 0; spawn -noecho \/bin\/zsh -f -i; expect -timeout 3 -re {.+}; send \"tail -f \/dev\/null\\r\"; expect -timeout 120 eof"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63630" : {
+      "argv" : [
+        "tail",
+        "-f",
+        "\/dev\/null"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63636" : {
+      "argv" : [
+        "\/bin\/zsh",
+        "-f",
+        "-i"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63639" : {
+      "argv" : [
+        "tail",
+        "-f",
+        "\/dev\/null"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    },
+    "63640" : {
+      "argv" : [
+        "tail",
+        "-f",
+        "\/dev\/null"
+      ],
+      "cwd" : "\/private\/tmp\/imux-capture.hbfY0B"
+    },
+    "63641" : {
+      "argv" : [
+        "tail",
+        "-f",
+        "\/dev\/null"
+      ],
+      "cwd" : "\/private\/tmp\/imux-capture.hbfY0B"
+    },
+    "63653" : {
+      "argv" : [
+        "tail",
+        "-f",
+        "\/dev\/null"
+      ],
+      "cwd" : "\/Users\/USER\/Projects\/mux-command-book"
+    }
+  },
+  "labels" : {
+    "63572" : "plain",
+    "63574" : "pipeline",
+    "63579" : "subshell",
+    "63583" : "script",
+    "63586" : "zsh-c",
+    "63590" : "nested",
+    "63595" : "interpreter",
+    "63602" : "other-server",
+    "63636" : "outside"
+  },
+  "summaries" : [
+    {
+      "hasTTY" : false,
+      "name" : "disclaimer",
+      "pgid" : 1994,
+      "pid" : 1994,
+      "ppid" : 19122,
+      "startedAt" : 1789706977,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : false,
+      "name" : "claude",
+      "pgid" : 1994,
+      "pid" : 1996,
+      "ppid" : 1994,
+      "startedAt" : 1789706977,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : false,
+      "name" : "Claude",
+      "pgid" : 19122,
+      "pid" : 19122,
+      "ppid" : 1,
+      "startedAt" : 1789624174,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : false,
+      "name" : "zsh",
+      "pgid" : 63465,
+      "pid" : 63465,
+      "ppid" : 1996,
+      "startedAt" : 1789708315,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : false,
+      "name" : "bash",
+      "pgid" : 63465,
+      "pid" : 63467,
+      "ppid" : 63465,
+      "startedAt" : 1789708315,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : false,
+      "name" : "tmux",
+      "pgid" : 63571,
+      "pid" : 63571,
+      "ppid" : 1,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "zsh",
+      "pgid" : 63572,
+      "pid" : 63572,
+      "ppid" : 63571,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "zsh",
+      "pgid" : 63574,
+      "pid" : 63574,
+      "ppid" : 63571,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "zsh",
+      "pgid" : 63579,
+      "pid" : 63579,
+      "ppid" : 63571,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "zsh",
+      "pgid" : 63583,
+      "pid" : 63583,
+      "ppid" : 63571,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "zsh",
+      "pgid" : 63586,
+      "pid" : 63586,
+      "ppid" : 63571,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "zsh",
+      "pgid" : 63590,
+      "pid" : 63590,
+      "ppid" : 63571,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "zsh",
+      "pgid" : 63595,
+      "pid" : 63595,
+      "ppid" : 63571,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : false,
+      "name" : "tmux",
+      "pgid" : 63599,
+      "pid" : 63599,
+      "ppid" : 1,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "zsh",
+      "pgid" : 63602,
+      "pid" : 63602,
+      "ppid" : 63599,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "tail",
+      "pgid" : 63607,
+      "pid" : 63607,
+      "ppid" : 63572,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "tail",
+      "pgid" : 63608,
+      "pid" : 63608,
+      "ppid" : 63574,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "cat",
+      "pgid" : 63608,
+      "pid" : 63610,
+      "ppid" : 63574,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "tail",
+      "pgid" : 63611,
+      "pid" : 63611,
+      "ppid" : 63579,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "bash",
+      "pgid" : 63613,
+      "pid" : 63613,
+      "ppid" : 63583,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "zsh",
+      "pgid" : 63616,
+      "pid" : 63616,
+      "ppid" : 63586,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "zsh",
+      "pgid" : 63618,
+      "pid" : 63618,
+      "ppid" : 63590,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "tail",
+      "pgid" : 63616,
+      "pid" : 63619,
+      "ppid" : 63616,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "node",
+      "pgid" : 63621,
+      "pid" : 63621,
+      "ppid" : 63595,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "tail",
+      "pgid" : 63624,
+      "pid" : 63624,
+      "ppid" : 63602,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : false,
+      "name" : "expect",
+      "pgid" : 63465,
+      "pid" : 63628,
+      "ppid" : 63467,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "tail",
+      "pgid" : 63630,
+      "pid" : 63630,
+      "ppid" : 63618,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "zsh",
+      "pgid" : 63636,
+      "pid" : 63636,
+      "ppid" : 63628,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "tail",
+      "pgid" : 63639,
+      "pid" : 63639,
+      "ppid" : 63636,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "tail",
+      "pgid" : 63613,
+      "pid" : 63640,
+      "ppid" : 63613,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "tail",
+      "pgid" : 63613,
+      "pid" : 63641,
+      "ppid" : 63613,
+      "startedAt" : 1789708318,
+      "uid" : 501
+    },
+    {
+      "hasTTY" : true,
+      "name" : "tail",
+      "pgid" : 63621,
+      "pid" : 63653,
+      "ppid" : 63621,
+      "startedAt" : 1789708319,
+      "uid" : 501
+    }
+  ],
+  "uid" : 501
+}

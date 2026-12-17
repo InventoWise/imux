@@ -1,0 +1,78 @@
+{
+  "sourceLanguage": "en",
+  "strings": {
+    "%@ couldn't start": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 没能启动"
+          }
+        }
+      },
+      "comment": "Probe failure"
+    },
+    "%@ couldn't start: %@": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ 没能启动：%2$@"
+          }
+        }
+      },
+      "comment": "Probe failure"
+    },
+    "%@ timed out": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ 超时"
+          }
+        }
+      },
+      "comment": "Probe failure"
+    },
+    "The docker command is unavailable": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "docker 命令不可用"
+          }
+        }
+      },
+      "comment": "Probe failure"
+    },
+    "Unrecognized last column": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "尾列格式不认识"
+          }
+        }
+      },
+      "comment": "netstat parse error"
+    },
+    "docker didn't respond (the daemon may not be running)": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "docker 无响应（守护进程可能没起）"
+          }
+        }
+      },
+      "comment": "Probe failure"
+    }
+  },
+  "version": "1.0"
+}

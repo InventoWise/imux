@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iMux — 不用学 tmux 的 tmux</title>
+<meta name="description" content="会话跑在 tmux 里的原生 macOS 终端。关掉、崩溃、升级 App，所有 shell 都还在跑。免费开源。">
+<meta property="og:title" content="iMux — 不用学 tmux 的 tmux">
+<meta property="og:description" content="会话跑在 tmux 里的原生 macOS 终端：关掉 App，shell 照样在跑。">
+<meta property="og:image" content="https://imux.iboto.org/icon.png">
+<meta property="og:url" content="https://imux.iboto.org/zh/">
+<meta name="theme-color" content="#0d0f13">
+<link rel="icon" href="../favicon.png">
+<link rel="alternate" hreflang="en" href="https://imux.iboto.org/">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+
+<header class="wrap nav">
+  <a class="brand" href="./"><img src="../icon.png" alt="">iMux</a>
+  <nav class="nav-links">
+    <a class="hide-sm" href="#how">原理</a>
+    <a class="hide-sm" href="#features">功能</a>
+    <a href="https://github.com/InventoWise/imux">GitHub</a>
+    <a href="../" lang="en">English</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap">
+    <img class="icon" src="../icon.png" alt="iMux 图标">
+    <h1>tmux，<span class="accent">不用学 tmux。</span></h1>
+    <p class="lead">会话跑在 tmux 里的原生 macOS 终端。关掉、崩溃、升级 App 都没关系——回来时每个 shell、每个在跑的程序都还在。</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/InventoWise/imux-releases/releases/latest">下载 macOS 版</a>
+      <a class="btn" href="https://github.com/InventoWise/imux">在 GitHub 上看源码</a>
+    </div>
+    <div class="req">免费开源（Apache 2.0）· macOS 14 及以上 · Apple 芯片与 Intel · 需要 tmux 3.3 及以上</div>
+
+    <div class="window" aria-label="iMux 窗口示意">
+      <div class="side">
+        <div class="lights"><i></i><i></i><i></i></div>
+        <div class="search">搜索会话</div>
+        <div class="group">tester@mac ~</div>
+        <div class="row"><span class="dot idle"></span>scratch</div>
+        <div class="group">app-api</div>
+        <div class="row sel"><span class="dot"></span>api<small>:3000</small></div>
+        <div class="row"><span class="dot idle"></span>worker</div>
+        <div class="group">app-web</div>
+        <div class="row"><span class="dot"></span>web<small>:5173</small></div>
+        <div class="row"><span class="dot fail"></span>tests</div>
+      </div>
+      <div class="term">
+<span class="p">~/Projects/app-api %</span> pnpm dev<br>
+<span class="dim">&gt; tsx watch src/index.ts</span><br>
+<span class="ok">listening on :3000</span><br>
+<br>
+<span class="dim">──── 退出 iMux · 合上电脑 · 两小时后重新打开 ────</span><br>
+<br>
+<span class="dim">[tsx] change in src/routes.ts, restarting…</span><br>
+<span class="ok">listening on :3000</span><br>
+<span class="cursor"></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="how">
+  <div class="wrap">
+    <h2>shell 不再属于某个窗口</h2>
+    <p class="sub">iMux 通过 tmux 的控制模式（<code>tmux -CC</code>）连接。session、window、pane 全归 tmux 管，iMux 只负责把它们画出来。</p>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>什么都不丢</h3><p>退出 iMux、App 崩溃、装更新，开发服务器、SSH 会话、长时间的构建都照常在 tmux 里跑。</p></div>
+      <div class="step"><div class="n">02</div><h3>就是你在用的 tmux</h3><p>在 iMux 里建的会话，在任何终端里 <code>tmux ls</code> 都看得见，反过来也一样。没有私有格式，不绑定。</p></div>
+      <div class="step"><div class="n">03</div><h3>不需要会 tmux</h3><p>不用前缀键，不用 <code>attach</code>。新建、改名、分屏、关闭都用鼠标和你熟悉的快捷键。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <h2>为同时跑很多东西的人做的</h2>
+    <p class="sub">以下功能全部免费。不用注册账号，不收集使用数据——iMux 唯一会联网读取的是更新源。</p>
+    <div class="grid">
+      <div class="card"><h3>按项目分组的会话</h3><p>侧栏按目录给会话分组，边输入边搜索会话名、window 名和目录。</p></div>
+      <div class="card"><h3>端口视图 <kbd>⇧⌘P</kbd></h3><p>本机所有 TCP 监听，以及各归哪个 pane。端口被占了？一键停止或重启占用它的程序。</p></div>
+      <div class="card"><h3>运行手册 <kbd>⇧⌘R</kbd></h3><p>你启动过的命令按项目归好，一键重跑；重启电脑后把上次的会话恢复回来。</p></div>
+      <div class="card"><h3>Shell 集成</h3><p>可选的 zsh / bash 钩子：每条命令的退出码和耗时，失败的在侧栏标出来，命令历史按会话分开。</p></div>
+      <div class="card"><h3>原生渲染</h3><p>SwiftUI + SwiftTerm。⌘ 点击开链接、⌘F 搜索、右键菜单、浅色 / 深色、简体中文与英文。</p></div>
+      <div class="card"><h3>快速启动 <kbd>⇧⌘K</kbd></h3><p>随处启动存好的命令；也可以在 Finder 里右键文件夹，选「在 iMux 中打开」。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <h2>开始使用</h2>
+    <p class="sub">安装包使用 Developer ID 签名并经过 Apple 公证。更新在退出时安装，不会打断正在跑的会话。</p>
+    <div class="install">
+      <div class="card">
+        <h3>安装</h3>
+        <p>从<a href="https://github.com/InventoWise/imux-releases/releases/latest">最新版本</a>下载 <code>.dmg</code>，把 iMux 拖进「应用程序」。iMux 用的是你自己的 tmux：</p>
+<pre>brew install tmux</pre>
+      </div>
+      <div class="card">
+        <h3>从源码构建</h3>
+        <p>Xcode 26 / Swift 6.2。测试与架构见 <a href="https://github.com/InventoWise/imux/blob/main/README.zh-CN.md">README</a>。</p>
+<pre>git clone https://github.com/InventoWise/imux.git
+cd imux &amp;&amp; swift build
+./scripts/run-app.sh</pre>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 InventoWise LLC · Apache License 2.0 · iMux 名称与图标是 InventoWise LLC 的商标</span>
+    <span><a href="https://github.com/InventoWise/imux">GitHub</a> · <a href="https://github.com/InventoWise/imux/issues">反馈问题</a> · <a href="https://github.com/InventoWise/imux/tree/main/docs/release-notes">版本说明</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,461 @@
+    1     0 root             /sbin/launchd
+  341     1 root             /usr/libexec/logd
+  343     1 root             /usr/libexec/UserEventAgent (System)
+  345     1 root             /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/FSEvents.framework/Versions/A/Support/fseventsd
+  346     1 root             /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoted
+  349     1 root             /usr/sbin/systemstats --daemon
+  353     1 root             /usr/libexec/configd
+  355     1 root             /System/Library/CoreServices/powerd.bundle/powerd
+  356     1 root             /usr/libexec/IOMFB_bics_daemon
+  364     1 _corespeechd     /System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd_system
+  366     1 root             /usr/libexec/watchdogd
+  370     1 root             /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds
+  372     1 root             /usr/libexec/kernelmanagerd
+  373     1 root             /usr/libexec/diskarbitrationd
+  377     1 root             /usr/sbin/syslogd
+  379     1 root             /usr/libexec/thermalmonitord
+  380     1 root             /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/contextstored
+  381     1 root             /usr/libexec/opendirectoryd
+  383     1 root             /System/Library/PrivateFrameworks/ApplePushService.framework/apsd
+  384     1 root             /System/Library/CoreServices/launchservicesd
+  385     1 _timed           /usr/libexec/timed
+  386     1 _usbmuxd         /System/Library/PrivateFrameworks/MobileDevice.framework/Versions/A/Resources/usbmuxd -launchd
+  387     1 root             /usr/sbin/securityd -i
+  389     1 _locationd       /usr/libexec/locationd
+  390     1 root             /usr/libexec/nesessionmanager
+  393     1 root             /usr/libexec/dasd
+  394     1 root             /usr/libexec/corerepaird
+  396     1 _distnote        /usr/sbin/distnoted daemon
+  400     1 root             /System/Library/CoreServices/logind
+  401     1 root             /System/Library/PrivateFrameworks/GenerationalStorage.framework/Versions/A/Support/revisiond
+  402     1 root             /usr/sbin/KernelEventAgent
+  406     1 root             /usr/sbin/bluetoothd
+  407     1 root             /usr/sbin/notifyd
+  409     1 root             /usr/libexec/corebrightnessd --launchd
+  410     1 root             /usr/libexec/AirPlayXPCHelper
+  411     1 root             /System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/com.apple.cmio.registerassistantservice
+  414     1 _windowserver    /System/Library/PrivateFrameworks/SkyLight.framework/Resources/WindowServer -daemon
+  416     1 root             /usr/sbin/cfprefsd daemon
+  417     1 tester           /System/Library/CoreServices/loginwindow.app/Contents/MacOS/loginwindow console
+  418     1 root             /usr/libexec/runningboardd
+  419     1 root             /usr/libexec/fskitd
+  421     1 root             /System/Library/CoreServices/coreservicesd
+  422     1 _trustd          /usr/libexec/trustd
+  423     1 _analyticsd      /System/Library/PrivateFrameworks/CoreAnalytics.framework/Support/analyticsd
+  425     1 root             /usr/libexec/lsd runAsRoot
+  426     1 _coreaudiod      /usr/sbin/coreaudiod
+  430     1 root             /usr/libexec/PowerUIAgent
+  433     1 root             /usr/libexec/apfsd
+  434     1 _nsurlsessiond   /usr/libexec/nsurlsessiond --privileged
+  440     1 root             /usr/libexec/eligibilityd
+  447     1 root             /usr/libexec/corercd
+  448     1 _windowserver    /usr/sbin/distnoted agent
+  452     1 _coreaudiod      /usr/sbin/distnoted agent
+  465     1 root             /usr/sbin/distnoted agent
+  491     1 root             /System/Library/ExtensionKit/Extensions/com.apple.fskit.msdos.appex/Contents/MacOS/com.apple.fskit.msdos -LaunchArguments eyJ0eXBlIjoxLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUuZnNraXQubXNkb3MifQ==
+  499     1 root             /usr/libexec/airportd
+  504     1 root             /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/authd.xpc/Contents/MacOS/authd
+  505     1 _mdnsresponder   /usr/sbin/mDNSResponder
+  522     1 root             /usr/libexec/ApplicationFirewall/socketfilterfw
+  525     1 _networkd        /usr/libexec/symptomsd
+  534     1 root             /usr/libexec/syspolicyd
+  535     1 _audiomxd        /usr/libexec/audiomxd
+  536     1 root             /usr/libexec/audioclocksyncd
+  541     1 _appleevents     /System/Library/CoreServices/appleeventsd --server
+  543     1 root             /usr/sbin/filecoordinationd
+  544     1 root             /System/Library/ExtensionKit/Extensions/com.apple.fskit.exfat.appex/Contents/MacOS/com.apple.fskit.exfat -LaunchArguments eyJ0eXBlIjoxLCJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5mc2tpdC5leGZhdCIsImVuaGFuY2VkU2VjdXJpdHkiOmZhbHNlfQ==
+  549     1 _cmiodalassistants /usr/sbin/distnoted agent
+  552     1 root             /usr/sbin/mDNSResponderHelper
+  557     1 root             /System/Library/CoreServices/TimeMachine/backupd
+  559     1 _driverkit       /System/Library/DriverExtensions/com.apple.DriverKit-AppleBCMWLAN.dext/com.apple.DriverKit-AppleBCMWLAN com.apple.bcmwlan 0x100000e15 com.apple.DriverKit-AppleBCMWLAN
+  560     1 _driverkit       /System/Library/DriverExtensions/com.apple.DriverKit-IOUserDockChannelSerial.dext/com.apple.DriverKit-IOUserDockChannelSerial com.apple.IOUserDockChannelSerial 0x100000fbc com.apple.DriverKit-IOUserDockChannelSerial
+  562     1 _driverkit       /System/Library/DriverExtensions/com.apple.AppleUserHIDDrivers.dext/com.apple.AppleUserHIDDrivers com.apple.driverkit.AppleUserHIDDrivers 0x100000fbe com.apple.AppleUserHIDDrivers
+  565     1 _cmiodalassistants /usr/libexec/cameracaptured
+  566     1 _cmiodalassistants /System/Library/Frameworks/CoreMediaIO.framework/Versions/A/Resources/UVCAssistant.systemextension/Contents/MacOS/UVCAssistant
+  570     1 _audiomxd        /usr/sbin/distnoted agent
+  574     1 _locationd       /usr/sbin/distnoted agent
+  585     1 root             /System/Library/CoreServices/Software Update.app/Contents/Resources/suhelperd
+  586     1 root             /usr/libexec/searchpartyd
+  588     1 _softwareupdate  /usr/sbin/distnoted agent
+  599     1 _netbios         /usr/sbin/netbiosd
+  600     1 _mds_stores      /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mds_stores
+  604     1 root             /usr/sbin/BTLEServer
+  605     1 _spotlight       /usr/sbin/distnoted agent
+  613     1 root             /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+  615     1 tester           /usr/sbin/distnoted agent
+  616     1 tester           /usr/sbin/cfprefsd agent
+  619     1 tester           /usr/libexec/UserEventAgent (Aqua)
+  625     1 _applepay        /usr/sbin/distnoted agent
+  628     1 tester           /usr/sbin/universalaccessd launchd -s
+  632     1 tester           /System/Library/CoreServices/WindowManager.app/Contents/MacOS/WindowManager
+  633     1 tester           /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/BiomeAgent
+  634     1 tester           /usr/libexec/lsd
+  639     1 tester           /System/Library/PrivateFrameworks/UserNotificationsCore.framework/Support/usernotificationsd
+  641     1 tester           /System/Library/Frameworks/Accounts.framework/Versions/A/Support/accountsd
+  642     1 tester           /System/Library/PrivateFrameworks/IDS.framework/identityservicesd.app/Contents/MacOS/identityservicesd
+  647     1 tester           /usr/libexec/secd
+  648     1 tester           /usr/libexec/nsurlsessiond
+  649     1 tester           /System/Applications/Utilities/Activity Monitor.app/Contents/MacOS/Activity Monitor
+  650     1 _appleevents     /usr/sbin/distnoted agent
+  652     1 tester           /usr/libexec/trustd --agent
+  653     1 tester           /usr/libexec/rapportd
+  654     1 tester           /usr/sbin/usernoted
+  663     1 tester           /usr/libexec/usbnotificationagent
+  665     1 tester           /System/Library/PrivateFrameworks/MobileDevice.framework/Resources/MobileDeviceUpdater.app/Contents/MacOS/MobileDeviceUpdater
+  667     1 tester           /System/Library/CoreServices/talagentd
+  669     1 tester           /System/Library/CoreServices/lockoutagent
+  677     1 tester           /System/Library/CoreServices/Dock.app/Contents/MacOS/Dock
+  678     1 tester           /System/Library/CoreServices/ControlCenter.app/Contents/MacOS/ControlCenter
+  683     1 tester           /System/Library/CoreServices/SystemUIServer.app/Contents/MacOS/SystemUIServer
+  684     1 tester           /System/Library/CoreServices/Finder.app/Contents/MacOS/Finder
+  685     1 tester           /System/Library/CoreServices/WiFiAgent.app/Contents/MacOS/WiFiAgent
+  688     1 _ctkd            /System/Library/Frameworks/CryptoTokenKit.framework/ctkd -st
+  691     1 tester           /System/Library/CoreServices/AccessibilityUIServer.app/Contents/MacOS/AccessibilityUIServer
+  693     1 root             /usr/libexec/gamepolicyd
+  696     1 tester           /System/Library/CoreServices/WallpaperAgent.app/Contents/MacOS/WallpaperAgent
+  697     1 tester           /System/Library/PrivateFrameworks/ViewBridge.framework/Versions/A/XPCServices/ViewBridgeAuxiliary.xpc/Contents/MacOS/ViewBridgeAuxiliary
+  701     1 tester           /System/Library/Frameworks/ApplicationServices.framework/Frameworks/ATS.framework/Support/fontd
+  704     1 tester           /System/Library/CoreServices/sharedfilelistd
+  707     1 tester           /System/Library/PrivateFrameworks/FileProvider.framework/Support/fileproviderd
+  708     1 tester           /System/Library/PrivateFrameworks/AMPDevices.framework/Versions/A/Support/AMPDeviceDiscoveryAgent --launchd
+  709     1 tester           /usr/libexec/ContinuityCaptureAgent server
+  723     1 tester           /System/Library/ExtensionKit/Extensions/WallpaperAerialsExtension.appex/Contents/MacOS/WallpaperAerialsExtension -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS53YWxscGFwZXIuZXh0ZW5zaW9uLmFlcmlhbHMiLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MX0=
+  726     1 root             /usr/libexec/wifianalyticsd
+  729     1 tester           /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/ATS.framework/Versions/A/Support/fontworker
+  730     1 _oahd            /usr/libexec/rosetta/oahd
+  733     1 tester           /System/Library/PrivateFrameworks/FamilyCircle.framework/Versions/A/Resources/familycircled
+  738     1 _nearbyd         /usr/libexec/nearbyd
+  740     1 tester           /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/corespotlightd
+  745     1 tester           /System/Library/CoreServices/NotificationCenter.app/Contents/MacOS/NotificationCenter
+  748     1 root             /usr/libexec/sysmond
+  750     1 tester           /usr/libexec/sharingd
+  755     1 tester           /System/Library/PrivateFrameworks/IMCore.framework/imagent.app/Contents/MacOS/imagent
+  762     1 tester           /System/Library/PrivateFrameworks/UserActivity.framework/Agents/useractivityd
+  764     1 tester           /System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.extra.xpc/Contents/MacOS/com.apple.dock.extra
+  766     1 tester           /System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.external.extra.arm64.xpc/Contents/MacOS/com.apple.dock.external.extra.arm64
+  780     1 tester           /System/Library/PrivateFrameworks/MediaRemote.framework/Support/mediaremoteagent
+  784     1 tester           /usr/libexec/avconferenced
+  791     1 tester           /System/Library/CoreServices/Spotlight.app/Contents/MacOS/Spotlight
+  793     1 tester           /System/Library/Frameworks/InputMethodKit.framework/Resources/imklaunchagent
+  797     1 tester           /System/Library/Input Methods/PressAndHold.app/Contents/PlugIns/PAH_Extension.appex/Contents/MacOS/PAH_Extension -AppleLanguages ("zh-Hans-US", "en-US")
+  800     1 tester           /System/Library/PrivateFrameworks/CommerceKit.framework/Versions/A/Resources/commerce
+  810     1 tester           /System/Library/PrivateFrameworks/TextInputUIMacHelper.framework/Versions/A/XPCServices/CursorUIViewService.xpc/Contents/MacOS/CursorUIViewService
+  818     1 tester           /System/Library/CoreServices/UniversalControl.app/Contents/MacOS/UniversalControl
+  844     1 tester           /System/Library/PrivateFrameworks/CloudDocs.framework/PlugIns/com.apple.CloudDocs.iCloudDriveFileProvider.appex/Contents/MacOS/com.apple.CloudDocs.iCloudDriveFileProvider -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5DbG91ZERvY3MuaUNsb3VkRHJpdmVGaWxlUHJvdmlkZXIiLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwidHlwZSI6MX0=
+  848     1 _modelmanagerd   /usr/sbin/distnoted agent
+  860     1 tester           /System/Library/PrivateFrameworks/UniversalAccess.framework/Versions/A/Resources/universalAccessAuthWarn.app/Contents/MacOS/universalAccessAuthWarn launchd -s
+  867     1 _accessoryupdater /usr/sbin/distnoted agent
+  871     1 root             /System/Library/Frameworks/OpenGL.framework/Versions/A/Libraries/CVMServer
+  903     1 root             /System/Library/PrivateFrameworks/AmbientDisplay.framework/Versions/A/XPCServices/com.apple.AmbientDisplayAgent.xpc/Contents/MacOS/com.apple.AmbientDisplayAgent
+  920     1 _nsurlsessiond   /usr/sbin/distnoted agent
+  922     1 _gamecontrollerd /usr/sbin/distnoted agent
+  942     1 root             /System/Library/CoreServices/SubmitDiagInfo server-init
+  948     1 _driverkit       /System/Library/DriverExtensions/IOUserBluetoothSerialDriver.dext/IOUserBluetoothSerialDriver com.apple.IOUserBluetoothSerialDriver 0x100001253 com.apple.IOUserBluetoothSerialDriver
+  949     1 _driverkit       /System/Library/DriverExtensions/IOUserBluetoothSerialDriver.dext/IOUserBluetoothSerialDriver com.apple.IOUserBluetoothSerialDriver 0x100001254 com.apple.IOUserBluetoothSerialDriver
+  952     1 tester           /System/Library/PrivateFrameworks/CoreSpeech.framework/corespeechd
+  958     1 tester           /System/Library/Image Capture/Support/icdd
+  964     1 tester           /System/Library/CoreServices/AirPlayUIAgent.app/Contents/MacOS/AirPlayUIAgent --launchd
+  968     1 tester           /System/Library/CoreServices/diagnostics_agent
+  972     1 root             /System/Library/Frameworks/CryptoTokenKit.framework/ctkahp.bundle/Contents/MacOS/ctkahp -d
+  991     1 tester           /System/Library/Frameworks/CryptoTokenKit.framework/ctkahp.bundle/Contents/MacOS/ctkahp
+  998     1 tester           /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdbulkimport -s mdworker-bundle -c MDSImporterBundleFinder -m com.apple.metadata.mdbulkimport
+ 1029     1 _installcoordinationd /usr/sbin/distnoted agent
+ 1038     1 _fpsd            /System/Library/PrivateFrameworks/CoreFP.framework/Versions/A/fairplayd
+ 1079   349 root             /usr/sbin/systemstats --logger-helper /private/var/db/systemstats
+ 2455     1 tester           /usr/libexec/pboard
+ 2464     1 tester           /System/Library/CoreServices/TextInputMenuAgent.app/Contents/MacOS/TextInputMenuAgent
+ 2898     1 root             /System/Library/CoreServices/CrashReporterSupportHelper server-init
+ 2927     1 tester           /System/Library/Frameworks/CoreSpotlight.framework/spotlightknowledged -x
+ 3428     1 tester           /System/Library/PrivateFrameworks/HomeKitDaemon.framework/Support/homed
+ 4224     1 tester           /System/Library/Services/AppleSpell.service/Contents/MacOS/AppleSpell
+ 4255     1 _rmd             /usr/sbin/distnoted agent
+ 4267     1 root             /System/Library/Frameworks/ManagedAppDistribution.framework/Support/managedappdistributiond
+ 7815     1 tester           /System/Cryptexes/App/usr/libexec/PasswordBreachAgent
+ 7823     1 tester           /System/Library/PrivateFrameworks/KerberosHelper/Helpers/DiskUnmountWatcher
+10168     1 tester           /System/Library/Frameworks/ManagedSettings.framework/Versions/A/ManagedSettingsAgent
+13071     1 tester           /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/com.apple.appkit.xpc.openAndSavePanelService.xpc/Contents/MacOS/com.apple.appkit.xpc.openAndSavePanelService
+13161     1 tester           /System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.apple.SafariPlatformSupport.Helper.xpc/Contents/MacOS/com.apple.SafariPlatformSupport.Helper
+13648     1 tester           /usr/bin/ssh-agent -l
+15223     1 tester           /System/Library/CoreServices/audioaccessoryd
+15948     1 tester           /System/Library/PrivateFrameworks/AppleMediaServices.framework/Resources/amsaccountsd
+16509     1 tester           /System/Library/CoreServices/UserNotificationCenter.app/Contents/MacOS/UserNotificationCenter
+18294     1 tester           /System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.apple.SafariPlatformSupport.Helper.xpc/Contents/MacOS/com.apple.SafariPlatformSupport.Helper
+18356     1 tester           /System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.apple.SafariPlatformSupport.Helper.xpc/Contents/MacOS/com.apple.SafariPlatformSupport.Helper
+19088     1 tester           /usr/libexec/linkd
+19095     1 root             /System/Library/Frameworks/Security.framework/Versions/A/XPCServices/com.apple.CodeSigningHelper.xpc/Contents/MacOS/com.apple.CodeSigningHelper
+19256     1 root             /System/Library/PrivateFrameworks/UserFS.framework/userfsd -c -S
+19257     1 root             /System/Library/PrivateFrameworks/UVFSXPCService.framework/Versions/A/XPCServices/UVFSService.xpc/Contents/MacOS/UVFSService
+20175     1 tester           /System/Library/Frameworks/AuthenticationServices.framework/Versions/A/XPCServices/com.apple.AuthenticationServices.Helper.xpc/Contents/MacOS/com.apple.AuthenticationServices.Helper
+20353     1 root             /usr/libexec/mobileassetd
+20816     1 root             /usr/libexec/usermanagerd -t 15
+22705     1 tester           /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+22706     1 tester           /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+23687     1 tester           /System/Library/CoreServices/CoreLocationAgent.app/Contents/MacOS/CoreLocationAgent
+24335     1 tester           /usr/libexec/replayd
+24338     1 tester           /System/Library/PrivateFrameworks/TelephonyUtilities.framework/callservicesd
+24689     1 tester           /usr/libexec/secinitd
+24899     1 _fpsd            /System/Library/PrivateFrameworks/CoreADI.framework/adid
+25011     1 tester           /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+25013     1 tester           /System/Library/PrivateFrameworks/PhotoAnalysis.framework/Versions/A/Support/photoanalysisd
+25017     1 tester           /System/Library/PrivateFrameworks/MediaAnalysis.framework/Versions/A/mediaanalysisd
+25018     1 root             /usr/libexec/sandboxd
+25020     1 tester           /System/Library/Frameworks/Contacts.framework/Support/contactsd
+25022     1 root             /usr/libexec/mobileactivationd
+25090     1 root             /usr/libexec/findmybeaconingd
+25309     1 tester           /System/Library/CoreServices/CoreServicesUIAgent.app/Contents/MacOS/CoreServicesUIAgent
+25390     1 tester           /System/Library/PrivateFrameworks/CoreSuggestions.framework/Versions/A/Support/suggestd
+25394     1 tester           /System/Library/PrivateFrameworks/iCloudDriveCore.framework/Versions/A/Support/bird
+25407     1 root             /System/Library/PrivateFrameworks/CoreSymbolication.framework/coresymbolicationd
+25413     1 tester           /usr/libexec/pkd
+25417     1 tester           /System/Library/PrivateFrameworks/SafariSafeBrowsing.framework/com.apple.Safari.SafeBrowsing.Service
+25425     1 _locationd       /System/Library/PrivateFrameworks/GeoServices.framework/Versions/A/XPCServices/com.apple.geod.xpc/Contents/MacOS/com.apple.geod
+25434     1 tester           /System/Library/PrivateFrameworks/WorkflowKit.framework/XPCServices/ShortcutsViewService.xpc/Contents/MacOS/ShortcutsViewService
+25437     1 root             /usr/libexec/countryd
+25507     1 tester           /System/Library/Frameworks/Translation.framework/translationd
+25535     1 root             /System/Library/CoreServices/osanalyticshelper server-init
+25765     1 tester           /usr/libexec/neagent
+25794     1 tester           /usr/libexec/transparencyd
+25812     1 tester           /System/Library/PrivateFrameworks/CalendarDaemon.framework/Support/calaccessd
+25813     1 tester           /System/Library/PrivateFrameworks/CommunicationTrust.framework/Support/communicationtrustd
+25814     1 tester           /System/Library/PrivateFrameworks/CommunicationsFilter.framework/CMFSyncAgent
+25816     1 tester           /System/Library/PrivateFrameworks/MapsSync.framework/mapssyncd
+25895     1 tester           /System/Library/PrivateFrameworks/SessionCore.framework/Support/liveactivitiesd
+25921     1 tester           /System/Library/PrivateFrameworks/AppPredictionFoundation.framework/Versions/A/XPCServices/AppPredictionIntentsHelperService.xpc/Contents/MacOS/AppPredictionIntentsHelperService
+25928     1 tester           /System/Library/PrivateFrameworks/iCloudDriveService.framework/XPCServices/ContainerMetadataExtractor.xpc/Contents/MacOS/ContainerMetadataExtractor
+25929     1 tester           /System/Library/PrivateFrameworks/VoiceShortcuts.framework/Versions/A/Support/siriactionsd
+25933     1 tester           /System/Library/CoreServices/ReportCrash agent
+25968     1 root             /System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+25969     1 root             /System/Library/PrivateFrameworks/XprotectFramework.framework/Versions/A/XPCServices/XProtectBridgeService.xpc/Contents/MacOS/XProtectBridgeService
+26113     1 tester           /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTDecoderXPCService.xpc/Contents/MacOS/VTDecoderXPCService
+26133     1 root             /usr/libexec/storagekitd
+26160     1 root             /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTDecoderXPCService.xpc/Contents/MacOS/VTDecoderXPCService
+26174     1 tester           /System/Library/PrivateFrameworks/UsageTracking.framework/Versions/A/UsageTrackingAgent
+26176     1 root             /usr/libexec/keybagd -t 15
+26179     1 tester           /System/Library/PrivateFrameworks/CoreRecents.framework/Versions/A/Support/recentsd
+26180     1 tester           /System/Library/PrivateFrameworks/Categories.framework/Versions/A/XPCServices/CategoriesService.xpc/Contents/MacOS/CategoriesService
+26181     1 tester           /System/Library/PrivateFrameworks/ContextKit.framework/Versions/A/XPCServices/ContextService.xpc/Contents/MacOS/ContextService
+26191     1 tester           /usr/libexec/siriknowledged
+26192     1 tester           /System/Library/PrivateFrameworks/IMDPersistence.framework/XPCServices/IMDPersistenceAgent.xpc/Contents/MacOS/IMDPersistenceAgent
+26193     1 tester           /System/Library/Frameworks/Contacts.framework/Support/postersyncd
+26194     1 tester           /System/Library/PrivateFrameworks/CascadeSets.framework/Versions/A/XPCServices/SetStoreUpdateService.xpc/Contents/MacOS/SetStoreUpdateService
+26195     1 root             /usr/libexec/assetsubscriptiond
+26445     1 tester           /usr/libexec/networkserviceproxy
+26934     1 tester           /usr/libexec/keyboardservicesd
+27292     1 tester           /System/Library/PrivateFrameworks/AssistantServices.framework/Versions/A/Support/assistantd
+28222     1 root             /usr/libexec/logd_helper
+29267     1 tester           /System/Library/PrivateFrameworks/DoNotDisturbServer.framework/Support/donotdisturbd
+29365     1 tester           /usr/libexec/dmd
+29366     1 tester           /System/Library/PrivateFrameworks/IntelligenceFlowContextRuntime.framework/Versions/A/intelligencecontextd
+29367     1 tester           /System/Library/PrivateFrameworks/WebPrivacy.framework/webprivacyd
+29371     1 tester           /System/Library/Frameworks/MediaAccessibility.framework/Versions/A/XPCServices/com.apple.accessibility.mediaaccessibilityd.xpc/Contents/MacOS/com.apple.accessibility.mediaaccessibilityd
+29372     1 tester           /System/Library/Frameworks/AudioToolbox.framework/AudioComponentRegistrar
+29374     1 root             /System/Library/PrivateFrameworks/EcosystemAnalytics.framework/Support/ecosystemanalyticsd
+29384     1 root             /System/Library/PrivateFrameworks/Ecosystem.framework/Support/ecosystemd
+29387     1 root             /usr/libexec/smd
+29388     1 root             /System/Library/PrivateFrameworks/BackgroundTaskManagement.framework/Resources/backgroundtaskmanagementd -daemon
+29397     1 tester           /System/Library/Frameworks/StoreKit.framework/Support/storekitagent
+29400     1 tester           /System/Library/CoreServices/pbs
+29403     1 tester           /System/Library/PrivateFrameworks/AppleMediaServicesUI.framework/amsengagementd
+29404     1 tester           /usr/libexec/swcd
+29405     1 tester           /System/Library/PrivateFrameworks/EmailDaemon.framework/Versions/A/maild
+29416     1 tester           /System/Library/PrivateFrameworks/BusinessChatService.framework/businessservicesd
+29417     1 tester           /System/Library/PrivateFrameworks/MessagesBlastDoorSupport.framework/Versions/A/XPCServices/MessagesBlastDoorService.xpc/Contents/MacOS/MessagesBlastDoorService
+29421     1 _gamecontrollerd /usr/libexec/gamecontrollerd
+29422     1 tester           /usr/libexec/gamecontrolleragentd
+29423     1 root             /usr/libexec/diagnosticd
+29425     1 tester           /usr/libexec/feedbackd
+29638     1 root             /usr/libexec/online-auth-agent
+29992     1 tester           /System/Library/Frameworks/AppKit.framework/Versions/C/XPCServices/ThemeWidgetControlViewService.xpc/Contents/MacOS/ThemeWidgetControlViewService
+29995     1 root             /System/Library/PrivateFrameworks/CacheDelete.framework/deleted_helper
+29996     1 root             /usr/libexec/triald_system
+29997     1 _assetcache      /usr/libexec/AssetCache/AssetCache
+29998     1 tester           /System/Library/PrivateFrameworks/GeoServices.framework/geodMachServiceBridge
+29999     1 root             /System/Library/PrivateFrameworks/PackageKit.framework/Resources/system_installd
+30004     1 tester           /usr/libexec/triald
+30005     1 root             /System/Library/PrivateFrameworks/PackageKit.framework/Resources/installd
+30006     1 root             /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd --system
+30007     1 tester           /System/Library/Frameworks/QuickLookThumbnailing.framework/Support/com.apple.quicklook.ThumbnailsAgent
+30054     1 root             /System/Library/PrivateFrameworks/AssetCacheServicesExtensions.framework/XPCServices/AssetCacheTetheratorService.xpc/Contents/MacOS/AssetCacheTetheratorService
+30088     1 tester           /System/Library/PrivateFrameworks/TrialServer.framework/Versions/A/XPCServices/TrialArchivingService.xpc/Contents/MacOS/TrialArchivingService
+30135     1 root             /usr/libexec/ospredictiond
+30141     1 tester           /usr/libexec/proactived
+30206     1 tester           /System/Library/CoreServices/Keychain Circle Notification.app/Contents/MacOS/Keychain Circle Notification
+30225     1 tester           /System/Library/PrivateFrameworks/HearingCore.framework/heard
+30258     1 root             /usr/libexec/coreduetd
+30259     1 _biome           /System/Library/PrivateFrameworks/BiomeStreams.framework/Support/biomed
+30332     1 tester           /System/Library/PrivateFrameworks/IntelligencePlatformCompute.framework/Versions/A/XPCServices/IntelligencePlatformComputeService.xpc/Contents/MacOS/IntelligencePlatformComputeService
+30339     1 tester           /System/Library/PrivateFrameworks/CacheDelete.framework/deleted
+30341     1 root             /System/Library/CoreServices/TimeMachine/backupd-helper -launchd
+30815     1 tester           /System/Library/PrivateFrameworks/Synapse.framework/Support/contentlinkingd
+30818     1 tester           /System/Library/CoreServices/TextInputSwitcher.app/Contents/MacOS/TextInputSwitcher
+30820     1 tester           /System/Cryptexes/App/usr/libexec/AuthenticationServicesAgent
+30826     1 tester           /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/HIServices.framework/Versions/A/XPCServices/com.apple.hiservices-xpcservice.xpc/Contents/MacOS/com.apple.hiservices-xpcservice
+31019     1 root             /usr/libexec/containermanagerd_system --runmode=privileged --user-container-mode=current --bundle-container-mode=global --bundle-container-owner=_appinstalld --system-container-mode=none
+31055     1 root             /System/Library/PrivateFrameworks/CoreAccessories.framework/Support/accessoryd
+31290     1 tester           /System/Library/Frameworks/CoreSpotlight.framework/spotlightknowledged -u
+31504     1 tester           /System/Library/CoreServices/iconservicesagent
+31505     1 _iconservices    /System/Library/CoreServices/iconservicesd
+31633     1 root             /usr/libexec/amfid
+31859     1 tester           /System/Library/PrivateFrameworks/PhotoLibraryServices.framework/Versions/A/Support/photolibraryd
+31874     1 tester           /System/Library/CoreServices/ScopedBookmarkAgent
+31875     1 tester           /System/Library/Frameworks/NetFS.framework/Versions/A/XPCServices/PlugInLibraryService.xpc/Contents/MacOS/PlugInLibraryService
+33467     1 tester           /System/Library/PrivateFrameworks/SafariPlatformSupport.framework/Versions/A/XPCServices/com.apple.SafariPlatformSupport.Helper.xpc/Contents/MacOS/com.apple.SafariPlatformSupport.Helper
+33556     1 tester           /System/Library/PrivateFrameworks/AXAssetLoader.framework/Support/axassetsd
+33618     1 tester           /System/Library/PrivateFrameworks/TextToSpeech.framework/PlugIns/SiriAUSP.appex/Contents/MacOS/SiriAUSP -AppleLanguages ("zh-Hans-US", "en-US")
+33619     1 tester           /System/Library/PrivateFrameworks/MacinTalk.framework/Versions/A/PlugIns/MacinTalkAUSP.appex/Contents/MacOS/MacinTalkAUSP -AppleLanguages ("zh-Hans-US", "en-US")
+33620     1 tester           /System/Library/PrivateFrameworks/MacinTalk.framework/Versions/A/PlugIns/WardaSynthesizer.appex/Contents/MacOS/WardaSynthesizer -AppleLanguages ("zh-Hans-US", "en-US")
+33624     1 tester           /System/Library/PrivateFrameworks/TextToSpeechKonaSupport.framework/Versions/A/PlugIns/KonaSynthesizer.appex/Contents/MacOS/KonaSynthesizer -AppleLanguages ("zh-Hans-US", "en-US")
+33625     1 tester           /System/Library/PrivateFrameworks/TextToSpeechMauiSupport.framework/Versions/A/PlugIns/MauiAUSP.appex/Contents/MacOS/MauiAUSP -AppleLanguages ("zh-Hans-US", "en-US")
+33786     1 tester           /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Support/appstoreagent
+33787     1 tester           /System/Library/PrivateFrameworks/IntelligencePlatformCore.framework/Versions/A/intelligenceplatformd
+33789     1 _installcoordinationd /System/Library/PrivateFrameworks/InstallCoordination.framework/Support/installcoordinationd
+33790     1 root             /System/Library/PrivateFrameworks/AppStoreDaemon.framework/Versions/A/XPCServices/com.apple.AppStoreDaemon.StorePrivilegedODRService.xpc/Contents/MacOS/com.apple.AppStoreDaemon.StorePrivilegedODRService
+33791     1 tester           /usr/libexec/findmylocateagent
+33792     1 tester           /usr/libexec/promotedcontentd
+33793     1 _fpsd            /usr/libexec/fairplaydeviceidentityd
+33907     1 root             /System/Library/Frameworks/GSS.framework/Helpers/GSSCred
+33908     1 tester           /System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSOAgent.app/Contents/MacOS/AppSSOAgent
+33957     1 root             /System/Library/PrivateFrameworks/AppSSO.framework/Support/AppSSODaemon
+34003     1 root             /System/Library/Frameworks/ApplicationServices.framework/Versions/A/Frameworks/HIServices.framework/Versions/A/XPCServices/com.apple.hiservices-xpcservice.xpc/Contents/MacOS/com.apple.hiservices-xpcservice
+34776     1 tester           /System/Library/PrivateFrameworks/CloudKitDaemon.framework/Support/cloudd
+34984     1 tester           /System/Library/PrivateFrameworks/CoreDuetContext.framework/Resources/ContextStoreAgent
+35064     1 tester           /System/Library/CoreServices/UIKitSystem.app/Contents/MacOS/UIKitSystem system_app_start
+39046     1 tester           /System/Library/CoreServices/Dock.app/Contents/XPCServices/com.apple.dock.external.extra.arm64.xpc/Contents/MacOS/com.apple.dock.external.extra.arm64
+39219     1 tester           /System/Library/Frameworks/LocalAuthentication.framework/Support/coreauthd
+39612     1 tester           /usr/libexec/containermanagerd --runmode=agent --user-container-mode=current --bundle-container-mode=proxy --system-container-mode=none
+41024     1 tester           /System/Library/PrivateFrameworks/ChronoCore.framework/Support/chronod
+41031     1 tester           /System/Applications/Weather.app/Contents/PlugIns/WeatherWidget.appex/Contents/MacOS/WeatherWidget -LaunchArguments eyJ0eXBlIjoxLCJlbmhhbmNlZFNlY3VyaXR5IjpmYWxzZSwic2VydmljZU5hbWUiOiJjb20uYXBwbGUud2VhdGhlci53aWRnZXQifQ==
+41032     1 tester           /System/Applications/Calendar.app/Contents/PlugIns/CalendarWidgetExtension.appex/Contents/MacOS/CalendarWidgetExtension -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5pQ2FsLkNhbGVuZGFyV2lkZ2V0RXh0ZW5zaW9uIiwiZW5oYW5jZWRTZWN1cml0eSI6ZmFsc2UsInR5cGUiOjF9
+41033     1 tester           /System/Applications/Photos.app/Contents/PlugIns/PhotosReliveWidget.appex/Contents/MacOS/PhotosReliveWidget -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5QaG90b3MuUGhvdG9zUmVsaXZlV2lkZ2V0IiwiZW5oYW5jZWRTZWN1cml0eSI6ZmFsc2UsInR5cGUiOjF9
+41042     1 tester           /System/Applications/Home.app/Contents/PlugIns/HomeEnergyWidgetsExtension.appex/Contents/MacOS/HomeEnergyWidgetsExtension -LaunchArguments eyJzZXJ2aWNlTmFtZSI6ImNvbS5hcHBsZS5Ib21lLkhvbWVFbmVyZ3lXaWRnZXRzIiwiZW5oYW5jZWRTZWN1cml0eSI6ZmFsc2UsInR5cGUiOjF9
+41277     1 tester           /usr/libexec/duetexpertd
+41369     1 tester           /usr/sbin/BTLEServerAgent
+41808     1 root             /usr/libexec/wifip2pd
+42632     1 root             /usr/libexec/nehelper
+43579     1 tester           /Library/Apple/System/Library/PrivateFrameworks/RemotePairing.framework/Versions/A/XPCServices/remotepairingd.xpc/Contents/MacOS/remotepairingd
+43601     1 tester           /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdwrite
+43635     1 _diskimagesiod   /usr/libexec/diskimagesiod
+45757     1 tester           /usr/libexec/mlhostd
+45960     1 root             /usr/libexec/findmydeviced
+45961     1 tester           /usr/libexec/findmydevice-user-agent
+45962     1 root             /usr/libexec/biometrickitd --launchd
+45963     1 root             /System/Library/PrivateFrameworks/FindMyDevice.framework/XPCServices/FindMyDeviceSharedConfigurationXPCService.xpc/Contents/MacOS/FindMyDeviceSharedConfigurationXPCService
+45964     1 _applepay        /usr/libexec/nfcd
+45966     1 _applepay        /System/Library/PrivateFrameworks/NearFieldPrivateServices.framework/Versions/A/XPCServices/NFStorageServer.xpc/Contents/MacOS/NFStorageServer
+45972     1 root             /System/Library/PrivateFrameworks/AuthKit.framework/Versions/A/Support/akd
+48489     1 root             /usr/libexec/taskgated
+49060     1 _captiveagent    /usr/libexec/captiveagent
+49142     1 _fpsd            /usr/sbin/distnoted agent
+51353     1 tester           /System/Library/PrivateFrameworks/AuthKit.framework/Versions/A/Support/akd
+51660     1 root             /usr/libexec/wifivelocityd
+53618     1 tester           /System/Library/PrivateFrameworks/iCloudNotification.framework/iCloudNotificationAgent
+53628     1 tester           /usr/libexec/appleaccountd
+53898     1 tester           /System/Library/PrivateFrameworks/AMPLibrary.framework/Versions/A/Support/AMPArtworkAgent --launchd
+55176     1 tester           /System/Library/PrivateFrameworks/DeviceCheckInternal.framework/devicecheckd
+57195     1 tester           /System/Library/PrivateFrameworks/TCC.framework/Support/tccd
+57499     1 root             /usr/libexec/rtcreportingd
+57933     1 tester           /System/Applications/Messages.app/Contents/MacOS/Messages
+58016     1 tester           /System/Library/PrivateFrameworks/CloudTelemetry.framework/Versions/A/XPCServices/CloudTelemetryService.xpc/Contents/MacOS/CloudTelemetryService
+59243     1 tester           /System/Library/Frameworks/CryptoTokenKit.framework/ctkd -tw
+59244     1 root             /usr/libexec/audioanalyticsd
+59250     1 tester           /System/Library/PrivateFrameworks/AssetCacheServices.framework/Versions/A/XPCServices/AssetCacheLocatorService.xpc/Contents/MacOS/AssetCacheLocatorService -a
+61079     1 tester           /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+61082     1 tester           /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+61371     1 tester           /System/Library/PrivateFrameworks/AMPLibrary.framework/Versions/A/Support/AMPLibraryAgent --launchd
+61825     1 root             /usr/libexec/taskgated-helper
+62259     1 tester           /System/Library/PrivateFrameworks/IMTransferServices.framework/IMTransferAgent.app/Contents/MacOS/IMTransferAgent
+62450     1 root             /usr/sbin/systemsoundserverd
+62451     1 root             /System/Library/Frameworks/AudioToolbox.framework/AudioComponentRegistrar -daemon
+62452     1 root             /System/Library/Frameworks/AudioToolbox.framework/XPCServices/com.apple.audio.SandboxHelper.xpc/Contents/MacOS/com.apple.audio.SandboxHelper
+62555     1 tester           /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+62556     1 tester           /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+62557     1 tester           /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+62558     1 tester           /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+62559     1 tester           /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+62560     1 tester           /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+62561 12338 tester           /bin/zsh -c source /Users/tester/.claude/shell-snapshots/snapshot-zsh-1786810165385-qwsn16.sh 2>/dev/null || true && setopt NO_EXTENDED_GLOB NO_BARE_GLOB_QUAL 2>/dev/null || true && { \builtin unalias -- 'unsetenv'; \builtin unset -f -- 'unsetenv'; } >/dev/null 2>&1 || true && eval 'bash scripts/capture-port-fixtures.sh' < /dev/null && pwd -P >| /tmp/claude-1e02-cwd
+62570     1 tester           /System/Library/Frameworks/CoreServices.framework/Versions/A/Frameworks/Metadata.framework/Versions/A/Support/mdworker_shared -s mdworker -c MDSImporterWorker -m com.apple.mdworker.shared
+62675     1 tester           /System/Applications/Utilities/Terminal.app/Contents/MacOS/Terminal
+65347     1 tester           /System/Library/Frameworks/CoreTelephony.framework/Support/CommCenter -L
+65420     1 tester           /System/Library/PrivateFrameworks/SyncedDefaults.framework/Support/syncdefaultsd
+67843     1 tester           /System/Library/Frameworks/VideoToolbox.framework/Versions/A/XPCServices/VTEncoderXPCService.xpc/Contents/MacOS/VTEncoderXPCService
+69414     1 tester           /System/Library/CoreServices/Setup Assistant.app/Contents/Resources/mbuseragent
+69806     1 tester           /System/Library/PrivateFrameworks/StatusKit.framework/StatusKitAgent
+73801     1 tester           /System/Library/Frameworks/Virtualization.framework/Versions/A/XPCServices/com.apple.Virtualization.VirtualMachine.xpc/Contents/MacOS/com.apple.Virtualization.VirtualMachine
+74215     1 tester           /System/Library/PrivateFrameworks/IMDPersistence.framework/IMAutomaticHistoryDeletionAgent.app/Contents/MacOS/IMAutomaticHistoryDeletionAgent
+74381     1 _neuralengine    /usr/sbin/distnoted agent
+75069     1 tester           /System/Library/PrivateFrameworks/People.framework/peopled
+75070     1 tester           /System/Library/PrivateFrameworks/SiriInference.framework/Versions/A/siriinferenced
+75428     1 tester           /System/Library/Frameworks/ManagedAppDistribution.framework/Support/managedappdistributionagent
+77023     1 root             /System/Library/PrivateFrameworks/TCC.framework/Support/tccd system
+77643     1 tester           /usr/libexec/searchpartyuseragent
+78948     1 tester           /usr/libexec/knowledge-agent
+79373     1 tester           /System/Applications/Calendar.app/Contents/MacOS/Calendar
+79884     1 root             /usr/sbin/WirelessRadioManagerd
+81926     1 tester           /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.GPU.xpc/Contents/MacOS/com.apple.WebKit.GPU
+81927     1 tester           /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.Networking.xpc/Contents/MacOS/com.apple.WebKit.Networking
+81928     1 tester           /System/Library/Frameworks/WebKit.framework/Versions/A/XPCServices/com.apple.WebKit.WebContent.xpc/Contents/MacOS/com.apple.WebKit.WebContent
+81931     1 tester           /System/Library/Frameworks/ImageCaptureCore.framework/Versions/A/XPCServices/mscamerad-xpc.xpc/Contents/MacOS/mscamerad-xpc
+81932     1 tester           /usr/libexec/ptpcamerad
+82706     1 tester           /usr/libexec/routined LAUNCHED_BY_LAUNCHD
+82707     1 root             /System/Library/PrivateFrameworks/SystemStatusServer.framework/Support/systemstatusd
+83033     1 root             /usr/libexec/usbpowerd
+83475     1 tester           /usr/libexec/SidecarRelay
+84271     1 tester           /System/Library/PrivateFrameworks/PassKitCore.framework/passd
+86723     1 root             /usr/libexec/PerfPowerServices
+89182     1 tester           /System/Library/PrivateFrameworks/ScreenTimeCore.framework/Versions/A/ScreenTimeAgent
+92048 91978 tester           /usr/libexec/CoreSimulatorBridge
+93025 91978 tester           /System/Library/Frameworks/StoreKit.framework/Support/storekitd
+98994     1 root             /usr/libexec/securityd_system
+  360     1 root             /usr/libexec/remoted
+ 1106   815 tester           /bin/zsh -l -i
+ 1107   815 tester           /bin/zsh -l -i
+ 1109   815 tester           /bin/zsh -l -i
+ 1108   815 tester           /bin/zsh -l -i
+ 1110   815 tester           /bin/zsh -l -i
+23620   815 tester           /bin/zsh -l -i
+23622   815 tester           /bin/zsh -l -i
+23627   815 tester           /bin/zsh -l -i
+23632   815 tester           /bin/zsh -l -i
+25363 25362 tester           -zsh
+38802 38801 tester           -zsh
+48096 38801 tester           -zsh
+66743 66742 tester           -zsh
+21223 20598 tester           /bin/zsh -il
+67350 38801 tester           -zsh
+67568 67567 tester           -zsh
+68844 68843 tester           -zsh
+70160 70159 tester           -zsh
+75825 75823 tester           -zsh
+80099 38801 tester           -zsh
+82188 38801 tester           -zsh
+ 5531  5530 tester           -zsh
+ 6344 38801 tester           -zsh
+ 7057   815 tester           /bin/zsh -l -i
+ 7059   815 tester           /bin/zsh -l -i
+ 7888   815 tester           /bin/zsh -l -i
+ 7892   815 tester           /bin/zsh -l -i
+ 7899   815 tester           /bin/zsh -l -i
+39829 39825 tester           -zsh
+29581 67563 tester           /bin/zsh -l
+39834 39825 tester           -zsh
+39854 39825 tester           -zsh
+44324 67563 tester           /bin/zsh -l
+12909 67563 tester           /bin/zsh -l
+31499 67563 tester           /bin/zsh -l
+94273 67563 tester           /bin/zsh -l
+83695 38801 tester           -zsh
+26738 67563 tester           /bin/zsh -l
+92369 92368 tester           -zsh
+93176 67563 tester           /bin/zsh -l
+23410 67563 tester           /bin/zsh -l
+29383 67563 tester           /bin/zsh -l
+84916 84913 tester           -zsh
+ 6427 67563 tester           /bin/zsh -l
+42226 67563 tester           /bin/zsh -l
+92374 92368 tester           -zsh
+62652 67563 tester           /bin/zsh -l
+66135 67563 tester           /bin/zsh -l
+59153 67563 tester           /bin/zsh -l
+12350 67563 tester           /bin/zsh -l
+60324 67563 tester           /bin/zsh -l

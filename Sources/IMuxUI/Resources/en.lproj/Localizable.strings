@@ -1,0 +1,1294 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ (existing session)</key>
+	<string>%@ (existing session)</string>
+	<key>%@ (not you; ending it needs sudo)</key>
+	<string>%@ (not you; ending it needs sudo)</string>
+	<key>%@ (will be created)</key>
+	<string>%@ (will be created)</string>
+	<key>%@ did not stop within 5 seconds, so it was not rerun. Click again, or handle it in the pane.</key>
+	<string>%@ did not stop within 5 seconds, so it was not rerun. Click again, or handle it in the pane.</string>
+	<key>%@ did not stop within 5 seconds. Click again to send another Ctrl-C, or handle it in the pane.</key>
+	<string>%@ did not stop within 5 seconds. Click again to send another Ctrl-C, or handle it in the pane.</string>
+	<key>%@ did not stop. Click Reclaim again to send another Ctrl-C, or end it in the terminal.</key>
+	<string>%@ did not stop. Click Reclaim again to send another Ctrl-C, or end it in the terminal.</string>
+	<key>%@ didn't stop</key>
+	<string>%@ didn't stop</string>
+	<key>%@ exited, %@</key>
+	<string>%@ exited, %@</string>
+	<key>%@ failed</key>
+	<string>%@ failed</string>
+	<key>%@ failed: %@</key>
+	<string>%@ failed: %@</string>
+	<key>%@ failed: the connection to tmux may be lost</key>
+	<string>%@ failed: the connection to tmux may be lost</string>
+	<key>%@ is running here and will be stopped first</key>
+	<string>%@ is running here and will be stopped first</string>
+	<key>%@ is running here. Quit it to run a script</key>
+	<string>%@ is running here. Quit it to run a script</string>
+	<key>%@ is running in it and will be stopped.</key>
+	<string>%@ is running in it and will be stopped.</string>
+	<key>%@ is running in the foreground, so nothing was sent</key>
+	<string>%@ is running in the foreground, so nothing was sent</string>
+	<key>%@ is running in the foreground; choosing a command only copies it.</key>
+	<string>%@ is running in the foreground; choosing a command only copies it.</string>
+	<key>%@ lines</key>
+	<string>%@ lines</string>
+	<key>%@ more…</key>
+	<string>%@ more…</string>
+	<key>%@ printed an error, %@</key>
+	<string>%@ printed an error, %@</string>
+	<key>%@ · running for %@</key>
+	<string>%@ · running for %@</string>
+	<key>%@ · window %lld · %@</key>
+	<string>%@ · window %lld · %@</string>
+	<key>%@, copied</key>
+	<string>%@, copied</string>
+	<key>%@. This command is hidden (%@); remove the rule under Not Collected in the command panel.</key>
+	<string>%@. This command is hidden (%@); remove the rule under Not Collected in the command panel.</string>
+	<key>%@: %@ → %@ (grows again as it runs)</key>
+	<string>%@: %@ → %@ (grows again as it runs)</string>
+	<key>%lld h %lld min</key>
+	<string>%lld h %lld min</string>
+	<key>%lld hidden</key>
+	<string>%lld hidden</string>
+	<key>%lld listening</key>
+	<string>%lld listening</string>
+	<key>%lld min %lld s</key>
+	<string>%lld min %lld s</string>
+	<key>%lld not collected</key>
+	<string>%lld not collected</string>
+	<key>%lld sessions have new output</key>
+	<string>%lld sessions have new output</string>
+	<key>%lld/%lld running</key>
+	<string>%lld/%lld running</string>
+	<key>(This command is no longer in the command book)</key>
+	<string>(This command is no longer in the command book)</string>
+	<key>, </key>
+	<string>, </string>
+	<key>A new session for each command</key>
+	<string>A new session for each command</string>
+	<key>A pane is reporting exit codes.</key>
+	<string>A pane is reporting exit codes.</string>
+	<key>A project keeps commands you start together, like a server, its tunnel and its worker, so you can start them all at once.</key>
+	<string>A project keeps commands you start together, like a server, its tunnel and its worker, so you can start them all at once.</string>
+	<key>A tmux-based terminal for macOS. tmux is the source of truth for sessions.</key>
+	<string>A tmux-based terminal for macOS. tmux is the source of truth for sessions.</string>
+	<key>AI assistant</key>
+	<string>AI assistant</string>
+	<key>About iMux</key>
+	<string>About iMux</string>
+	<key>Active</key>
+	<string>Active</string>
+	<key>Add</key>
+	<string>Add</string>
+	<key>Add Command</key>
+	<string>Add Command</string>
+	<key>Add Command…</key>
+	<string>Add Command…</string>
+	<key>Add Manually…</key>
+	<string>Add Manually…</string>
+	<key>Add to Project</key>
+	<string>Add to Project</string>
+	<key>Add “%@” as a Command…</key>
+	<string>Add “%@” as a Command…</string>
+	<key>Added to project “%@”</key>
+	<string>Added to project “%@”</string>
+	<key>Adds a faint red background to lines that start with ERROR, FATAL, Error:, panic: or Traceback. Text colors stay as the program printed them. It can also mark error-looking lines in files you print.</key>
+	<string>Adds a faint red background to lines that start with ERROR, FATAL, Error:, panic: or Traceback. Text colors stay as the program printed them. It can also mark error-looking lines in files you print.</string>
+	<key>After updating, the hook reloads in open panes; panes running a program reload once they return to the prompt. Unsent input in idle panes is cleared.</key>
+	<string>After updating, the hook reloads in open panes; panes running a program reload once they return to the prompt. Unsent input in idle panes is cleared.</string>
+	<key>After you confirm once, future hook updates and reloads happen automatically when iMux starts, without asking.</key>
+	<string>After you confirm once, future hook updates and reloads happen automatically when iMux starts, without asking.</string>
+	<key>Afterwards iMux rebuilds the sessions from the auto backup and restarts the commands the Runbook knows about.</key>
+	<string>Afterwards iMux rebuilds the sessions from the auto backup and restarts the commands the Runbook knows about.</string>
+	<key>All</key>
+	<string>All</string>
+	<key>All running</key>
+	<string>All running</string>
+	<key>All sessions in the auto backup are open</key>
+	<string>All sessions in the auto backup are open</string>
+	<key>Already running</key>
+	<string>Already running</string>
+	<key>Also available in System Settings › General › Language &amp; Region › Applications.</key>
+	<string>Also available in System Settings › General › Language &amp; Region › Applications.</string>
+	<key>Another iMux is using the command book; read-only here.</key>
+	<string>Another iMux is using the command book; read-only here.</string>
+	<key>Another tmux client is attached to this session. The window size is shared, so iMux leaves it alone rather than shrink the other terminal.</key>
+	<string>Another tmux client is attached to this session. The window size is shared, so iMux leaves it alone rather than shrink the other terminal.</string>
+	<key>Appearance</key>
+	<string>Appearance</string>
+	<key>Applied</key>
+	<string>Applied</string>
+	<key>Applies to Open Panes Too</key>
+	<string>Applies to Open Panes Too</string>
+	<key>Apply Now</key>
+	<string>Apply Now</string>
+	<key>Apply the New Hook</key>
+	<string>Apply the New Hook</string>
+	<key>Applying…</key>
+	<string>Applying…</string>
+	<key>Asked to switch to %@ (if keyboard focus didn't follow, click the terminal)</key>
+	<string>Asked to switch to %@ (if keyboard focus didn't follow, click the terminal)</string>
+	<key>Automatic from Now On</key>
+	<string>Automatic from Now On</string>
+	<key>Automatically check for updates</key>
+	<string>Automatically check for updates</string>
+	<key>Back</key>
+	<string>Back</string>
+	<key>Back to Terminal</key>
+	<string>Back to Terminal</string>
+	<key>Back to Terminal (Esc)</key>
+	<string>Back to Terminal (Esc)</string>
+	<key>Back to session “%@”</key>
+	<string>Back to session “%@”</string>
+	<key>Bell</key>
+	<string>Bell</string>
+	<key>Benefit</key>
+	<string>Benefit</string>
+	<key>Better Terminal Input</key>
+	<string>Better Terminal Input</string>
+	<key>Bold Input</key>
+	<string>Bold Input</string>
+	<key>Can't read this folder</key>
+	<string>Can't read this folder</string>
+	<key>Cancel</key>
+	<string>Cancel</string>
+	<key>Check Again</key>
+	<string>Check Again</string>
+	<key>Check failed</key>
+	<string>Check failed</string>
+	<key>Check failed: %@</key>
+	<string>Check failed: %@</string>
+	<key>Check failed; status unknown</key>
+	<string>Check failed; status unknown</string>
+	<key>Check for Updates</key>
+	<string>Check for Updates</string>
+	<key>Check for iMux Updates…</key>
+	<string>Check for iMux Updates…</string>
+	<key>Checked, nothing found</key>
+	<string>Checked, nothing found</string>
+	<key>Checking for a new version of iMux…</key>
+	<string>Checking for a new version of iMux…</string>
+	<key>Checking who listens on %@…</key>
+	<string>Checking who listens on %@…</string>
+	<key>Checking…</key>
+	<string>Checking…</string>
+	<key>Checks once a day.</key>
+	<string>Checks once a day.</string>
+	<key>Choose…</key>
+	<string>Choose…</string>
+	<key>Clear Auto Backup</key>
+	<string>Clear Auto Backup</string>
+	<key>Clear filter</key>
+	<string>Clear filter</string>
+	<key>Cleared the auto backup. Open sessions keep being backed up. %@</key>
+	<string>Cleared the auto backup. Open sessions keep being backed up. %@</string>
+	<key>Click Install tmux and iMux installs it with Homebrew, then connects. Or run this in Terminal:</key>
+	<string>Click Install tmux and iMux installs it with Homebrew, then connects. Or run this in Terminal:</string>
+	<key>Click Install tmux to install a current version with Homebrew. Or run this in Terminal:</key>
+	<string>Click Install tmux to install a current version with Homebrew. Or run this in Terminal:</string>
+	<key>Click Upgrade tmux and iMux upgrades it with Homebrew, then connects. Or run this in Terminal:</key>
+	<string>Click Upgrade tmux and iMux upgrades it with Homebrew, then connects. Or run this in Terminal:</string>
+	<key>Click again to reverse the order</key>
+	<string>Click again to reverse the order</string>
+	<key>Click in the command you are editing to move the cursor before that character, without stepping with the arrow keys.</key>
+	<string>Click in the command you are editing to move the cursor before that character, without stepping with the arrow keys.</string>
+	<key>Click to Move the Cursor</key>
+	<string>Click to Move the Cursor</string>
+	<key>Click to copy</key>
+	<string>Click to copy</string>
+	<key>Close (Esc)</key>
+	<string>Close (Esc)</string>
+	<key>Close File Browser</key>
+	<string>Close File Browser</string>
+	<key>Close Settings (Esc)</key>
+	<string>Close Settings (Esc)</string>
+	<key>Close Tunnel (Ctrl-C)</key>
+	<string>Close Tunnel (Ctrl-C)</string>
+	<key>Close Window</key>
+	<string>Close Window</string>
+	<key>Close Window…</key>
+	<string>Close Window…</string>
+	<key>Close window “%@”?</key>
+	<string>Close window “%@”?</string>
+	<key>Closing the pane</key>
+	<string>Closing the pane</string>
+	<key>Closing the window</key>
+	<string>Closing the window</string>
+	<key>Command</key>
+	<string>Command</string>
+	<key>Command History</key>
+	<string>Command History</string>
+	<key>Command History of This Session</key>
+	<string>Command History of This Session</string>
+	<key>Command book save failed: %@. The data is still in memory; it retries on the next change.</key>
+	<string>Command book save failed: %@. The data is still in memory; it retries on the next change.</string>
+	<key>Command copied</key>
+	<string>Command copied</string>
+	<key>Commands that run in iMux for more than 30 seconds are recorded here automatically, grouped by folder.</key>
+	<string>Commands that run in iMux for more than 30 seconds are recorded here automatically, grouped by folder.</string>
+	<key>Commands you pin, add by hand, run more than once, or that are running now show up here.</key>
+	<string>Commands you pin, add by hand, run more than once, or that are running now show up here.</string>
+	<key>Commands you start together</key>
+	<string>Commands you start together</string>
+	<key>Commands you type are shown in bold, so commands stand apart from output when you scroll back.</key>
+	<string>Commands you type are shown in bold, so commands stand apart from output when you scroll back.</string>
+	<key>Complete and Run…</key>
+	<string>Complete and Run…</string>
+	<key>Confirm Ending %@ (%@)</key>
+	<string>Confirm Ending %@ (%@)</string>
+	<key>Confirmed</key>
+	<string>Confirmed</string>
+	<key>Connected to an isolated socket (MUX_SOCKET=%@), so updates are not checked.</key>
+	<string>Connected to an isolated socket (MUX_SOCKET=%@), so updates are not checked.</string>
+	<key>Connecting to tmux failed: %@</key>
+	<string>Connecting to tmux failed: %@</string>
+	<key>Connecting to tmux…</key>
+	<string>Connecting to tmux…</string>
+	<key>Connecting…</key>
+	<string>Connecting…</string>
+	<key>Container</key>
+	<string>Container</string>
+	<key>Copied</key>
+	<string>Copied</string>
+	<key>Copied: %@</key>
+	<string>Copied: %@</string>
+	<key>Copy</key>
+	<string>Copy</string>
+	<key>Copy %@</key>
+	<string>Copy %@</string>
+	<key>Copy Absolute Path</key>
+	<string>Copy Absolute Path</string>
+	<key>Copy Address localhost:%@</key>
+	<string>Copy Address localhost:%@</string>
+	<key>Copy Command</key>
+	<string>Copy Command</string>
+	<key>Copy Command Line</key>
+	<string>Copy Command Line</string>
+	<key>Copy Folder</key>
+	<string>Copy Folder</string>
+	<key>Copy Link</key>
+	<string>Copy Link</string>
+	<key>Copy PID</key>
+	<string>Copy PID</string>
+	<key>Copy Path</key>
+	<string>Copy Path</string>
+	<key>Copy Relative Path</key>
+	<string>Copy Relative Path</string>
+	<key>Copy a Command to Run Yourself</key>
+	<string>Copy a Command to Run Yourself</string>
+	<key>Copy cd Command</key>
+	<string>Copy cd Command</string>
+	<key>Copy docker ps</key>
+	<string>Copy docker ps</string>
+	<key>Copy docker stop %@</key>
+	<string>Copy docker stop %@</string>
+	<key>Copy sudo Command</key>
+	<string>Copy sudo Command</string>
+	<key>Could not write: %@</key>
+	<string>Could not write: %@</string>
+	<key>Couldn't confirm PID %@ is still the same process (the probe failed), so no signal was sent</key>
+	<string>Couldn't confirm PID %@ is still the same process (the probe failed), so no signal was sent</string>
+	<key>Couldn't create a session: %@</key>
+	<string>Couldn't create a session: %@</string>
+	<key>Couldn't jump there</key>
+	<string>Couldn't jump there</string>
+	<key>Couldn't start the tmux upgrade session.</key>
+	<string>Couldn't start the tmux upgrade session.</string>
+	<key>Couldn't understand tmux's reply: %@</key>
+	<string>Couldn't understand tmux's reply: %@</string>
+	<key>Couldn't update iMux: %@</key>
+	<string>Couldn't update iMux: %@</string>
+	<key>Created session %@, but couldn't connect</key>
+	<string>Created session %@, but couldn't connect</string>
+	<key>Creating the session</key>
+	<string>Creating the session</string>
+	<key>Current folder %@</key>
+	<string>Current folder %@</string>
+	<key>Current folder, where the terminal is</key>
+	<string>Current folder, where the terminal is</string>
+	<key>Current folder; double-click to cd here in the terminal</key>
+	<string>Current folder; double-click to cd here in the terminal</string>
+	<key>Custom references already exist in %@. iMux neither adds nor removes them.</key>
+	<string>Custom references already exist in %@. iMux neither adds nor removes them.</string>
+	<key>Dark</key>
+	<string>Dark</string>
+	<key>Database</key>
+	<string>Database</string>
+	<key>Default socket: running tmux in a terminal reaches this same server.</key>
+	<string>Default socket: running tmux in a terminal reaches this same server.</string>
+	<key>Defaults to the login shell (%@).</key>
+	<string>Defaults to the login shell (%@).</string>
+	<key>Delete Project</key>
+	<string>Delete Project</string>
+	<key>Deleted project “%@”. %@</key>
+	<string>Deleted project “%@”. %@</string>
+	<key>Detaching other terminals</key>
+	<string>Detaching other terminals</string>
+	<key>Detaching other terminals failed: couldn't identify this connection</key>
+	<string>Detaching other terminals failed: couldn't identify this connection</string>
+	<key>Detected</key>
+	<string>Detected</string>
+	<key>Dev server</key>
+	<string>Dev server</string>
+	<key>Development</key>
+	<string>Development</string>
+	<key>Development build, so updates are not checked.</key>
+	<string>Development build, so updates are not checked.</string>
+	<key>Discard Changes</key>
+	<string>Discard Changes</string>
+	<key>Discard unsaved changes?</key>
+	<string>Discard unsaved changes?</string>
+	<key>Disconnected</key>
+	<string>Disconnected</string>
+	<key>Disconnected from tmux</key>
+	<string>Disconnected from tmux</string>
+	<key>Disconnected from tmux (%@)</key>
+	<string>Disconnected from tmux (%@)</string>
+	<key>Dismiss</key>
+	<string>Dismiss</string>
+	<key>Display language</key>
+	<string>Display language</string>
+	<key>Don't know how to rerun it</key>
+	<string>Don't know how to rerun it</string>
+	<key>Done</key>
+	<string>Done</string>
+	<key>Done. Switch back to iMux; it checks for tmux again automatically.</key>
+	<string>Done. Switch back to iMux; it checks for tmux again automatically.</string>
+	<key>Double-click or ↩ to Replace Input   ⌘↩ Replace and Run   Right-click to Copy</key>
+	<string>Double-click or ↩ to Replace Input   ⌘↩ Replace and Run   Right-click to Copy</string>
+	<key>Double-click to cd here</key>
+	<string>Double-click to cd here</string>
+	<key>Double-click to cd to %@ in the terminal</key>
+	<string>Double-click to cd to %@ in the terminal</string>
+	<key>Download automatically and install on quit</key>
+	<string>Download automatically and install on quit</string>
+	<key>Downloading iMux %@…</key>
+	<string>Downloading iMux %@…</string>
+	<key>Downloading iMux %@… %@%%</key>
+	<string>Downloading iMux %@… %@%%</string>
+	<key>Each folder gets a new session.</key>
+	<string>Each folder gets a new session.</string>
+	<key>Each session keeps its own command history. After a session is restored, ↑ brings back that session's commands first; the title bar's ⌄ lists and searches them.</key>
+	<string>Each session keeps its own command history. After a session is restored, ↑ brings back that session's commands first; the title bar's ⌄ lists and searches them.</string>
+	<key>Edit</key>
+	<string>Edit</string>
+	<key>Edit Command</key>
+	<string>Edit Command</string>
+	<key>Edit Project</key>
+	<string>Edit Project</string>
+	<key>Editor</key>
+	<string>Editor</string>
+	<key>Edit…</key>
+	<string>Edit…</string>
+	<key>Enable for %@</key>
+	<string>Enable for %@</string>
+	<key>Enable shell integration to see whether each command succeeded</key>
+	<string>Enable shell integration to see whether each command succeeded</string>
+	<key>Enabled</key>
+	<string>Enabled</string>
+	<key>Enabled for %@. New panes pick it up automatically; open shells after running source %@.</key>
+	<string>Enabled for %@. New panes pick it up automatically; open shells after running source %@.</string>
+	<key>End</key>
+	<string>End</string>
+	<key>End It (Ctrl-C)</key>
+	<string>End It (Ctrl-C)</string>
+	<key>End Process</key>
+	<string>End Process</string>
+	<key>End this pane?</key>
+	<string>End this pane?</string>
+	<key>Everything recorded, including one-off commands</key>
+	<string>Everything recorded, including one-off commands</string>
+	<key>Exit code %lld</key>
+	<string>Exit code %lld</string>
+	<key>Exited</key>
+	<string>Exited</string>
+	<key>Failure marks and click-to-move-cursor may not work</key>
+	<string>Failure marks and click-to-move-cursor may not work</string>
+	<key>Files</key>
+	<string>Files</string>
+	<key>Files change only when you click a button. Removing the hook deletes only these two lines and the hook file.</key>
+	<string>Files change only when you click a button. Removing the hook deletes only these two lines and the hook file.</string>
+	<key>Fills in the command line without pressing Return</key>
+	<string>Fills in the command line without pressing Return</string>
+	<key>Filter Commands…</key>
+	<string>Filter Commands…</string>
+	<key>Filter by port prefix or process name. Type a port that isn't listed and press Return to check it alone.</key>
+	<string>Filter by port prefix or process name. Type a port that isn't listed and press Return to check it alone.</string>
+	<key>Filter commands</key>
+	<string>Filter commands</string>
+	<key>Filter commands to add</key>
+	<string>Filter commands to add</string>
+	<key>Filter this folder by name, hidden files included</key>
+	<string>Filter this folder by name, hidden files included</string>
+	<key>Finish the steps in Terminal, then switch back to iMux. It checks for tmux again automatically.</key>
+	<string>Finish the steps in Terminal, then switch back to iMux. It checks for tmux again automatically.</string>
+	<key>Finished</key>
+	<string>Finished</string>
+	<key>First recorded %@</key>
+	<string>First recorded %@</string>
+	<key>Focused pane: %@ (scrollback + screen)</key>
+	<string>Focused pane: %@ (scrollback + screen)</string>
+	<key>Folder</key>
+	<string>Folder</string>
+	<key>Folder %@</key>
+	<string>Folder %@</string>
+	<key>Folder copied</key>
+	<string>Folder copied</string>
+	<key>Folder not found: %@</key>
+	<string>Folder not found: %@</string>
+	<key>Folder not found: %@. You can still save it (it may be on an unmounted volume), but running it now will fail</key>
+	<string>Folder not found: %@. You can still save it (it may be on an unmounted volume), but running it now will fail</string>
+	<key>Force Quit (SIGKILL)</key>
+	<string>Force Quit (SIGKILL)</string>
+	<key>Foreground command %@</key>
+	<string>Foreground command %@</string>
+	<key>Forward</key>
+	<string>Forward</string>
+	<key>Found tmux %@ at %@, but iMux needs 3.3 or later.</key>
+	<string>Found tmux %@ at %@, but iMux needs 3.3 or later.</string>
+	<key>Found tmux, but `tmux -V` didn't return within 5 seconds</key>
+	<string>Found tmux, but `tmux -V` didn't return within 5 seconds</string>
+	<key>Frequent</key>
+	<string>Frequent</string>
+	<key>From shell hook version 4, each command run in a session is recorded for that session.</key>
+	<string>From shell hook version 4, each command run in a session is recorded for that session.</string>
+	<key>General</key>
+	<string>General</string>
+	<key>Go to Pane</key>
+	<string>Go to Pane</string>
+	<key>Held by PID %@, which belongs to another user; details need sudo.</key>
+	<string>Held by PID %@, which belongs to another user; details need sudo.</string>
+	<key>Hid “%@”. %@, or restore it under Hidden in the command panel.</key>
+	<string>Hid “%@”. %@, or restore it under Hidden in the command panel.</string>
+	<key>Hidden</key>
+	<string>Hidden</string>
+	<key>Hidden commands and rules that stop recording</key>
+	<string>Hidden commands and rules that stop recording</string>
+	<key>Hide</key>
+	<string>Hide</string>
+	<key>Hide Hidden Files</key>
+	<string>Hide Hidden Files</string>
+	<key>Hide Hidden Files (⇧⌘.)</key>
+	<string>Hide Hidden Files (⇧⌘.)</string>
+	<key>Hide Sidebar</key>
+	<string>Hide Sidebar</string>
+	<key>Hide This Command</key>
+	<string>Hide This Command</string>
+	<key>Highlight error lines</key>
+	<string>Highlight error lines</string>
+	<key>History</key>
+	<string>History</string>
+	<key>History per Session</key>
+	<string>History per Session</string>
+	<key>Homebrew has tmux %@, but tmux is pinned (brew pin).</key>
+	<string>Homebrew has tmux %@, but tmux is pinned (brew pin).</string>
+	<key>Homebrew has tmux %@. Running sessions keep going while it upgrades.</key>
+	<string>Homebrew has tmux %@. Running sessions keep going while it upgrades.</string>
+	<key>Homebrew isn't installed either. Click Install in Terminal… to install Homebrew and then tmux (it asks for your login password), or set up Homebrew yourself from brew.sh and run:</key>
+	<string>Homebrew isn't installed either. Click Install in Terminal… to install Homebrew and then tmux (it asks for your login password), or set up Homebrew yourself from brew.sh and run:</string>
+	<key>Hook</key>
+	<string>Hook</string>
+	<key>Hook removed. Custom references in %@ were left unchanged.</key>
+	<string>Hook removed. Custom references in %@ were left unchanged.</string>
+	<key>Hook removed. Open shells stop reporting once their panes are reopened.</key>
+	<string>Hook removed. Open shells stop reporting once their panes are reopened.</string>
+	<key>Hook updated. New panes pick it up automatically; open shells after running source %@.</key>
+	<string>Hook updated. New panes pick it up automatically; open shells after running source %@.</string>
+	<key>Idle shell</key>
+	<string>Idle shell</string>
+	<key>If iMux still finds the old one, put Homebrew's bin folder before %@ in your PATH.</key>
+	<string>If iMux still finds the old one, put Homebrew's bin folder before %@ in your PATH.</string>
+	<key>Ignore</key>
+	<string>Ignore</string>
+	<key>In a new session</key>
+	<string>In a new session</string>
+	<key>In tmux, but not in a pane iMux currently sees</key>
+	<string>In tmux, but not in a pane iMux currently sees</string>
+	<key>Incomplete</key>
+	<string>Incomplete</string>
+	<key>Input Method</key>
+	<string>Input Method</string>
+	<key>Install and Relaunch</key>
+	<string>Install and Relaunch</string>
+	<key>Install in Terminal…</key>
+	<string>Install in Terminal…</string>
+	<key>Install steps are on the right.</key>
+	<string>Install steps are on the right.</string>
+	<key>Install tmux</key>
+	<string>Install tmux</string>
+	<key>Installing iMux %@. iMux will relaunch…</key>
+	<string>Installing iMux %@. iMux will relaunch…</string>
+	<key>Installing tmux with Homebrew… This can take a few minutes.</key>
+	<string>Installing tmux with Homebrew… This can take a few minutes.</string>
+	<key>Interrupted (exit code %lld)</key>
+	<string>Interrupted (exit code %lld)</string>
+	<key>Isolated socket (MUX_SOCKET): add the same -L in a terminal to reach this server.</key>
+	<string>Isolated socket (MUX_SOCKET): add the same -L in a terminal to reach this server.</string>
+	<key>It is running in %@. To run another copy in iMux, use the context menu.</key>
+	<string>It is running in %@. To run another copy in iMux, use the context menu.</string>
+	<key>It is running in another terminal. To run another copy in iMux, use the context menu.</key>
+	<string>It is running in another terminal. To run another copy in iMux, use the context menu.</string>
+	<key>It was installed with MacPorts. Upgrade it, then click Check Again:</key>
+	<string>It was installed with MacPorts. Upgrade it, then click Check Again:</string>
+	<key>It won't rerun after stopping: %@</key>
+	<string>It won't rerun after stopping: %@</string>
+	<key>Just now</key>
+	<string>Just now</string>
+	<key>Keep Editing</key>
+	<string>Keep Editing</string>
+	<key>Keeps your sessions running: iMux uses %@ until the server restarts.</key>
+	<string>Keeps your sessions running: iMux uses %@ until the server restarts.</string>
+	<key>Keys like the arrows are echoed by the terminal as characters like ^[[A. They reach no program and do no harm; this is not an iMux error.</key>
+	<string>Keys like the arrows are echoed by the terminal as characters like ^[[A. They reach no program and do no harm; this is not an iMux error.</string>
+	<key>Kill</key>
+	<string>Kill</string>
+	<key>Kill Session…</key>
+	<string>Kill Session…</string>
+	<key>Kill session “%@”?</key>
+	<string>Kill session “%@”?</string>
+	<key>Killing the session</key>
+	<string>Killing the session</string>
+	<key>Language</key>
+	<string>Language</string>
+	<key>Last Seen</key>
+	<string>Last Seen</string>
+	<key>Last checked: %@</key>
+	<string>Last checked: %@</string>
+	<key>Last seen %@</key>
+	<string>Last seen %@</string>
+	<key>Later</key>
+	<string>Later</string>
+	<key>Light</key>
+	<string>Light</string>
+	<key>Listing listening ports…</key>
+	<string>Listing listening ports…</string>
+	<key>Listing sessions failed: %@</key>
+	<string>Listing sessions failed: %@</string>
+	<key>Log following pauses for a few seconds</key>
+	<string>Log following pauses for a few seconds</string>
+	<key>Login shell not recognized. Only zsh and bash are supported.</key>
+	<string>Login shell not recognized. Only zsh and bash are supported.</string>
+	<key>Manage…</key>
+	<string>Manage…</string>
+	<key>Matching commands are no longer recorded</key>
+	<string>Matching commands are no longer recorded</string>
+	<key>Memory %@</key>
+	<string>Memory %@</string>
+	<key>Memory %@: %@</key>
+	<string>Memory %@: %@</string>
+	<key>Monitoring and logs</key>
+	<string>Monitoring and logs</string>
+	<key>More</key>
+	<string>More</string>
+	<key>More Actions</key>
+	<string>More Actions</string>
+	<key>Move %@ Down</key>
+	<string>Move %@ Down</string>
+	<key>Move %@ Up</key>
+	<string>Move %@ Up</string>
+	<key>Move to Its Own Session</key>
+	<string>Move to Its Own Session</string>
+	<key>Move to the Group of the Current Folder</key>
+	<string>Move to the Group of the Current Folder</string>
+	<key>Move to the Group of the Current Folder (%@)</key>
+	<string>Move to the Group of the Current Folder (%@)</string>
+	<key>Moving the window</key>
+	<string>Moving the window</string>
+	<key>Name</key>
+	<string>Name</string>
+	<key>Name, command or folder</key>
+	<string>Name, command or folder</string>
+	<key>Needs completing</key>
+	<string>Needs completing</string>
+	<key>Neither the hook file nor a reference in %@ exists.</key>
+	<string>Neither the hook file nor a reference in %@ exists.</string>
+	<key>Never run</key>
+	<string>Never run</string>
+	<key>New Project</key>
+	<string>New Project</string>
+	<key>New Project…</key>
+	<string>New Project…</string>
+	<key>New Session</key>
+	<string>New Session</string>
+	<key>New Session in Folder…</key>
+	<string>New Session in Folder…</string>
+	<key>New Session in Folder… (⌘O)</key>
+	<string>New Session in Folder… (⌘O)</string>
+	<key>New Session in This Folder</key>
+	<string>New Session in This Folder</string>
+	<key>New Session in ~</key>
+	<string>New Session in ~</string>
+	<key>New Version</key>
+	<string>New Version</string>
+	<key>New output</key>
+	<string>New output</string>
+	<key>New panes pick it up right away.</key>
+	<string>New panes pick it up right away.</string>
+	<key>New session in %@</key>
+	<string>New session in %@</string>
+	<key>New session: the command succeeded, but %@ isn't in the snapshot</key>
+	<string>New session: the command succeeded, but %@ isn't in the snapshot</string>
+	<key>New session: tmux didn't report its name</key>
+	<string>New session: tmux didn't report its name</string>
+	<key>Next Match (↩)</key>
+	<string>Next Match (↩)</string>
+	<key>No TCP ports are listening</key>
+	<string>No TCP ports are listening</string>
+	<key>No commands match “%@”</key>
+	<string>No commands match “%@”</string>
+	<key>No commands recorded for this session yet</key>
+	<string>No commands recorded for this session yet</string>
+	<key>No commands recorded yet. Commands that run in iMux for more than 30 seconds appear here automatically.</key>
+	<string>No commands recorded yet. Commands that run in iMux for more than 30 seconds appear here automatically.</string>
+	<key>No commands to add</key>
+	<string>No commands to add</string>
+	<key>No commands yet</key>
+	<string>No commands yet</string>
+	<key>No commands yet. Add some below.</key>
+	<string>No commands yet. Add some below.</string>
+	<key>No commands yet. Right-click a command and choose Add to Project.</key>
+	<string>No commands yet. Right-click a command and choose Add to Project.</string>
+	<key>No frequent commands yet</key>
+	<string>No frequent commands yet</string>
+	<key>No matches</key>
+	<string>No matches</string>
+	<key>No matching ports or processes</key>
+	<string>No matching ports or processes</string>
+	<key>No matching ports. Press Return to check %@ alone.</key>
+	<string>No matching ports. Press Return to check %@ alone.</string>
+	<key>No matching sessions</key>
+	<string>No matching sessions</string>
+	<key>No matching settings</key>
+	<string>No matching settings</string>
+	<key>No pane has focus. Click the terminal you want to use first.</key>
+	<string>No pane has focus. Click the terminal you want to use first.</string>
+	<key>No programs can be restarted safely</key>
+	<string>No programs can be restarted safely</string>
+	<key>No projects yet</key>
+	<string>No projects yet</string>
+	<key>No results</key>
+	<string>No results</string>
+	<key>No sessions available</key>
+	<string>No sessions available</string>
+	<key>No sessions yet</key>
+	<string>No sessions yet</string>
+	<key>No start time was captured, so only the command name is compared; a reused PID could be mistaken.</key>
+	<string>No start time was captured, so only the command name is compared; a reused PID could be mistaken.</string>
+	<key>Not Collected</key>
+	<string>Not Collected</string>
+	<key>Not checked yet.</key>
+	<string>Not checked yet.</string>
+	<key>Not connected</key>
+	<string>Not connected</string>
+	<key>Not connected to tmux</key>
+	<string>Not connected to tmux</string>
+	<key>Not detected</key>
+	<string>Not detected</string>
+	<key>Not enabled</key>
+	<string>Not enabled</string>
+	<key>Not in the listening list</key>
+	<string>Not in the listening list</string>
+	<key>Not running</key>
+	<string>Not running</string>
+	<key>Not shown in the list, but still recorded</key>
+	<string>Not shown in the list, but still recorded</string>
+	<key>Notes</key>
+	<string>Notes</string>
+	<key>Nothing listens on this port now. It was taken when the error happened and released by the time you checked.</key>
+	<string>Nothing listens on this port now. It was taken when the error happened and released by the time you checked.</string>
+	<key>OK</key>
+	<string>OK</string>
+	<key>Only hidden files here</key>
+	<string>Only hidden files here</string>
+	<key>Open</key>
+	<string>Open</string>
+	<key>Open %@ in File Browser</key>
+	<string>Open %@ in File Browser</string>
+	<key>Open %@ in Finder</key>
+	<string>Open %@ in Finder</string>
+	<key>Open Settings…</key>
+	<string>Open Settings…</string>
+	<key>Open brew.sh</key>
+	<string>Open brew.sh</string>
+	<key>Open in %@</key>
+	<string>Open in %@</string>
+	<key>Open in %@ (Default)</key>
+	<string>Open in %@ (Default)</string>
+	<key>Open in Browser</key>
+	<string>Open in Browser</string>
+	<key>Open in File Browser</key>
+	<string>Open in File Browser</string>
+	<key>Open in Finder</key>
+	<string>Open in Finder</string>
+	<key>Open panes still use the old shell hook, so features like click-to-move-cursor aren't active yet.</key>
+	<string>Open panes still use the old shell hook, so features like click-to-move-cursor aren't active yet.</string>
+	<key>Open with Default App</key>
+	<string>Open with Default App</string>
+	<key>Open “%@” in iMux?</key>
+	<string>Open “%@” in iMux?</string>
+	<key>Options are on the right.</key>
+	<string>Options are on the right.</string>
+	<key>Origin</key>
+	<string>Origin</string>
+	<key>Other program</key>
+	<string>Other program</string>
+	<key>Outside start folder</key>
+	<string>Outside start folder</string>
+	<key>Outside this session’s starting folder (%@).
+Sidebar groups follow the starting folder, not cd. To switch groups, right-click the path and choose “Move to the Group of the Current Folder”.</key>
+	<string>Outside this session’s starting folder (%@).
+Sidebar groups follow the starting folder, not cd. To switch groups, right-click the path and choose “Move to the Group of the Current Folder”.</string>
+	<key>Owner</key>
+	<string>Owner</string>
+	<key>Owner unknown</key>
+	<string>Owner unknown</string>
+	<key>PID %@ is no longer the same process, so no signal was sent</key>
+	<string>PID %@ is no longer the same process, so no signal was sent</string>
+	<key>Parent Folder</key>
+	<string>Parent Folder</string>
+	<key>Paste</key>
+	<string>Paste</string>
+	<key>Pin</key>
+	<string>Pin</string>
+	<key>Pinned</key>
+	<string>Pinned</string>
+	<key>Pinned, running, added by hand, or run more than once</key>
+	<string>Pinned, running, added by hand, or run more than once</string>
+	<key>Port %@ is in use</key>
+	<string>Port %@ is in use</string>
+	<key>Port %@, %@, PID %@</key>
+	<string>Port %@, %@, PID %@</string>
+	<key>Port conflict detected · port unknown</key>
+	<string>Port conflict detected · port unknown</string>
+	<key>Port or process</key>
+	<string>Port or process</string>
+	<key>Ports</key>
+	<string>Ports</string>
+	<key>Ports, conflict</key>
+	<string>Ports, conflict</string>
+	<key>Ports: conflict (⇧⌘P)</key>
+	<string>Ports: conflict (⇧⌘P)</string>
+	<key>Preparing iMux %@…</key>
+	<string>Preparing iMux %@…</string>
+	<key>Press Ctrl-C in %@, then run in %@: %@</key>
+	<string>Press Ctrl-C in %@, then run in %@: %@</string>
+	<key>Press Ctrl-C in %@.</key>
+	<string>Press Ctrl-C in %@.</string>
+	<key>Previous Match (⇧↩)</key>
+	<string>Previous Match (⇧↩)</string>
+	<key>Probe unavailable: %@</key>
+	<string>Probe unavailable: %@</string>
+	<key>Project name</key>
+	<string>Project name</string>
+	<key>Project “%@” has no commands to start</key>
+	<string>Project “%@” has no commands to start</string>
+	<key>Projects</key>
+	<string>Projects</string>
+	<key>Quick Launch…</key>
+	<string>Quick Launch…</string>
+	<key>Reconnect</key>
+	<string>Reconnect</string>
+	<key>Refresh</key>
+	<string>Refresh</string>
+	<key>Refresh (refreshes every 4 seconds while visible)</key>
+	<string>Refresh (refreshes every 4 seconds while visible)</string>
+	<key>Regrouping</key>
+	<string>Regrouping</string>
+	<key>Reloads Automatically</key>
+	<string>Reloads Automatically</string>
+	<key>Remote</key>
+	<string>Remote</string>
+	<key>Remote %@</key>
+	<string>Remote %@</string>
+	<key>Remote: %@</key>
+	<string>Remote: %@</string>
+	<key>Remove</key>
+	<string>Remove</string>
+	<key>Remove %@</key>
+	<string>Remove %@</string>
+	<key>Remove Hook</key>
+	<string>Remove Hook</string>
+	<key>Remove from “%@”</key>
+	<string>Remove from “%@”</string>
+	<key>Removed from “%@”</key>
+	<string>Removed from “%@”</string>
+	<key>Rename</key>
+	<string>Rename</string>
+	<key>Rename Session</key>
+	<string>Rename Session</string>
+	<key>Rename Window</key>
+	<string>Rename Window</string>
+	<key>Rename…</key>
+	<string>Rename…</string>
+	<key>Renaming</key>
+	<string>Renaming</string>
+	<key>Reopen…</key>
+	<string>Reopen…</string>
+	<key>Repair Hook</key>
+	<string>Repair Hook</string>
+	<key>Replace Current Input</key>
+	<string>Replace Current Input</string>
+	<key>Replace and Run</key>
+	<string>Replace and Run</string>
+	<key>Reports the exit code of every command, for the command status bar and failure marks in the sidebar.</key>
+	<string>Reports the exit code of every command, for the command status bar and failure marks in the sidebar.</string>
+	<key>Requests in progress are interrupted; the service stops for a few seconds and the port is briefly unavailable</key>
+	<string>Requests in progress are interrupted; the service stops for a few seconds and the port is briefly unavailable</string>
+	<key>Reran in %@: %@</key>
+	<string>Reran in %@: %@</string>
+	<key>Restart</key>
+	<string>Restart</string>
+	<key>Restart %@ (reclaims very little)…</key>
+	<string>Restart %@ (reclaims very little)…</string>
+	<key>Restart %@ to reclaim memory?</key>
+	<string>Restart %@ to reclaim memory?</string>
+	<key>Restart %@, reclaiming about %@…</key>
+	<string>Restart %@, reclaiming about %@…</string>
+	<key>Restart %@, reclaiming up to %@…</key>
+	<string>Restart %@, reclaiming up to %@…</string>
+	<key>Restart Commands Lost with the Terminal…</key>
+	<string>Restart Commands Lost with the Terminal…</string>
+	<key>Restart Now</key>
+	<string>Restart Now</string>
+	<key>Restart Server</key>
+	<string>Restart Server</string>
+	<key>Restart the tmux server?</key>
+	<string>Restart the tmux server?</string>
+	<key>Restart tmux Server…</key>
+	<string>Restart tmux Server…</string>
+	<key>Restarting iMux Isn't Enough</key>
+	<string>Restarting iMux Isn't Enough</string>
+	<key>Restarting the server ends every tmux session and the programs running in them. iMux asks before doing it and never does it on its own.</key>
+	<string>Restarting the server ends every tmux session and the programs running in them. iMux asks before doing it and never does it on its own.</string>
+	<key>Restore Pane (⇧⌘↩)</key>
+	<string>Restore Pane (⇧⌘↩)</string>
+	<key>Restore Sessions…</key>
+	<string>Restore Sessions…</string>
+	<key>Review and Restore…</key>
+	<string>Review and Restore…</string>
+	<key>Risks</key>
+	<string>Risks</string>
+	<key>Rule removed. %@</key>
+	<string>Rule removed. %@</string>
+	<key>Run</key>
+	<string>Run</string>
+	<key>Run Another Copy in iMux</key>
+	<string>Run Another Copy in iMux</string>
+	<key>Runbook</key>
+	<string>Runbook</string>
+	<key>Runbook scope</key>
+	<string>Runbook scope</string>
+	<key>Running</key>
+	<string>Running</string>
+	<key>Running from the source directory, so updates are not checked.</key>
+	<string>Running from the source directory, so updates are not checked.</string>
+	<key>Running in %@</key>
+	<string>Running in %@</string>
+	<key>Running in another terminal</key>
+	<string>Running in another terminal</string>
+	<key>Runs</key>
+	<string>Runs</string>
+	<key>Runs source %@ in idle panes; panes running a program do it once they return to the prompt. Unsent input in idle panes is cleared.</key>
+	<string>Runs source %@ in idle panes; panes running a program do it once they return to the prompt. Unsent input in idle panes is cleared.</string>
+	<key>SIGTERM was sent, but the process is still running</key>
+	<string>SIGTERM was sent, but the process is still running</string>
+	<key>Save</key>
+	<string>Save</string>
+	<key>Save Running Commands as Project…</key>
+	<string>Save Running Commands as Project…</string>
+	<key>Save and Run</key>
+	<string>Save and Run</string>
+	<key>Search</key>
+	<string>Search</string>
+	<key>Search %@ history</key>
+	<string>Search %@ history</string>
+	<key>Search sessions</key>
+	<string>Search sessions</string>
+	<key>Search sessions…</key>
+	<string>Search sessions…</string>
+	<key>Search settings</key>
+	<string>Search settings</string>
+	<key>Search terminal</key>
+	<string>Search terminal</string>
+	<key>Search this folder</key>
+	<string>Search this folder</string>
+	<key>Search this pane (⌘F). Return: next match, Shift-Return: previous, Esc: clear</key>
+	<string>Search this pane (⌘F). Return: next match, Shift-Return: previous, Esc: clear</string>
+	<key>Searches all commands by name, command, folder, project or session. ↑↓ to select, Return to run.</key>
+	<string>Searches all commands by name, command, folder, project or session. ↑↓ to select, Return to run.</string>
+	<key>Searches session names, window names and folders.</key>
+	<string>Searches session names, window names and folders.</string>
+	<key>Sending the signal failed (the process may have exited)</key>
+	<string>Sending the signal failed (the process may have exited)</string>
+	<key>Sends Ctrl-C to %@ and waits for the prompt (same as pressing Ctrl-C in the terminal)</key>
+	<string>Sends Ctrl-C to %@ and waits for the prompt (same as pressing Ctrl-C in the terminal)</string>
+	<key>Sends Ctrl-C, waits for the prompt, then runs %@.</key>
+	<string>Sends Ctrl-C, waits for the prompt, then runs %@.</string>
+	<key>Sent SIGKILL</key>
+	<string>Sent SIGKILL</string>
+	<key>Sent SIGTERM</key>
+	<string>Sent SIGTERM</string>
+	<key>Session “%@” not found</key>
+	<string>Session “%@” not found</string>
+	<key>Sessions run in tmux, so quitting and relaunching does not interrupt them.</key>
+	<string>Sessions run in tmux, so quitting and relaunching does not interrupt them.</string>
+	<key>Settings</key>
+	<string>Settings</string>
+	<key>Settings…</key>
+	<string>Settings…</string>
+	<key>Shell Config Stays Untouched</key>
+	<string>Shell Config Stays Untouched</string>
+	<key>Shell Integration</key>
+	<string>Shell Integration</string>
+	<key>Shell Integration Settings…</key>
+	<string>Shell Integration Settings…</string>
+	<key>Shell integration is incomplete</key>
+	<string>Shell integration is incomplete</string>
+	<key>Shells run in tmux, so restarting iMux doesn't restart them; the old hook stays loaded.</key>
+	<string>Shells run in tmux, so restarting iMux doesn't restart them; the old hook stays loaded.</string>
+	<key>Show All</key>
+	<string>Show All</string>
+	<key>Show Hidden Files</key>
+	<string>Show Hidden Files</string>
+	<key>Show Hidden Files (⇧⌘.)</key>
+	<string>Show Hidden Files (⇧⌘.)</string>
+	<key>Show Runbook</key>
+	<string>Show Runbook</string>
+	<key>Show Sidebar</key>
+	<string>Show Sidebar</string>
+	<key>Show in Finder</key>
+	<string>Show in Finder</string>
+	<key>Show listening ports (⇧⌘P)</key>
+	<string>Show listening ports (⇧⌘P)</string>
+	<key>Show saved commands (⇧⌘R)</key>
+	<string>Show saved commands (⇧⌘R)</string>
+	<key>Show where it runs</key>
+	<string>Show where it runs</string>
+	<key>Shown in the Runbook and used as the window name. Leave it empty to name it after the command.</key>
+	<string>Shown in the Runbook and used as the window name. Leave it empty to name it after the command.</string>
+	<key>Silent</key>
+	<string>Silent</string>
+	<key>Size set by another client</key>
+	<string>Size set by another client</string>
+	<key>Skip This Version</key>
+	<string>Skip This Version</string>
+	<key>Sort by %@</key>
+	<string>Sort by %@</string>
+	<key>Sort by %@, ascending</key>
+	<string>Sort by %@, ascending</string>
+	<key>Sort by %@, descending</key>
+	<string>Sort by %@, descending</string>
+	<key>Splitting</key>
+	<string>Splitting</string>
+	<key>Start</key>
+	<string>Start</string>
+	<key>Start All</key>
+	<string>Start All</string>
+	<key>Start All…</key>
+	<string>Start All…</string>
+	<key>Start in Order</key>
+	<string>Start in Order</string>
+	<key>Start one in a terminal with tmux new -s &lt;name&gt;</key>
+	<string>Start one in a terminal with tmux new -s &lt;name&gt;</string>
+	<key>Start the commands in this project that aren't running (shows a list first)</key>
+	<string>Start the commands in this project that aren't running (shows a list first)</string>
+	<key>Started</key>
+	<string>Started</string>
+	<key>Started %@</key>
+	<string>Started %@</string>
+	<key>Starting %@</key>
+	<string>Starting %@</string>
+	<key>Starting folder: %@
+Sessions in this group start here, and new windows start here too.
+Running cd in the terminal doesn’t change the group. To switch groups, right-click the session and choose “Move to the Group of the Current Folder”.</key>
+	<string>Starting folder: %@
+Sessions in this group start here, and new windows start here too.
+Running cd in the terminal doesn’t change the group. To switch groups, right-click the session and choose “Move to the Group of the Current Folder”.</string>
+	<key>Status</key>
+	<string>Status</string>
+	<key>Still running the older version; tmux on disk is %@. It switches over after all sessions are closed, or restart the server now.</key>
+	<string>Still running the older version; tmux on disk is %@. It switches over after all sessions are closed, or restart the server now.</string>
+	<key>Stop</key>
+	<string>Stop</string>
+	<key>Stop %@ (Ctrl-C)</key>
+	<string>Stop %@ (Ctrl-C)</string>
+	<key>Stop %@ and run the script?</key>
+	<string>Stop %@ and run the script?</string>
+	<key>Stop %@, freeing %@ (won't rerun)…</key>
+	<string>Stop %@, freeing %@ (won't rerun)…</string>
+	<key>Stop %@?</key>
+	<string>Stop %@?</string>
+	<key>Stop (Ctrl-C)</key>
+	<string>Stop (Ctrl-C)</string>
+	<key>Stop Collecting %@</key>
+	<string>Stop Collecting %@</string>
+	<key>Stop Collecting This Command</key>
+	<string>Stop Collecting This Command</string>
+	<key>Stop and Run</key>
+	<string>Stop and Run</string>
+	<key>Stopped %@ (%@ is back at the prompt)</key>
+	<string>Stopped %@ (%@ is back at the prompt)</string>
+	<key>Stopped %@, freeing about %@</key>
+	<string>Stopped %@, freeing about %@</string>
+	<key>Stops it, then reruns in %@: %@</key>
+	<string>Stops it, then reruns in %@: %@</string>
+	<key>Switch to English when entering the terminal</key>
+	<string>Switch to English when entering the terminal</string>
+	<key>Switch to It</key>
+	<string>Switch to It</string>
+	<key>Switches once to your English keyboard layout (such as ABC) when the keyboard moves into the terminal from elsewhere. You can still switch back to Chinese any time. Clicking between split panes doesn't switch.</key>
+	<string>Switches once to your English keyboard layout (such as ABC) when the keyboard moves into the terminal from elsewhere. You can still switch back to Chinese any time. Clicking between split panes doesn't switch.</string>
+	<key>System</key>
+	<string>System</string>
+	<key>Takes effect after iMux restarts. Sessions keep running in tmux.</key>
+	<string>Takes effect after iMux restarts. Sessions keep running in tmux.</string>
+	<key>Takes effect in new panes, or after running source rc in an open shell.</key>
+	<string>Takes effect in new panes, or after running source rc in an open shell.</string>
+	<key>Terminal</key>
+	<string>Terminal</string>
+	<key>Terminal's current folder</key>
+	<string>Terminal's current folder</string>
+	<key>The command book file couldn't be opened (%@); this session keeps it in memory only.</key>
+	<string>The command book file couldn't be opened (%@); this session keeps it in memory only.</string>
+	<key>The command book file couldn't be read, and another iMux is using it; read-only here.</key>
+	<string>The command book file couldn't be read, and another iMux is using it; read-only here.</string>
+	<key>The command book file couldn't be read. It was moved to %@ and a blank one was started.</key>
+	<string>The command book file couldn't be read. It was moved to %@ and a blank one was started.</string>
+	<key>The command book has not recorded this command yet (it ran for under 30 seconds), so it can't be rerun</key>
+	<string>The command book has not recorded this command yet (it ran for under 30 seconds), so it can't be rerun</string>
+	<key>The command book was written by a newer iMux (version %lld); read-only here, and it won't be changed.</key>
+	<string>The command book was written by a newer iMux (version %lld); read-only here, and it won't be changed.</string>
+	<key>The command contains a redacted secret, so it can't be rerun automatically</key>
+	<string>The command contains a redacted secret, so it can't be rerun automatically</string>
+	<key>The command still contains “%@”. Fill it in before running.</key>
+	<string>The command still contains “%@”. Fill it in before running.</string>
+	<key>The container stops and starts again; the service is unavailable meanwhile</key>
+	<string>The container stops and starts again; the service is unavailable meanwhile</string>
+	<key>The hook file is from an older iMux. Updating replaces only that file.</key>
+	<string>The hook file is from an older iMux. Updating replaces only that file.</string>
+	<key>The hook file is in place and referenced from %@.</key>
+	<string>The hook file is in place and referenced from %@.</string>
+	<key>The hook file or its reference in %@ is incomplete.</key>
+	<string>The hook file or its reference in %@ is incomplete.</string>
+	<key>The hook itself. Overwritten on update, deleted on removal.</key>
+	<string>The hook itself. Overwritten on update, deleted on removal.</string>
+	<key>The last check failed (%@); below is the result from %@</key>
+	<string>The last check failed (%@); below is the result from %@</string>
+	<key>The last check failed: %@</key>
+	<string>The last check failed: %@</string>
+	<key>The last command failed (exit code %lld), %@</key>
+	<string>The last command failed (exit code %lld), %@</string>
+	<key>The new shell hook lets you place the cursor on the command line with the mouse, just like a regular text field.</key>
+	<string>The new shell hook lets you place the cursor on the command line with the mouse, just like a regular text field.</string>
+	<key>The next server runs tmux %@.</key>
+	<string>The next server runs tmux %@.</string>
+	<key>The process tree couldn't be read, so the owner is unknown</key>
+	<string>The process tree couldn't be read, so the owner is unknown</string>
+	<key>The public address may change (ngrok's free plan gets a new URL on every restart)</key>
+	<string>The public address may change (ngrok's free plan gets a new URL on every restart)</string>
+	<key>The script was not sent.</key>
+	<string>The script was not sent.</string>
+	<key>The status bar, failure marks, and click-to-move-cursor all rely on it</key>
+	<string>The status bar, failure marks, and click-to-move-cursor all rely on it</string>
+	<key>The terminal is in this folder</key>
+	<string>The terminal is in this folder</string>
+	<key>The tunnel disconnects and reconnects</key>
+	<string>The tunnel disconnects and reconnects</string>
+	<key>Theme</key>
+	<string>Theme</string>
+	<key>These two lines are appended at the end; the file is backed up as .imux-backup first.</key>
+	<string>These two lines are appended at the end; the file is backed up as .imux-backup first.</string>
+	<key>This development build has no update feed, so updates are not checked.</key>
+	<string>This development build has no update feed, so updates are not checked.</string>
+	<key>This folder is empty</key>
+	<string>This folder is empty</string>
+	<key>This is Docker's port-forwarding process, but no container publishes this port. It may be Docker's own service; don't end it.</key>
+	<string>This is Docker's port-forwarding process, but no container publishes this port. It may be Docker's own service; don't end it.</string>
+	<key>This is Docker's port-forwarding process, but the container name wasn't found. Find it with docker ps, then docker stop it.</key>
+	<string>This is Docker's port-forwarding process, but the container name wasn't found. Find it with docker ps, then docker stop it.</string>
+	<key>This is Docker's port-forwarding process. Stop the container %@, not this.</key>
+	<string>This is Docker's port-forwarding process. Stop the container %@, not this.</string>
+	<key>This is a port-forwarding-only ssh (-N); it prints nothing once connected, and the tunnel is working. Ctrl-C closes the tunnel. To keep it in the background and use this pane, use -fN instead of -N next time.</key>
+	<string>This is a port-forwarding-only ssh (-N); it prints nothing once connected, and the tunnel is working. Ctrl-C closes the tunnel. To keep it in the background and use this pane, use -fN instead of -N next time.</string>
+	<key>This is the last window in this session. Ending it also ends the session.</key>
+	<string>This is the last window in this session. Ending it also ends the session.</string>
+	<key>This process belongs to %@; it needs sudo</key>
+	<string>This process belongs to %@; it needs sudo</string>
+	<key>This session no longer exists</key>
+	<string>This session no longer exists</string>
+	<key>This session uses %@</key>
+	<string>This session uses %@</string>
+	<key>This session: %@</key>
+	<string>This session: %@</string>
+	<key>This session: %@
+Click to reclaim memory</key>
+	<string>This session: %@
+Click to reclaim memory</string>
+	<key>This session: %@. Reclaim memory</key>
+	<string>This session: %@. Reclaim memory</string>
+	<key>This table comes from this command. Click to copy.</key>
+	<string>This table comes from this command. Click to copy.</string>
+	<key>To use this pane, press Ctrl-C to end it (the program stops). To keep it running, open a new pane instead.</key>
+	<string>To use this pane, press Ctrl-C to end it (the program stops). To keep it running, open a new pane instead.</string>
+	<key>Took %@</key>
+	<string>Took %@</string>
+	<key>Try Again</key>
+	<string>Try Again</string>
+	<key>Tunnel</key>
+	<string>Tunnel</string>
+	<key>Undo from the command panel (or press ⌘Z while it is open)</key>
+	<string>Undo from the command panel (or press ⌘Z while it is open)</string>
+	<key>Undone</key>
+	<string>Undone</string>
+	<key>Unhide</key>
+	<string>Unhide</string>
+	<key>Unknown; the check failed</key>
+	<string>Unknown; the check failed</string>
+	<key>Unpin</key>
+	<string>Unpin</string>
+	<key>Unread output</key>
+	<string>Unread output</string>
+	<key>Update Complete</key>
+	<string>Update Complete</string>
+	<key>Update Hook</key>
+	<string>Update Hook</string>
+	<key>Update Now</key>
+	<string>Update Now</string>
+	<key>Update available</key>
+	<string>Update available</string>
+	<key>Update checking has not started.</key>
+	<string>Update checking has not started.</string>
+	<key>Updates</key>
+	<string>Updates</string>
+	<key>Updating replaces only %@. Remove it any time in Settings → Shell Integration.</key>
+	<string>Updating replaces only %@. Remove it any time in Settings → Shell Integration.</string>
+	<key>Updating…</key>
+	<string>Updating…</string>
+	<key>Upgrade tmux</key>
+	<string>Upgrade tmux</string>
+	<key>Upgrading doesn't touch the tmux server that's already running or the programs inside it. If iMux still can't connect afterwards, quit all tmux sessions when convenient so the server restarts on the new version.</key>
+	<string>Upgrading doesn't touch the tmux server that's already running or the programs inside it. If iMux still can't connect afterwards, quit all tmux sessions when convenient so the server restarts on the new version.</string>
+	<key>Upgrading in the %@ session…</key>
+	<string>Upgrading in the %@ session…</string>
+	<key>Use the Matching tmux</key>
+	<string>Use the Matching tmux</string>
+	<key>Use tmux %@</key>
+	<string>Use tmux %@</string>
+	<key>User</key>
+	<string>User</string>
+	<key>Using %@ now, about %@ after its last start; about %@ can be reclaimed. Usage grows again as it runs.</key>
+	<string>Using %@ now, about %@ after its last start; about %@ can be reclaimed. Usage grows again as it runs.</string>
+	<key>Using %@ now, about %@ after its last start; very little can be reclaimed. Usage grows again as it runs.</key>
+	<string>Using %@ now, about %@ after its last start; very little can be reclaimed. Usage grows again as it runs.</string>
+	<key>Using %@ now, about %@ at startup; about %@ can be reclaimed. Usage grows again as it runs.</key>
+	<string>Using %@ now, about %@ at startup; about %@ can be reclaimed. Usage grows again as it runs.</string>
+	<key>Using %@ now, about %@ at startup; very little can be reclaimed. Usage grows again as it runs.</key>
+	<string>Using %@ now, about %@ at startup; very little can be reclaimed. Usage grows again as it runs.</string>
+	<key>Using %@ now. It started before iMux began watching, so its startup usage is unknown: restarting frees at most %@, and it takes some back once it starts again. After one restart, iMux remembers its startup usage and gives an accurate estimate next time.</key>
+	<string>Using %@ now. It started before iMux began watching, so its startup usage is unknown: restarting frees at most %@, and it takes some back once it starts again. After one restart, iMux remembers its startup usage and gives an accurate estimate next time.</string>
+	<key>Using %@ now; all of it is freed when stopped.</key>
+	<string>Using %@ now; all of it is freed when stopped.</string>
+	<key>Version</key>
+	<string>Version</string>
+	<key>View</key>
+	<string>View</string>
+	<key>Warning</key>
+	<string>Warning</string>
+	<key>What it's for, what to check before running it…</key>
+	<string>What it's for, what to check before running it…</string>
+	<key>When this list was taken</key>
+	<string>When this list was taken</string>
+	<key>Window “%@” (shell only)</key>
+	<string>Window “%@” (shell only)</string>
+	<key>Working Folder</key>
+	<string>Working Folder</string>
+	<key>You can reconnect on the right.</key>
+	<string>You can reconnect on the right.</string>
+	<key>Your shell setup may be slow to start, or tmux may be stuck. Click Check Again in a moment.</key>
+	<string>Your shell setup may be slow to start, or tmux may be stuck. Click Check Again in a moment.</string>
+	<key>Zoomed</key>
+	<string>Zoomed</string>
+	<key>a command timed out with no reply</key>
+	<string>a command timed out with no reply</string>
+	<key>appearance, theme, dark, light, system, language, input method, keyboard, english, terminal, error, highlight</key>
+	<string>appearance, theme, dark, light, system, language, input method, keyboard, english, terminal, error, highlight</string>
+	<key>cd Here</key>
+	<string>cd Here</string>
+	<key>cd to %@ in the terminal</key>
+	<string>cd to %@ in the terminal</string>
+	<key>didn't finish within 10 seconds</key>
+	<string>didn't finish within 10 seconds</string>
+	<key>foreground process</key>
+	<string>foreground process</string>
+	<key>iMux %@ is available. Sessions keep running in tmux while iMux relaunches.</key>
+	<string>iMux %@ is available. Sessions keep running in tmux while iMux relaunches.</string>
+	<key>iMux %@ is downloaded. Relaunch to finish; sessions keep running in tmux.</key>
+	<string>iMux %@ is downloaded. Relaunch to finish; sessions keep running in tmux.</string>
+	<key>iMux can't reach that server to restart it. When convenient, end its sessions from the Terminal where they run (or run tmux kill-server there), then click Check Again.</key>
+	<string>iMux can't reach that server to restart it. When convenient, end its sessions from the Terminal where they run (or run tmux kill-server there), then click Check Again.</string>
+	<key>iMux found %@, but it can't talk to the tmux server that's already running. The server was most likely started by a different version of tmux.</key>
+	<string>iMux found %@, but it can't talk to the tmux server that's already running. The server was most likely started by a different version of tmux.</string>
+	<key>iMux found %@, but the tmux server that's already running is version %@. The two can't talk to each other; this usually happens when tmux is upgraded while the server keeps running.</key>
+	<string>iMux found %@, but the tmux server that's already running is version %@. The two can't talk to each other; this usually happens when tmux is upgraded while the server keeps running.</string>
+	<key>iMux is up to date.</key>
+	<string>iMux is up to date.</string>
+	<key>iMux uses the tmux installed on your Mac (3.3 or later) and couldn't find it.</key>
+	<string>iMux uses the tmux installed on your Mac (3.3 or later) and couldn't find it.</string>
+	<key>ls -la (hidden files, details)</key>
+	<string>ls -la (hidden files, details)</string>
+	<key>ls -lh (readable sizes)</key>
+	<string>ls -lh (readable sizes)</string>
+	<key>lsof gave no details, but netstat still sees this port in use</key>
+	<string>lsof gave no details, but netstat still sees this port in use</string>
+	<key>shell, zsh, bash, hook, osc 133, exit code, status bar, failed, zshrc, bashrc</key>
+	<string>shell, zsh, bash, hook, osc 133, exit code, status bar, failed, zshrc, bashrc</string>
+	<key>ssh may still be connecting, or the connection is stuck. Wait a moment, or press Ctrl-C to give up (if connected but stuck, press Return, ~, . in turn to force a disconnect).</key>
+	<string>ssh may still be connecting, or the connection is stuck. Wait a moment, or press Ctrl-C to give up (if connected but stuck, press Return, ~, . in turn to force a disconnect).</string>
+	<key>tail -f (follow)</key>
+	<string>tail -f (follow)</string>
+	<key>tmux %@ is installed.</key>
+	<string>tmux %@ is installed.</string>
+	<key>tmux %@ is installed. The running tmux server is still %@; it switches over after all sessions are closed.</key>
+	<string>tmux %@ is installed. The running tmux server is still %@; it switches over after all sessions are closed.</string>
+	<key>tmux (not in a current pane)</key>
+	<string>tmux (not in a current pane)</string>
+	<key>tmux didn't report where the new window is</key>
+	<string>tmux didn't report where the new window is</string>
+	<key>tmux has no sessions right now; the server exits on its own when the last one closes.</key>
+	<string>tmux has no sessions right now; the server exits on its own when the last one closes.</string>
+	<key>tmux is installed. Connecting…</key>
+	<string>tmux is installed. Connecting…</string>
+	<key>tmux is needed first</key>
+	<string>tmux is needed first</string>
+	<key>tmux is unavailable</key>
+	<string>tmux is unavailable</string>
+	<key>tmux isn't responding (the server may be stuck). Click Reconnect in a moment.</key>
+	<string>tmux isn't responding (the server may be stuck). Click Reconnect in a moment.</string>
+	<key>tmux name %@. Double-click the title to rename.</key>
+	<string>tmux name %@. Double-click the title to rename.</string>
+	<key>tmux not found</key>
+	<string>tmux not found</string>
+	<key>tmux sessions are saved here automatically, so you can restore them after the tmux server is gone.</key>
+	<string>tmux sessions are saved here automatically, so you can restore them after the tmux server is gone.</string>
+	<key>tmux versions don't match</key>
+	<string>tmux versions don't match</string>
+	<key>under a minute</key>
+	<string>under a minute</string>
+	<key>version, tmux, socket, update, upgrade, new version</key>
+	<string>version, tmux, socket, update, upgrade, new version</string>
+	<key>“%@” holds the foreground and isn't reading keyboard input</key>
+	<string>“%@” holds the foreground and isn't reading keyboard input</string>
+	<key>“%@” is still running. Closing will end it.</key>
+	<string>“%@” is still running. Closing will end it.</string>
+	<key>“%@” was just started; it shows as running within a few seconds.</key>
+	<string>“%@” was just started; it shows as running within a few seconds.</string>
+	<key>⌘-click to open %@</key>
+	<string>⌘-click to open %@</string>
+	<key>⌘P Pin · Right-click for More</key>
+	<string>⌘P Pin · Right-click for More</string>
+</dict>
+</plist>

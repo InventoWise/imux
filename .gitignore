@@ -1,0 +1,8 @@
+.build/
+.swiftpm/
+*.xcodeproj
+.DS_Store
+assets/*.zip
+dist/
+.gate-logs/
+.release.env
