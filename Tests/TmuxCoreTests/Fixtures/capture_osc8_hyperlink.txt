@@ -1,0 +1,43 @@
+P1000p%begin 1792078166 276 0
+%end 1792078166 276 0
+%session-changed $0 fixture
+%output %0 \033[1m\033[7m%\033[27m\033[1m\033[0m                                                                               \015 \015
+%output %0 \015\033[0m\033[27m\033[24m\033[Jtester@mac mux % \033[K\033[?2004h
+%begin 1792078166 281 1
+%end 1792078166 281 1
+%output %0 plain line\015\012\033]8;;https://example.com\033\134LINK\033]8;;\033\134 after\015\012
+%window-renamed @0 sleep
+%begin 1792078167 283 1
+plain line
+]8;;https://example.com\LINK]8;;\ after
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+%end 1792078167 283 1
+%begin 1792078167 284 1
+after-capture
+%end 1792078167 284 1
+%begin 1792078167 285 1
+%end 1792078167 285 1
+%sessions-changed
+%exit
+\

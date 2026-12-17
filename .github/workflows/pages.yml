@@ -1,0 +1,36 @@
+# Website imux.iboto.org: publishes site/ to GitHub Pages as-is (static, no build step).
+# First-time setup: Settings → Pages → Source "GitHub Actions", Custom domain imux.iboto.org;
+# DNS for iboto.org: CNAME imux → <owner>.github.io.
+name: Pages
+
+on:
+  push:
+    branches: [main]
+    paths: ['site/**', '.github/workflows/pages.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  deploy:
+    # Publishes only from the public repository (Pages on private repos needs a paid plan).
+    if: github.repository == 'InventoWise/imux'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+      - id: deployment
+        uses: actions/deploy-pages@v4

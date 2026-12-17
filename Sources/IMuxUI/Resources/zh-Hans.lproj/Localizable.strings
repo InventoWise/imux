@@ -1,0 +1,1358 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ (existing session)</key>
+	<string>%@（已有会话）</string>
+	<key>%@ (not you; ending it needs sudo)</key>
+	<string>%@（不是你，结束它需要 sudo）</string>
+	<key>%@ (will be created)</key>
+	<string>%@（将新建）</string>
+	<key>%@ did not stop within 5 seconds, so it was not rerun. Click again, or handle it in the pane.</key>
+	<string>%@ 5 秒内没有停下，没有重跑：可以再点一次，或转到 pane 手动处理</string>
+	<key>%@ did not stop within 5 seconds. Click again to send another Ctrl-C, or handle it in the pane.</key>
+	<string>%@ 5 秒内没有停下：可以再点一次（再发一次 Ctrl-C），或转到 pane 手动处理</string>
+	<key>%@ did not stop. Click Reclaim again to send another Ctrl-C, or end it in the terminal.</key>
+	<string>%@ 没有停下：可以再点一次回收（再发一次 Ctrl-C），或在终端里手动结束</string>
+	<key>%@ didn't stop</key>
+	<string>%@ 没有停下</string>
+	<key>%@ exited, %@</key>
+	<string>%@ 已退出，%@</string>
+	<key>%@ failed</key>
+	<string>%@失败</string>
+	<key>%@ failed: %@</key>
+	<string>%1$@失败：%2$@</string>
+	<key>%@ failed: the connection to tmux may be lost</key>
+	<string>%@失败：与 tmux 的连接可能已断开</string>
+	<key>%@ is running here and will be stopped first</key>
+	<string>当前 pane 正在运行 %@，点了会先停止它</string>
+	<key>%@ is running here. Quit it to run a script</key>
+	<string>当前 pane 正在运行 %@，退出后才能运行</string>
+	<key>%@ is running in it and will be stopped.</key>
+	<string>里面正在运行 %@，关闭后它会被结束。</string>
+	<key>%@ is running in the foreground, so nothing was sent</key>
+	<string>前台在跑 %@，没有发送</string>
+	<key>%@ is running in the foreground; choosing a command only copies it.</key>
+	<string>前台在运行 %@，选中的命令只复制。</string>
+	<key>%@ lines</key>
+	<string>%@ 行</string>
+	<key>%@ more…</key>
+	<string>还有 %@ 条…</string>
+	<key>%@ printed an error, %@</key>
+	<string>%@ 输出了报错，%@</string>
+	<key>%@ · running for %@</key>
+	<string>%1$@ · 已运行 %2$@</string>
+	<key>%@ · window %lld · %@</key>
+	<string>%1$@ · 窗口 %2$lld · %3$@</string>
+	<key>%@, %lld sessions</key>
+	<string>%@，%lld 个会话</string>
+	<key>%@, copied</key>
+	<string>%@，已复制</string>
+	<key>%@. This command is hidden (%@); remove the rule under Not Collected in the command panel.</key>
+	<string>%1$@。这一条已隐藏（%2$@）；规则在命令面板的「不再收录」里移除</string>
+	<key>%@: %@ → %@ (grows again as it runs)</key>
+	<string>%1$@：%2$@ → %3$@（会随运行回升）</string>
+	<key>%lld commands</key>
+	<string>%lld 条命令</string>
+	<key>%lld days</key>
+	<string>%lld 天</string>
+	<key>%lld days ago</key>
+	<string>%lld 天前</string>
+	<key>%lld h %lld min</key>
+	<string>%1$lld 时 %2$lld 分</string>
+	<key>%lld hidden</key>
+	<string>已隐藏 %lld</string>
+	<key>%lld hours</key>
+	<string>%lld 小时</string>
+	<key>%lld hours ago</key>
+	<string>%lld 小时前</string>
+	<key>%lld items</key>
+	<string>%lld 项</string>
+	<key>%lld listening</key>
+	<string>%lld 个监听</string>
+	<key>%lld min %lld s</key>
+	<string>%1$lld 分 %2$lld 秒</string>
+	<key>%lld minutes</key>
+	<string>%lld 分钟</string>
+	<key>%lld minutes ago</key>
+	<string>%lld 分钟前</string>
+	<key>%lld months ago</key>
+	<string>%lld 个月前</string>
+	<key>%lld not collected</key>
+	<string>不再收录 %lld</string>
+	<key>%lld open panes still use the old shell hook, so features like click-to-move-cursor aren't active yet.</key>
+	<string>%lld 个已打开的 pane 仍在使用旧版 shell 钩子，单击定位光标等功能尚未生效。</string>
+	<key>%lld panes are running a program and will reload once they return to the prompt.</key>
+	<string>%lld 个 pane 正在运行程序，返回命令提示符后自动加载。</string>
+	<key>%lld results in all commands</key>
+	<string>在全部命令中找到 %lld 条</string>
+	<key>%lld running</key>
+	<string>%lld 个在运行</string>
+	<key>%lld sessions can be restored from Auto Backup</key>
+	<string>有 %lld 个 session 可以按自动备份恢复</string>
+	<key>%lld sessions have new output</key>
+	<string>%lld 个会话有新输出</string>
+	<key>%lld/%lld running</key>
+	<string>%1$lld/%2$lld 在运行</string>
+	<key>(This command is no longer in the command book)</key>
+	<string>（这条命令已不在记事本里）</string>
+	<key>, </key>
+	<string>、</string>
+	<key>A new session for each command</key>
+	<string>每条命令各开一个会话</string>
+	<key>A pane is reporting exit codes.</key>
+	<string>已有 pane 上报退出码。</string>
+	<key>A project keeps commands you start together, like a server, its tunnel and its worker, so you can start them all at once.</key>
+	<string>分组把要一起启动的命令放在一起，比如服务、它的隧道和后台任务，可以一键全部启动。</string>
+	<key>A tmux-based terminal for macOS. tmux is the source of truth for sessions.</key>
+	<string>基于 tmux 的 macOS 终端，会话状态以 tmux 为准。</string>
+	<key>AI assistant</key>
+	<string>AI 助手</string>
+	<key>About iMux</key>
+	<string>关于 iMux</string>
+	<key>Active</key>
+	<string>生效</string>
+	<key>Add</key>
+	<string>添加</string>
+	<key>Add Command</key>
+	<string>添加命令</string>
+	<key>Add Command…</key>
+	<string>添加命令…</string>
+	<key>Add Manually…</key>
+	<string>手动添加…</string>
+	<key>Add to Project</key>
+	<string>加入分组</string>
+	<key>Add “%@” as a Command…</key>
+	<string>添加“%@”为命令…</string>
+	<key>Added to project “%@”</key>
+	<string>已加入分组「%@」</string>
+	<key>Adds a faint red background to lines that start with ERROR, FATAL, Error:, panic: or Traceback. Text colors stay as the program printed them. It can also mark error-looking lines in files you print.</key>
+	<string>给以 ERROR、FATAL、Error:、panic: 或 Traceback 开头的行加一层淡红底色，文字颜色保持程序原样。打印出来的文件里长得像报错的行也会被标上。</string>
+	<key>After updating, the hook reloads in open panes; panes running a program reload once they return to the prompt. Unsent input in idle panes is cleared.</key>
+	<string>更新后在已打开的 pane 中重新加载钩子；正在运行程序的 pane 返回命令提示符后加载。空闲 pane 中尚未回车的输入会被清除。</string>
+	<key>After you confirm once, future hook updates and reloads happen automatically when iMux starts, without asking.</key>
+	<string>确认一次后，钩子的后续更新与重新加载在 iMux 启动时自动完成，不再询问。</string>
+	<key>Afterwards iMux rebuilds the sessions from the auto backup and restarts the commands the Runbook knows about.</key>
+	<string>之后 iMux 会按自动备份把会话建回来，并重新启动运行手册里记着的命令。</string>
+	<key>All</key>
+	<string>全部</string>
+	<key>All %lld sessions end immediately, along with every program in them. This cannot be undone, and unsaved work will be lost.</key>
+	<string>全部 %lld 个会话会被立刻结束，其中所有程序一起结束。这一步不可撤销，未保存的工作会丢失。</string>
+	<key>All running</key>
+	<string>全部在运行</string>
+	<key>All sessions in the auto backup are open</key>
+	<string>自动备份里的 session 都已打开</string>
+	<key>Already running</key>
+	<string>已在运行</string>
+	<key>Also available in System Settings › General › Language &amp; Region › Applications.</key>
+	<string>也可在「系统设置 › 通用 › 语言与地区 › 应用」中设置。</string>
+	<key>Another iMux is using the command book; read-only here.</key>
+	<string>另一个 iMux 正在使用命令记事本，这里只读</string>
+	<key>Another tmux client is attached to this session. The window size is shared, so iMux leaves it alone rather than shrink the other terminal.</key>
+	<string>这个会话还被别的 tmux 客户端连着。window 尺寸是共享状态，iMux 不会改动它，以免压小对方的终端。</string>
+	<key>Appearance</key>
+	<string>外观</string>
+	<key>Applied</key>
+	<string>应用完成</string>
+	<key>Applies to Open Panes Too</key>
+	<string>已打开的 pane 同步生效</string>
+	<key>Apply Now</key>
+	<string>立即应用</string>
+	<key>Apply the New Hook</key>
+	<string>应用新版钩子</string>
+	<key>Applying…</key>
+	<string>正在应用…</string>
+	<key>Asked to switch to %@ (if keyboard focus didn't follow, click the terminal)</key>
+	<string>已请求切到 %@（键盘焦点若没跟上，点一下终端）</string>
+	<key>Automatic from Now On</key>
+	<string>此后自动完成</string>
+	<key>Automatically check for updates</key>
+	<string>自动检查更新</string>
+	<key>Back</key>
+	<string>后退</string>
+	<key>Back to Terminal</key>
+	<string>回到终端</string>
+	<key>Back to Terminal (Esc)</key>
+	<string>回到终端（Esc）</string>
+	<key>Back to session “%@”</key>
+	<string>回到会话「%@」</string>
+	<key>Bell</key>
+	<string>响铃</string>
+	<key>Benefit</key>
+	<string>收益</string>
+	<key>Better Terminal Input</key>
+	<string>终端输入增强</string>
+	<key>Bold Input</key>
+	<string>输入内容加粗显示</string>
+	<key>Can't read this folder</key>
+	<string>读不了这个目录</string>
+	<key>Cancel</key>
+	<string>取消</string>
+	<key>Check Again</key>
+	<string>重新检测</string>
+	<key>Check failed</key>
+	<string>没查成</string>
+	<key>Check failed: %@</key>
+	<string>没查成：%@</string>
+	<key>Check failed; status unknown</key>
+	<string>没查成，状态未知</string>
+	<key>Check for Updates</key>
+	<string>检查更新</string>
+	<key>Check for iMux Updates…</key>
+	<string>检查 iMux 新版本…</string>
+	<key>Checked, nothing found</key>
+	<string>查过，没有结果</string>
+	<key>Checking for a new version of iMux…</key>
+	<string>正在检查 iMux 新版本…</string>
+	<key>Checking who listens on %@…</key>
+	<string>正在查 %@ 的监听者…</string>
+	<key>Checking…</key>
+	<string>正在查…</string>
+	<key>Checks once a day.</key>
+	<string>每天检查一次。</string>
+	<key>Choose…</key>
+	<string>选择…</string>
+	<key>Clear Auto Backup</key>
+	<string>清空自动备份</string>
+	<key>Clear filter</key>
+	<string>清除筛选</string>
+	<key>Cleared the auto backup. Open sessions keep being backed up. %@</key>
+	<string>已清空自动备份，已打开的 session 会继续自动备份。%@</string>
+	<key>Click Install tmux and iMux installs it with Homebrew, then connects. Or run this in Terminal:</key>
+	<string>点「安装 tmux」，iMux 会用 Homebrew 装好并自动连上。也可以在终端运行：</string>
+	<key>Click Install tmux to install a current version with Homebrew. Or run this in Terminal:</key>
+	<string>点「安装 tmux」用 Homebrew 装一份新版本。也可以在终端运行：</string>
+	<key>Click Upgrade tmux and iMux upgrades it with Homebrew, then connects. Or run this in Terminal:</key>
+	<string>点「升级 tmux」，iMux 会用 Homebrew 升级并自动连上。也可以在终端运行：</string>
+	<key>Click again to reverse the order</key>
+	<string>再点一次反向排序</string>
+	<key>Click in the command you are editing to move the cursor before that character, without stepping with the arrow keys.</key>
+	<string>在正在编辑的命令上单击，光标移至该字符前，无需用方向键逐字移动。</string>
+	<key>Click to Move the Cursor</key>
+	<string>单击定位光标</string>
+	<key>Click to copy</key>
+	<string>点击复制</string>
+	<key>Close (Esc)</key>
+	<string>关闭（Esc）</string>
+	<key>Close File Browser</key>
+	<string>关闭文件浏览器</string>
+	<key>Close Settings (Esc)</key>
+	<string>关闭设置（Esc）</string>
+	<key>Close Tunnel (Ctrl-C)</key>
+	<string>断开隧道（Ctrl-C）</string>
+	<key>Close Window</key>
+	<string>关闭 window</string>
+	<key>Close Window…</key>
+	<string>关闭 window…</string>
+	<key>Close window “%@”?</key>
+	<string>关闭 window「%@」？</string>
+	<key>Closing the pane</key>
+	<string>关闭 pane</string>
+	<key>Closing the window</key>
+	<string>关闭 window</string>
+	<key>Command</key>
+	<string>命令</string>
+	<key>Command History</key>
+	<string>命令历史</string>
+	<key>Command History of This Session</key>
+	<string>这个会话的命令历史</string>
+	<key>Command book save failed: %@. The data is still in memory; it retries on the next change.</key>
+	<string>命令记事本保存失败：%@。数据还在内存里，下次有改动时重试</string>
+	<key>Command copied</key>
+	<string>已复制命令</string>
+	<key>Commands that run in iMux for more than 30 seconds are recorded here automatically, grouped by folder.</key>
+	<string>在 iMux 里运行超过 30 秒的命令会自动记到这里，按目录归组。</string>
+	<key>Commands you pin, add by hand, run more than once, or that are running now show up here.</key>
+	<string>固定的、手动添加的、跑过不止一次的、正在运行的命令会出现在这里。</string>
+	<key>Commands you start together</key>
+	<string>一起启动的几条命令</string>
+	<key>Commands you type are shown in bold, so commands stand apart from output when you scroll back.</key>
+	<string>输入的命令以粗体显示，回看历史时可直接区分命令与输出。</string>
+	<key>Complete and Run…</key>
+	<string>补全后运行…</string>
+	<key>Confirm Ending %@ (%@)</key>
+	<string>确认结束 %1$@（%2$@）</string>
+	<key>Confirmed</key>
+	<string>已查实</string>
+	<key>Connected to an isolated socket (MUX_SOCKET=%@), so updates are not checked.</key>
+	<string>连接的是隔离 socket（MUX_SOCKET=%@），不检查更新。</string>
+	<key>Connecting to tmux failed: %@</key>
+	<string>连接 tmux 失败：%@</string>
+	<key>Connecting to tmux…</key>
+	<string>正在连接 tmux…</string>
+	<key>Connecting…</key>
+	<string>连接中…</string>
+	<key>Container</key>
+	<string>容器</string>
+	<key>Copied</key>
+	<string>已复制</string>
+	<key>Copied: %@</key>
+	<string>已复制：%@</string>
+	<key>Copy</key>
+	<string>复制</string>
+	<key>Copy %@</key>
+	<string>拷贝 %@</string>
+	<key>Copy Absolute Path</key>
+	<string>复制绝对路径</string>
+	<key>Copy Address localhost:%@</key>
+	<string>复制地址 localhost:%@</string>
+	<key>Copy Command</key>
+	<string>复制命令</string>
+	<key>Copy Command Line</key>
+	<string>复制命令行</string>
+	<key>Copy Folder</key>
+	<string>复制目录</string>
+	<key>Copy Link</key>
+	<string>拷贝链接</string>
+	<key>Copy PID</key>
+	<string>复制 PID</string>
+	<key>Copy Path</key>
+	<string>拷贝路径</string>
+	<key>Copy Relative Path</key>
+	<string>复制相对路径</string>
+	<key>Copy a Command to Run Yourself</key>
+	<string>复制可自己跑的命令</string>
+	<key>Copy cd Command</key>
+	<string>复制 cd 命令</string>
+	<key>Copy docker ps</key>
+	<string>复制 docker ps</string>
+	<key>Copy docker stop %@</key>
+	<string>复制 docker stop %@</string>
+	<key>Copy sudo Command</key>
+	<string>复制 sudo 命令</string>
+	<key>Could not write: %@</key>
+	<string>写入失败：%@</string>
+	<key>Couldn't confirm PID %@ is still the same process (the probe failed), so no signal was sent</key>
+	<string>没能确认 PID %@ 还是不是原来那个进程（探测没查成），没有发信号</string>
+	<key>Couldn't create a session: %@</key>
+	<string>没能新建会话：%@</string>
+	<key>Couldn't jump there</key>
+	<string>跳转没接上</string>
+	<key>Couldn't start the tmux upgrade session.</key>
+	<string>没能建立 tmux 升级会话。</string>
+	<key>Couldn't understand tmux's reply: %@</key>
+	<string>看不懂 tmux 的回报：%@</string>
+	<key>Couldn't update iMux: %@</key>
+	<string>iMux 更新失败：%@</string>
+	<key>Created session %@, but couldn't connect</key>
+	<string>新建了会话 %@，但没能连上</string>
+	<key>Creating the session</key>
+	<string>新建会话</string>
+	<key>Current folder %@</key>
+	<string>当前目录 %@</string>
+	<key>Current folder, where the terminal is</key>
+	<string>当前目录，是终端当前所在的目录</string>
+	<key>Current folder; double-click to cd here in the terminal</key>
+	<string>当前目录，双击在终端 cd 到这里</string>
+	<key>Custom references already exist in %@. iMux neither adds nor removes them.</key>
+	<string>%@ 中已有自定义引用，iMux 不追加也不删除。</string>
+	<key>Dark</key>
+	<string>深色</string>
+	<key>Database</key>
+	<string>数据库</string>
+	<key>Default socket: running tmux in a terminal reaches this same server.</key>
+	<string>默认 socket：在终端里直接运行 tmux，连的就是这个 server。</string>
+	<key>Defaults to the login shell (%@).</key>
+	<string>默认使用 login shell（%@）。</string>
+	<key>Delete Project</key>
+	<string>删除分组</string>
+	<key>Deleted project “%@”. %@</key>
+	<string>已删除分组「%1$@」。%2$@</string>
+	<key>Detach %lld Other Terminals (Fixes a Shrunken Screen)</key>
+	<string>踢掉其他 %lld 个终端（修复画面被压小）</string>
+	<key>Detaching other terminals</key>
+	<string>踢掉其他终端</string>
+	<key>Detaching other terminals failed: couldn't identify this connection</key>
+	<string>踢掉其他终端失败：认不出自己的连接</string>
+	<key>Detected</key>
+	<string>已生效</string>
+	<key>Dev server</key>
+	<string>开发服务</string>
+	<key>Development</key>
+	<string>开发版本</string>
+	<key>Development build, so updates are not checked.</key>
+	<string>开发构建，不检查更新。</string>
+	<key>Discard Changes</key>
+	<string>放弃修改</string>
+	<key>Discard unsaved changes?</key>
+	<string>放弃未保存的修改？</string>
+	<key>Disconnected</key>
+	<string>连接已断开</string>
+	<key>Disconnected from tmux</key>
+	<string>与 tmux 的连接已断开</string>
+	<key>Disconnected from tmux (%@)</key>
+	<string>与 tmux 的连接已断开（%@）</string>
+	<key>Dismiss</key>
+	<string>关闭这条提示</string>
+	<key>Display language</key>
+	<string>显示语言</string>
+	<key>Don't know how to rerun it</key>
+	<string>不知道怎么重跑</string>
+	<key>Done</key>
+	<string>完成</string>
+	<key>Done. Switch back to iMux; it checks for tmux again automatically.</key>
+	<string>完成。切回 iMux 即可，它会自动重新检测 tmux。</string>
+	<key>Double-click or ↩ to Replace Input   ⌘↩ Replace and Run   Right-click to Copy</key>
+	<string>双击或 ↩ 替换当前输入   ⌘↩ 替换并运行   右键复制</string>
+	<key>Double-click to cd here</key>
+	<string>双击 cd 到这里</string>
+	<key>Double-click to cd to %@ in the terminal</key>
+	<string>双击在终端里 cd 到 %@</string>
+	<key>Download automatically and install on quit</key>
+	<string>自动下载并在退出时安装</string>
+	<key>Downloading iMux %@…</key>
+	<string>正在下载 iMux %@…</string>
+	<key>Downloading iMux %@… %@%%</key>
+	<string>正在下载 iMux %@…%@%%</string>
+	<key>Each folder gets a new session.</key>
+	<string>每个目录新开一个会话。</string>
+	<key>Each session keeps its own command history. After a session is restored, ↑ brings back that session's commands first; the title bar's ⌄ lists and searches them.</key>
+	<string>每个会话记一份自己的命令历史。会话恢复后按 ↑ 先出来的是这个会话的命令；标题栏的 ⌄ 可以列出和搜索。</string>
+	<key>Edit</key>
+	<string>编辑</string>
+	<key>Edit Command</key>
+	<string>编辑命令</string>
+	<key>Edit Project</key>
+	<string>编辑分组</string>
+	<key>Editor</key>
+	<string>编辑器</string>
+	<key>Edit…</key>
+	<string>编辑…</string>
+	<key>Enable for %@</key>
+	<string>接入 %@</string>
+	<key>Enable shell integration to see whether each command succeeded</key>
+	<string>接入 shell 集成，看每条命令的成败</string>
+	<key>Enabled</key>
+	<string>已接入</string>
+	<key>Enabled for %@. New panes pick it up automatically; open shells after running source %@.</key>
+	<string>已接入 %@，新开的 pane 自动生效，已开的 shell 执行 source %@ 后生效。</string>
+	<key>End</key>
+	<string>结束</string>
+	<key>End It (Ctrl-C)</key>
+	<string>结束它（Ctrl-C）</string>
+	<key>End Process</key>
+	<string>结束进程</string>
+	<key>End this pane?</key>
+	<string>结束这个 pane？</string>
+	<key>Everything recorded, including one-off commands</key>
+	<string>记下的所有命令，包括一次性的</string>
+	<key>Exit code %lld</key>
+	<string>退出码 %lld</string>
+	<key>Exited</key>
+	<string>已退出</string>
+	<key>Failure marks and click-to-move-cursor may not work</key>
+	<string>失败标记、单击定位光标可能不起作用</string>
+	<key>Files</key>
+	<string>文件</string>
+	<key>Files change only when you click a button. Removing the hook deletes only these two lines and the hook file.</key>
+	<string>只在点击按钮时修改；移除钩子只删除这两行与钩子文件。</string>
+	<key>Fills in the command line without pressing Return</key>
+	<string>只填进命令行，不回车</string>
+	<key>Filter Commands…</key>
+	<string>筛选命令…</string>
+	<key>Filter by port prefix or process name. Type a port that isn't listed and press Return to check it alone.</key>
+	<string>按端口号前缀或进程名筛选；输入一个列表里没有的端口按回车，单独查它</string>
+	<key>Filter commands</key>
+	<string>筛选命令</string>
+	<key>Filter commands to add</key>
+	<string>筛选要添加的命令</string>
+	<key>Filter this folder by name, hidden files included</key>
+	<string>按名字筛选这个目录，隐藏文件也会搜到</string>
+	<key>Finish the steps in Terminal, then switch back to iMux. It checks for tmux again automatically.</key>
+	<string>在终端里完成安装后切回 iMux，它会自动重新检测 tmux。</string>
+	<key>Finished</key>
+	<string>已结束</string>
+	<key>First recorded %@</key>
+	<string>首次记录 %@</string>
+	<key>Focused pane: %@ (scrollback + screen)</key>
+	<string>焦点 pane 共 %@（回看 + 屏幕）</string>
+	<key>Folder</key>
+	<string>目录</string>
+	<key>Folder %@</key>
+	<string>目录 %@</string>
+	<key>Folder copied</key>
+	<string>目录已复制</string>
+	<key>Folder not found: %@</key>
+	<string>目录不存在：%@</string>
+	<key>Folder not found: %@. You can still save it (it may be on an unmounted volume), but running it now will fail</key>
+	<string>目录不存在：%@。仍可保存（它可能在没挂载的卷上），但现在运行会失败</string>
+	<key>Force Quit (SIGKILL)</key>
+	<string>强制结束（SIGKILL）</string>
+	<key>Foreground command %@</key>
+	<string>前台命令 %@</string>
+	<key>Forward</key>
+	<string>前进</string>
+	<key>Found tmux %@ at %@, but iMux needs 3.3 or later.</key>
+	<string>找到的 tmux 是 %1$@（%2$@），iMux 需要 3.3 或更高。</string>
+	<key>Found tmux, but `tmux -V` didn't return within 5 seconds</key>
+	<string>找到了 tmux，但 `tmux -V` 5 秒内没有返回</string>
+	<key>Frequent</key>
+	<string>常用</string>
+	<key>From shell hook version 4, each command run in a session is recorded for that session.</key>
+	<string>从 shell 钩子 4 版起，每个会话执行过的命令都记在这个会话名下。</string>
+	<key>General</key>
+	<string>通用</string>
+	<key>Go to Pane</key>
+	<string>转到 pane</string>
+	<key>Held by PID %@, which belongs to another user; details need sudo.</key>
+	<string>被 PID %@ 占着，但它属于别的用户，需要 sudo 才看得到细节。</string>
+	<key>Hid “%@”. %@, or restore it under Hidden in the command panel.</key>
+	<string>已隐藏「%1$@」。%2$@，或在命令面板的「已隐藏」里恢复</string>
+	<key>Hidden</key>
+	<string>已隐藏</string>
+	<key>Hidden commands and rules that stop recording</key>
+	<string>已隐藏的命令与不再收录的规则</string>
+	<key>Hide</key>
+	<string>隐藏</string>
+	<key>Hide Hidden Files</key>
+	<string>不显示隐藏文件</string>
+	<key>Hide Hidden Files (⇧⌘.)</key>
+	<string>不显示隐藏文件（⇧⌘.）</string>
+	<key>Hide Sidebar</key>
+	<string>收起侧栏</string>
+	<key>Hide This Command</key>
+	<string>隐藏这一条</string>
+	<key>Highlight error lines</key>
+	<string>高亮报错行</string>
+	<key>History</key>
+	<string>记录</string>
+	<key>History per Session</key>
+	<string>每个会话自己的历史</string>
+	<key>Homebrew didn't finish (exit code %lld). The output is below; you can also run the command in Terminal.</key>
+	<string>Homebrew 没有完成（退出码 %lld）。输出在下面；也可以在终端运行命令。</string>
+	<key>Homebrew has tmux %@, but tmux is pinned (brew pin).</key>
+	<string>Homebrew 有 tmux %@，但 tmux 被固定在当前版本（brew pin）。</string>
+	<key>Homebrew has tmux %@. Running sessions keep going while it upgrades.</key>
+	<string>Homebrew 有新版本 tmux %@。升级时，正在运行的会话不受影响。</string>
+	<key>Homebrew isn't installed either. Click Install in Terminal… to install Homebrew and then tmux (it asks for your login password), or set up Homebrew yourself from brew.sh and run:</key>
+	<string>也没有找到 Homebrew。点「在终端中安装…」会先装 Homebrew 再装 tmux（过程中要输入登录密码）；也可以自己按 brew.sh 装好 Homebrew 后运行：</string>
+	<key>Hook</key>
+	<string>钩子</string>
+	<key>Hook removed. Custom references in %@ were left unchanged.</key>
+	<string>已移除钩子，%@ 中的自定义引用未改动。</string>
+	<key>Hook removed. Open shells stop reporting once their panes are reopened.</key>
+	<string>已移除钩子，已开的 shell 重开 pane 后停止。</string>
+	<key>Hook updated. New panes pick it up automatically; open shells after running source %@.</key>
+	<string>钩子已更新，新开的 pane 自动生效，已开的 shell 执行 source %@ 后生效。</string>
+	<key>Idle shell</key>
+	<string>空闲 shell</string>
+	<key>If iMux still finds the old one, put Homebrew's bin folder before %@ in your PATH.</key>
+	<string>如果 iMux 仍然找到旧的那一份，在 shell 配置里把 Homebrew 的 bin 目录放到 PATH 中 %@ 的前面。</string>
+	<key>Ignore</key>
+	<string>忽略</string>
+	<key>In a new session</key>
+	<string>进新会话</string>
+	<key>In tmux, but not in a pane iMux currently sees</key>
+	<string>在 tmux 里，但不在 iMux 当前看到的 pane 中</string>
+	<key>Incomplete</key>
+	<string>不完整</string>
+	<key>Input Method</key>
+	<string>输入法</string>
+	<key>Install and Relaunch</key>
+	<string>安装并重启</string>
+	<key>Install in Terminal…</key>
+	<string>在终端中安装…</string>
+	<key>Install steps are on the right.</key>
+	<string>右边有安装步骤。</string>
+	<key>Install tmux</key>
+	<string>安装 tmux</string>
+	<key>Installing iMux %@. iMux will relaunch…</key>
+	<string>正在安装 iMux %@，iMux 即将重启…</string>
+	<key>Installing tmux with Homebrew… This can take a few minutes.</key>
+	<string>正在用 Homebrew 安装 tmux…可能需要几分钟。</string>
+	<key>Interrupted (exit code %lld)</key>
+	<string>已中断（退出码 %lld）</string>
+	<key>Isolated socket (MUX_SOCKET): add the same -L in a terminal to reach this server.</key>
+	<string>隔离 socket（MUX_SOCKET）：在终端里加上同样的 -L 才能连到这个 server。</string>
+	<key>It is running in %@. To run another copy in iMux, use the context menu.</key>
+	<string>它正在 %@ 中运行。要在 iMux 里再起一份，用右键菜单</string>
+	<key>It is running in another terminal. To run another copy in iMux, use the context menu.</key>
+	<string>它正在别的终端中运行。要在 iMux 里再起一份，用右键菜单</string>
+	<key>It was installed with MacPorts. Upgrade it, then click Check Again:</key>
+	<string>它是用 MacPorts 装的。升级后点「重新检测」：</string>
+	<key>It won't rerun after stopping: %@</key>
+	<string>停止后不会自动重跑：%@</string>
+	<key>Its %lld windows stop immediately, along with every program in them. This cannot be undone, and unsaved work will be lost.</key>
+	<string>它里面的 %lld 个 window 会被立刻停止，其中所有程序一起结束。这一步不可撤销，未保存的工作会丢失。</string>
+	<key>Just now</key>
+	<string>刚刚</string>
+	<key>Keep Editing</key>
+	<string>继续编辑</string>
+	<key>Keeps your sessions running: iMux uses %@ until the server restarts.</key>
+	<string>会话照常保留：在 server 重启之前，iMux 改用 %@。</string>
+	<key>Keys like the arrows are echoed by the terminal as characters like ^[[A. They reach no program and do no harm; this is not an iMux error.</key>
+	<string>方向键等按键被终端原样显示成 ^[[A 这样的字符。它们没有发给任何程序，也不会造成影响——不是 iMux 出错。</string>
+	<key>Kill</key>
+	<string>终止</string>
+	<key>Kill Session…</key>
+	<string>终止会话…</string>
+	<key>Kill session “%@”?</key>
+	<string>终止会话「%@」？</string>
+	<key>Killing the session</key>
+	<string>终止会话</string>
+	<key>Language</key>
+	<string>语言</string>
+	<key>Last Seen</key>
+	<string>最近</string>
+	<key>Last checked: %@</key>
+	<string>上次检查：%@</string>
+	<key>Last seen %@</key>
+	<string>最近 %@</string>
+	<key>Later</key>
+	<string>稍后</string>
+	<key>Light</key>
+	<string>浅色</string>
+	<key>Listing listening ports…</key>
+	<string>正在列出监听的端口…</string>
+	<key>Listing sessions failed: %@</key>
+	<string>列出会话失败：%@</string>
+	<key>Log following pauses for a few seconds</key>
+	<string>日志跟随会中断几秒</string>
+	<key>Login shell not recognized. Only zsh and bash are supported.</key>
+	<string>未识别 login shell，仅支持 zsh 与 bash。</string>
+	<key>Manage…</key>
+	<string>管理…</string>
+	<key>Matching commands are no longer recorded</key>
+	<string>命中的命令不会再被记下来</string>
+	<key>Memory %@</key>
+	<string>内存 %@</string>
+	<key>Memory %@: %@</key>
+	<string>内存 %@：%@</string>
+	<key>Monitoring and logs</key>
+	<string>监控与日志</string>
+	<key>More</key>
+	<string>更多</string>
+	<key>More Actions</key>
+	<string>更多操作</string>
+	<key>Move %@ Down</key>
+	<string>下移 %@</string>
+	<key>Move %@ Up</key>
+	<string>上移 %@</string>
+	<key>Move to Its Own Session</key>
+	<string>移到单独的会话</string>
+	<key>Move to the Group of the Current Folder</key>
+	<string>归到当前目录所在组</string>
+	<key>Move to the Group of the Current Folder (%@)</key>
+	<string>归到当前目录所在组（%@）</string>
+	<key>Moving the window</key>
+	<string>移动 window</string>
+	<key>Name</key>
+	<string>名称</string>
+	<key>Name, command or folder</key>
+	<string>名称、命令或目录</string>
+	<key>Needs completing</key>
+	<string>需补全</string>
+	<key>Neither the hook file nor a reference in %@ exists.</key>
+	<string>钩子文件与 %@ 中的引用均不存在。</string>
+	<key>Never run</key>
+	<string>还没运行过</string>
+	<key>New Project</key>
+	<string>新建分组</string>
+	<key>New Project…</key>
+	<string>新建分组…</string>
+	<key>New Session</key>
+	<string>新建会话</string>
+	<key>New Session in Folder…</key>
+	<string>在文件夹中新建会话…</string>
+	<key>New Session in Folder… (⌘O)</key>
+	<string>在文件夹中新建会话…（⌘O）</string>
+	<key>New Session in This Folder</key>
+	<string>在此目录新建会话</string>
+	<key>New Session in ~</key>
+	<string>在 ~ 新建会话</string>
+	<key>New Version</key>
+	<string>新版本</string>
+	<key>New output</key>
+	<string>有新输出</string>
+	<key>New panes pick it up right away.</key>
+	<string>新建的 pane 立即生效。</string>
+	<key>New session in %@</key>
+	<string>在 %@ 新建会话</string>
+	<key>New session: the command succeeded, but %@ isn't in the snapshot</key>
+	<string>新建会话：命令成功了，但快照里找不到 %@</string>
+	<key>New session: tmux didn't report its name</key>
+	<string>新建会话：tmux 没有回报新会话的名字</string>
+	<key>Next Match (↩)</key>
+	<string>下一处（↩）</string>
+	<key>No TCP ports are listening</key>
+	<string>没有正在监听的 TCP 端口</string>
+	<key>No commands match “%@”</key>
+	<string>没有匹配“%@”的命令</string>
+	<key>No commands recorded for this session yet</key>
+	<string>这个会话还没有记录到命令</string>
+	<key>No commands recorded yet. Commands that run in iMux for more than 30 seconds appear here automatically.</key>
+	<string>还没有收录任何命令。在 iMux 里运行超过 30 秒的命令会自动出现在这里。</string>
+	<key>No commands to add</key>
+	<string>没有可以添加的命令</string>
+	<key>No commands yet</key>
+	<string>还没有命令</string>
+	<key>No commands yet. Add some below.</key>
+	<string>还没有命令。从下面添加。</string>
+	<key>No commands yet. Right-click a command and choose Add to Project.</key>
+	<string>还没有命令。在命令上右键「加入分组」。</string>
+	<key>No frequent commands yet</key>
+	<string>还没有常用命令</string>
+	<key>No matches</key>
+	<string>没有匹配的文件</string>
+	<key>No matching ports or processes</key>
+	<string>没有匹配的端口或进程</string>
+	<key>No matching ports. Press Return to check %@ alone.</key>
+	<string>没有匹配的端口，按回车单独查 %@</string>
+	<key>No matching sessions</key>
+	<string>没有匹配的会话</string>
+	<key>No matching settings</key>
+	<string>没有匹配的设置</string>
+	<key>No pane has focus. Click the terminal you want to use first.</key>
+	<string>当前没有焦点 pane，先点一下要用的终端</string>
+	<key>No programs can be restarted safely</key>
+	<string>没有可以安全重启的程序</string>
+	<key>No projects yet</key>
+	<string>还没有分组</string>
+	<key>No results</key>
+	<string>无结果</string>
+	<key>No sessions available</key>
+	<string>没有可用的会话</string>
+	<key>No sessions yet</key>
+	<string>还没有会话</string>
+	<key>No start time was captured, so only the command name is compared; a reused PID could be mistaken.</key>
+	<string>没采到启动时间，这次只比命令名——pid 若被复用可能认错</string>
+	<key>Not Collected</key>
+	<string>不再收录</string>
+	<key>Not checked yet.</key>
+	<string>尚未检查更新。</string>
+	<key>Not connected</key>
+	<string>未连接</string>
+	<key>Not connected to tmux</key>
+	<string>没有连上 tmux</string>
+	<key>Not detected</key>
+	<string>未检测到</string>
+	<key>Not enabled</key>
+	<string>未接入</string>
+	<key>Not in the listening list</key>
+	<string>不在监听列表中</string>
+	<key>Not running</key>
+	<string>未运行</string>
+	<key>Not shown in the list, but still recorded</key>
+	<string>不在列表里显示，仍会继续记录</string>
+	<key>Notes</key>
+	<string>备注</string>
+	<key>Nothing listens on this port now. It was taken when the error happened and released by the time you checked.</key>
+	<string>这个端口现在没人监听——报错时占着、你查时已经放了。</string>
+	<key>OK</key>
+	<string>好</string>
+	<key>Only hidden files here</key>
+	<string>这里只有隐藏文件</string>
+	<key>Open</key>
+	<string>打开</string>
+	<key>Open %@ in File Browser</key>
+	<string>在文件浏览器里打开 %@</string>
+	<key>Open %@ in Finder</key>
+	<string>在访达中打开 %@</string>
+	<key>Open %lld folders in iMux?</key>
+	<string>在 iMux 中打开 %lld 个目录？</string>
+	<key>Open Settings…</key>
+	<string>去设置…</string>
+	<key>Open brew.sh</key>
+	<string>打开 brew.sh</string>
+	<key>Open in %@</key>
+	<string>在 %@ 中打开</string>
+	<key>Open in %@ (Default)</key>
+	<string>在 %@ 中打开（默认）</string>
+	<key>Open in Browser</key>
+	<string>在浏览器中打开</string>
+	<key>Open in File Browser</key>
+	<string>在文件浏览器里打开</string>
+	<key>Open in Finder</key>
+	<string>在访达中打开</string>
+	<key>Open panes still use the old shell hook, so features like click-to-move-cursor aren't active yet.</key>
+	<string>已打开的 pane 仍在使用旧版 shell 钩子，单击定位光标等功能尚未生效。</string>
+	<key>Open with Default App</key>
+	<string>用默认 App 打开</string>
+	<key>Open “%@” in iMux?</key>
+	<string>在 iMux 中打开「%@」？</string>
+	<key>Options are on the right.</key>
+	<string>处理办法在右边。</string>
+	<key>Origin</key>
+	<string>来源</string>
+	<key>Other program</key>
+	<string>其他程序</string>
+	<key>Outside start folder</key>
+	<string>起始目录外</string>
+	<key>Outside this session’s starting folder (%@).
+Sidebar groups follow the starting folder, not cd. To switch groups, right-click the path and choose “Move to the Group of the Current Folder”.</key>
+	<string>已离开这个 session 的起始目录（%@）。
+侧栏分组按起始目录，不跟 cd；要换组，右键路径选「归到当前目录所在组」。</string>
+	<key>Owner</key>
+	<string>归属</string>
+	<key>Owner unknown</key>
+	<string>归属未知</string>
+	<key>PID %@ is no longer the same process, so no signal was sent</key>
+	<string>PID %@ 已经不是原来那个进程了，没有发信号</string>
+	<key>Parent Folder</key>
+	<string>上级目录</string>
+	<key>Paste</key>
+	<string>粘贴</string>
+	<key>Pin</key>
+	<string>固定</string>
+	<key>Pinned</key>
+	<string>已固定</string>
+	<key>Pinned, running, added by hand, or run more than once</key>
+	<string>固定的、在运行的、手动添加的、跑过不止一次的</string>
+	<key>Port %@ is in use</key>
+	<string>端口 %@ 被占用</string>
+	<key>Port %@, %@, PID %@</key>
+	<string>端口 %1$@，%2$@，PID %3$@</string>
+	<key>Port conflict detected · port unknown</key>
+	<string>侦测到端口冲突 · 端口未知</string>
+	<key>Port or process</key>
+	<string>端口或进程</string>
+	<key>Ports</key>
+	<string>端口列表</string>
+	<key>Ports, conflict</key>
+	<string>端口列表，有冲突</string>
+	<key>Ports: conflict (⇧⌘P)</key>
+	<string>端口列表：有冲突（⇧⌘P）</string>
+	<key>Preparing iMux %@…</key>
+	<string>正在准备安装 iMux %@…</string>
+	<key>Press Ctrl-C in %@, then run in %@: %@</key>
+	<string>在 %1$@ 里按 Ctrl-C，然后在 %2$@ 运行：%3$@</string>
+	<key>Press Ctrl-C in %@.</key>
+	<string>在 %@ 里按 Ctrl-C。</string>
+	<key>Previous Match (⇧↩)</key>
+	<string>上一处（⇧↩）</string>
+	<key>Probe unavailable: %@</key>
+	<string>探测不可用：%@</string>
+	<key>Project name</key>
+	<string>分组名称</string>
+	<key>Project “%@” has no commands to start</key>
+	<string>分组「%@」里没有可启动的命令</string>
+	<key>Projects</key>
+	<string>分组</string>
+	<key>Quick Launch…</key>
+	<string>快速启动…</string>
+	<key>Ran %lld times</key>
+	<string>运行 %lld 次</string>
+	<key>Ran %lld times, last at %@</key>
+	<string>运行过 %1$lld 次，最近一次 %2$@</string>
+	<key>Reconnect</key>
+	<string>重新连接</string>
+	<key>Refresh</key>
+	<string>刷新</string>
+	<key>Refresh (refreshes every 4 seconds while visible)</key>
+	<string>刷新（可见时每 4 秒自动刷新）</string>
+	<key>Regrouping</key>
+	<string>归组</string>
+	<key>Reloaded the hook in %lld panes; it takes effect from the next prompt.</key>
+	<string>已在 %lld 个 pane 中重新加载钩子，从下一个命令提示符起生效。</string>
+	<key>Reloads Automatically</key>
+	<string>自动重新加载</string>
+	<key>Remote</key>
+	<string>远程</string>
+	<key>Remote %@</key>
+	<string>远程 %@</string>
+	<key>Remote: %@</key>
+	<string>远程：%@</string>
+	<key>Remove</key>
+	<string>移除</string>
+	<key>Remove %@</key>
+	<string>移除 %@</string>
+	<key>Remove Hook</key>
+	<string>移除钩子</string>
+	<key>Remove from “%@”</key>
+	<string>从「%@」移出</string>
+	<key>Removed from “%@”</key>
+	<string>已从「%@」移出</string>
+	<key>Rename</key>
+	<string>重命名</string>
+	<key>Rename Session</key>
+	<string>重命名会话</string>
+	<key>Rename Window</key>
+	<string>重命名 window</string>
+	<key>Rename…</key>
+	<string>重命名…</string>
+	<key>Renaming</key>
+	<string>重命名</string>
+	<key>Reopen…</key>
+	<string>重新打开…</string>
+	<key>Repair Hook</key>
+	<string>修复钩子</string>
+	<key>Replace Current Input</key>
+	<string>替换当前输入</string>
+	<key>Replace and Run</key>
+	<string>替换并运行</string>
+	<key>Reports the exit code of every command, for the command status bar and failure marks in the sidebar.</key>
+	<string>上报每条命令的退出码，用于命令状态条与侧栏的失败标记。</string>
+	<key>Requests in progress are interrupted; the service stops for a few seconds and the port is briefly unavailable</key>
+	<string>正在处理的请求会中断；服务会停几秒，端口短暂不可用</string>
+	<key>Reran in %@: %@</key>
+	<string>已在 %1$@ 重跑：%2$@</string>
+	<key>Restart</key>
+	<string>重启</string>
+	<key>Restart %@ (reclaims very little)…</key>
+	<string>重启 %@（可回收很少）…</string>
+	<key>Restart %@ to reclaim memory?</key>
+	<string>重启 %@ 回收内存？</string>
+	<key>Restart %@, reclaiming about %@…</key>
+	<string>重启 %1$@，回收约 %2$@…</string>
+	<key>Restart %@, reclaiming up to %@…</key>
+	<string>重启 %1$@，最多回收 %2$@…</string>
+	<key>Restart Commands Lost with the Terminal…</key>
+	<string>重启随终端丢失的命令…</string>
+	<key>Restart Now</key>
+	<string>立即重启</string>
+	<key>Restart Server</key>
+	<string>重启 server</string>
+	<key>Restart the %lld Commands That Were Running…</key>
+	<string>重启上次在运行的 %lld 项…</string>
+	<key>Restart the tmux server?</key>
+	<string>重启 tmux server？</string>
+	<key>Restart tmux Server…</key>
+	<string>重启 tmux server…</string>
+	<key>Restarting iMux Isn't Enough</key>
+	<string>重启 iMux 不能代替这一步</string>
+	<key>Restarting the server ends every tmux session and the programs running in them. iMux asks before doing it and never does it on its own.</key>
+	<string>重启 server 会结束所有 tmux 会话和其中正在运行的程序。iMux 会先问你，绝不自动重启。</string>
+	<key>Restore Pane (⇧⌘↩)</key>
+	<string>还原 pane（⇧⌘↩）</string>
+	<key>Restore Sessions…</key>
+	<string>恢复 session…</string>
+	<key>Restore the Last %lld Sessions…</key>
+	<string>恢复上次的 %lld 个会话…</string>
+	<key>Restored %lld sessions and their commands from the auto backup.</key>
+	<string>已从自动备份恢复 %lld 个 session，命令也已重新启动。</string>
+	<key>Restored %lld sessions from the auto backup.</key>
+	<string>已从自动备份恢复 %lld 个 session。</string>
+	<key>Restored %lld sessions from the auto backup. The commands that were running can be restarted from the card in the sidebar.</key>
+	<string>已从自动备份恢复 %lld 个 session。原来在跑的命令可以从左栏的卡片重新启动。</string>
+	<key>Restored sessions from the auto backup, but %lld windows couldn't be created. See Runbook ▸ Auto Backup.</key>
+	<string>已从自动备份恢复 session，但有 %lld 个 window 没能建起来，见 Runbook ▸ 自动备份。</string>
+	<key>Review and Restore…</key>
+	<string>查看并恢复…</string>
+	<key>Risks</key>
+	<string>风险</string>
+	<key>Rule removed. %@</key>
+	<string>已移除规则。%@</string>
+	<key>Run</key>
+	<string>运行</string>
+	<key>Run Another Copy in iMux</key>
+	<string>在 iMux 里再起一份</string>
+	<key>Runbook</key>
+	<string>运行手册</string>
+	<key>Runbook scope</key>
+	<string>运行手册范围</string>
+	<key>Running</key>
+	<string>运行中</string>
+	<key>Running from the source directory, so updates are not checked.</key>
+	<string>从源码目录运行，不检查更新。</string>
+	<key>Running in %@</key>
+	<string>在 %@ 中运行</string>
+	<key>Running in another terminal</key>
+	<string>在别的终端运行</string>
+	<key>Runs</key>
+	<string>次数</string>
+	<key>Runs source %@ in idle panes; panes running a program do it once they return to the prompt. Unsent input in idle panes is cleared.</key>
+	<string>在空闲的 pane 中执行 source %@；正在运行程序的 pane 返回命令提示符后执行。空闲 pane 中尚未回车的输入会被清除。</string>
+	<key>SIGTERM was sent, but the process is still running</key>
+	<string>发过 SIGTERM，进程还在</string>
+	<key>Save</key>
+	<string>保存</string>
+	<key>Save Running Commands as Project…</key>
+	<string>把在运行的存为分组…</string>
+	<key>Save and Run</key>
+	<string>保存并运行</string>
+	<key>Search</key>
+	<string>搜索</string>
+	<key>Search %@ history</key>
+	<string>搜索 %@ 的命令历史</string>
+	<key>Search sessions</key>
+	<string>搜索会话</string>
+	<key>Search sessions…</key>
+	<string>搜索会话…</string>
+	<key>Search settings</key>
+	<string>搜索设置</string>
+	<key>Search terminal</key>
+	<string>搜索终端</string>
+	<key>Search this folder</key>
+	<string>搜索这个目录</string>
+	<key>Search this pane (⌘F). Return: next match, Shift-Return: previous, Esc: clear</key>
+	<string>在这个 pane 里搜索（⌘F）。↩ 下一处，⇧↩ 上一处，Esc 清空</string>
+	<key>Searches all commands by name, command, folder, project or session. ↑↓ to select, Return to run.</key>
+	<string>按名称、命令、目录、分组或 session 搜索全部命令。↑↓ 选择，回车运行。</string>
+	<key>Searches session names, window names and folders.</key>
+	<string>按会话名、window 名和目录搜索。</string>
+	<key>Sending the signal failed (the process may have exited)</key>
+	<string>发信号失败（进程可能已经退出）</string>
+	<key>Sends Ctrl-C to %@ and waits for the prompt (same as pressing Ctrl-C in the terminal)</key>
+	<string>对 %@ 发 Ctrl-C，等回到提示符（与在终端里按 Ctrl-C 相同）</string>
+	<key>Sends Ctrl-C, waits for the prompt, then runs %@.</key>
+	<string>先发 Ctrl-C，等回到提示符，再运行 %@。</string>
+	<key>Sent SIGKILL</key>
+	<string>已发送 SIGKILL</string>
+	<key>Sent SIGTERM</key>
+	<string>已发送 SIGTERM</string>
+	<key>Session “%@” not found</key>
+	<string>找不到会话「%@」</string>
+	<key>Sessions run in tmux, so quitting and relaunching does not interrupt them.</key>
+	<string>会话运行在 tmux 中，退出与重启不会中断。</string>
+	<key>Settings</key>
+	<string>设置</string>
+	<key>Settings…</key>
+	<string>设置…</string>
+	<key>Shell Config Stays Untouched</key>
+	<string>不修改 shell 配置</string>
+	<key>Shell Integration</key>
+	<string>Shell 集成</string>
+	<key>Shell Integration Settings…</key>
+	<string>Shell 集成设置…</string>
+	<key>Shell integration is incomplete</key>
+	<string>Shell 集成不完整</string>
+	<key>Shells run in tmux, so restarting iMux doesn't restart them; the old hook stays loaded.</key>
+	<string>shell 运行在 tmux 中，重启 iMux 不会重启 shell，已加载的旧钩子仍然有效。</string>
+	<key>Show All</key>
+	<string>查看全部</string>
+	<key>Show Hidden Files</key>
+	<string>显示隐藏文件</string>
+	<key>Show Hidden Files (⇧⌘.)</key>
+	<string>显示隐藏文件（⇧⌘.）</string>
+	<key>Show Runbook</key>
+	<string>显示运行手册</string>
+	<key>Show Sidebar</key>
+	<string>展开侧栏</string>
+	<key>Show in Finder</key>
+	<string>在 Finder 中显示</string>
+	<key>Show listening ports (⇧⌘P)</key>
+	<string>查看监听的端口（⇧⌘P）</string>
+	<key>Show saved commands (⇧⌘R)</key>
+	<string>显示运行手册（⇧⌘R）</string>
+	<key>Show where it runs</key>
+	<string>查看在哪运行</string>
+	<key>Shown in the Runbook and used as the window name. Leave it empty to name it after the command.</key>
+	<string>显示在运行手册里，启动时也用作 window 名。留空则按命令自动生成。</string>
+	<key>Silent</key>
+	<string>静默</string>
+	<key>Size set by another client</key>
+	<string>尺寸由其他客户端决定</string>
+	<key>Skip This Version</key>
+	<string>跳过此版本</string>
+	<key>Sort by %@</key>
+	<string>按 %@ 排序</string>
+	<key>Sort by %@, ascending</key>
+	<string>按 %@ 排序，升序</string>
+	<key>Sort by %@, descending</key>
+	<string>按 %@ 排序，降序</string>
+	<key>Splitting</key>
+	<string>分屏</string>
+	<key>Start</key>
+	<string>启动</string>
+	<key>Start All</key>
+	<string>全部启动</string>
+	<key>Start All (%lld)</key>
+	<string>全部启动（%lld）</string>
+	<key>Start All…</key>
+	<string>全部启动…</string>
+	<key>Start in Order</key>
+	<string>按顺序启动</string>
+	<key>Start one in a terminal with tmux new -s &lt;name&gt;</key>
+	<string>先在终端里 tmux new -s &lt;name&gt;</string>
+	<key>Start the commands in this project that aren't running (shows a list first)</key>
+	<string>启动这一组里没在运行的命令（先给清单）</string>
+	<key>Started</key>
+	<string>已启动</string>
+	<key>Started %@</key>
+	<string>启动于 %@</string>
+	<key>Starting %@</key>
+	<string>启动 %@</string>
+	<key>Starting folder: %@
+Sessions in this group start here, and new windows start here too.
+Running cd in the terminal doesn’t change the group. To switch groups, right-click the session and choose “Move to the Group of the Current Folder”.</key>
+	<string>起始目录：%@
+这一组的 session 从这里开始，新开的 window 也从这里起步。
+终端里 cd 不改变分组；要换组，在 session 右键菜单选「归到当前目录所在组」。</string>
+	<key>Status</key>
+	<string>状态</string>
+	<key>Still running the older version; tmux on disk is %@. It switches over after all sessions are closed, or restart the server now.</key>
+	<string>仍在运行旧版本，磁盘上的 tmux 已是 %@。所有会话关闭后才会换成新版本，也可以现在重启 server。</string>
+	<key>Stop</key>
+	<string>停止</string>
+	<key>Stop %@ (Ctrl-C)</key>
+	<string>停止 %@（Ctrl-C）</string>
+	<key>Stop %@ and run the script?</key>
+	<string>停止 %@ 并运行 script？</string>
+	<key>Stop %@, freeing %@ (won't rerun)…</key>
+	<string>停止 %1$@，释放 %2$@（不会自动重跑）…</string>
+	<key>Stop %@?</key>
+	<string>停止 %@？</string>
+	<key>Stop (Ctrl-C)</key>
+	<string>停止（Ctrl-C）</string>
+	<key>Stop Collecting %@</key>
+	<string>不再收录 %@</string>
+	<key>Stop Collecting This Command</key>
+	<string>不再收录这条命令</string>
+	<key>Stop and Run</key>
+	<string>停止并运行</string>
+	<key>Stopped %@ (%@ is back at the prompt)</key>
+	<string>已停止 %1$@（%2$@ 已回到提示符）</string>
+	<key>Stopped %@, freeing about %@</key>
+	<string>已停止 %1$@，释放约 %2$@</string>
+	<key>Stops it, then reruns in %@: %@</key>
+	<string>停止后在 %1$@ 重跑：%2$@</string>
+	<key>Switch to English when entering the terminal</key>
+	<string>进入终端时切到英文输入法</string>
+	<key>Switch to It</key>
+	<string>切到它</string>
+	<key>Switches once to your English keyboard layout (such as ABC) when the keyboard moves into the terminal from elsewhere. You can still switch back to Chinese any time. Clicking between split panes doesn't switch.</key>
+	<string>键盘焦点从别处进入终端时，切一次到英文键盘布局（如 ABC），之后随时可以手动切回中文。在分屏的 pane 之间点来点去不切。</string>
+	<key>System</key>
+	<string>跟随系统</string>
+	<key>Takes effect after iMux restarts. Sessions keep running in tmux.</key>
+	<string>重启 iMux 后生效，会话在 tmux 中继续运行。</string>
+	<key>Takes effect in new panes, or after running source rc in an open shell.</key>
+	<string>新开 pane 或在已开的 shell 中 source rc 后生效。</string>
+	<key>Terminal</key>
+	<string>终端</string>
+	<key>Terminal's current folder</key>
+	<string>当前终端目录</string>
+	<key>The command book file couldn't be opened (%@); this session keeps it in memory only.</key>
+	<string>命令记事本文件打不开（%@），本次只记在内存里</string>
+	<key>The command book file couldn't be read, and another iMux is using it; read-only here.</key>
+	<string>命令记事本文件读不懂，而另一个 iMux 正在使用它；这里只读</string>
+	<key>The command book file couldn't be read. It was moved to %@ and a blank one was started.</key>
+	<string>命令记事本文件读不懂，已挪到 %@，从空白开始</string>
+	<key>The command book has not recorded this command yet (it ran for under 30 seconds), so it can't be rerun</key>
+	<string>命令记事本还没收录这条命令（运行不到 30 秒），不知道怎么重跑</string>
+	<key>The command book was written by a newer iMux (version %lld); read-only here, and it won't be changed.</key>
+	<string>命令记事本由更新版本的 iMux 写入（版本 %lld），这里只读，不会改动它</string>
+	<key>The command contains a redacted secret, so it can't be rerun automatically</key>
+	<string>命令里有被隐去的密钥，不能自动重跑</string>
+	<key>The command still contains “%@”. Fill it in before running.</key>
+	<string>命令里还有「%@」，补全后才能运行</string>
+	<key>The container stops and starts again; the service is unavailable meanwhile</key>
+	<string>容器会被停止再启动，期间服务不可用</string>
+	<key>The hook file is from an older iMux. Updating replaces only that file.</key>
+	<string>钩子文件来自旧版 iMux，更新只替换该文件。</string>
+	<key>The hook file is in place and referenced from %@.</key>
+	<string>钩子文件已就绪，%@ 已引用。</string>
+	<key>The hook file or its reference in %@ is incomplete.</key>
+	<string>钩子文件或 %@ 中的引用不完整。</string>
+	<key>The hook itself. Overwritten on update, deleted on removal.</key>
+	<string>钩子本体，更新时覆盖，移除时删除。</string>
+	<key>The last check failed (%@); below is the result from %@</key>
+	<string>最近一次没查成（%1$@），下面是 %2$@ 的结论</string>
+	<key>The last check failed: %@</key>
+	<string>最近一次没查成：%@</string>
+	<key>The last command failed (exit code %lld), %@</key>
+	<string>上一条命令失败（退出码 %lld），%@</string>
+	<key>The last upgrade didn't finish (exit code %lld). The output is in the %@ session.</key>
+	<string>上次升级没有完成（退出码 %lld），输出在 %@ 会话里。</string>
+	<key>The new shell hook lets you place the cursor on the command line with the mouse, just like a regular text field.</key>
+	<string>新版 shell 钩子支持用鼠标在命令行中定位光标，编辑方式与普通输入框一致。</string>
+	<key>The next server runs tmux %@.</key>
+	<string>新的 server 将运行 tmux %@。</string>
+	<key>The process tree couldn't be read, so the owner is unknown</key>
+	<string>进程树没查成，归属未知</string>
+	<key>The public address may change (ngrok's free plan gets a new URL on every restart)</key>
+	<string>公开地址可能会变（ngrok 免费版每次重启换 URL）</string>
+	<key>The script was not sent.</key>
+	<string>命令未发送。</string>
+	<key>The status bar, failure marks, and click-to-move-cursor all rely on it</key>
+	<string>状态条、失败标记、单击定位光标都靠它</string>
+	<key>The terminal is in this folder</key>
+	<string>终端当前就在这个目录</string>
+	<key>The tunnel disconnects and reconnects</key>
+	<string>隧道会断开后重连</string>
+	<key>Theme</key>
+	<string>主题</string>
+	<key>These two lines are appended at the end; the file is backed up as .imux-backup first.</key>
+	<string>末尾追加以下两行，修改前备份为 .imux-backup。</string>
+	<key>This development build has no update feed, so updates are not checked.</key>
+	<string>开发构建未配置更新源，不检查更新。</string>
+	<key>This folder is empty</key>
+	<string>这个目录是空的</string>
+	<key>This is Docker's port-forwarding process, but no container publishes this port. It may be Docker's own service; don't end it.</key>
+	<string>这是 Docker 的端口转发进程，但没有容器在发布这个端口——可能是 Docker 自己的服务，别结束它</string>
+	<key>This is Docker's port-forwarding process, but the container name wasn't found. Find it with docker ps, then docker stop it.</key>
+	<string>这是 Docker 的端口转发进程，没查到容器名：用 docker ps 找到容器后 docker stop</string>
+	<key>This is Docker's port-forwarding process. Stop the container %@, not this.</key>
+	<string>这是 Docker 的端口转发进程：要停的是容器 %@，不是它</string>
+	<key>This is a port-forwarding-only ssh (-N); it prints nothing once connected, and the tunnel is working. Ctrl-C closes the tunnel. To keep it in the background and use this pane, use -fN instead of -N next time.</key>
+	<string>这是只做端口转发的 ssh（-N），连上后本来就不输出任何东西，隧道正在工作。按 Ctrl-C 会断开隧道；想让它在后台跑、这个 pane 继续用，下次把 -N 换成 -fN。</string>
+	<key>This is the last window in this session. Ending it also ends the session.</key>
+	<string>这是这个会话最后一个 window，结束它会一并结束会话。</string>
+	<key>This process belongs to %@; it needs sudo</key>
+	<string>这个进程属于 %@，需要 sudo</string>
+	<key>This session no longer exists</key>
+	<string>这个会话已经不在了</string>
+	<key>This session uses %@</key>
+	<string>这个会话共 %@</string>
+	<key>This session: %@</key>
+	<string>这个会话 %@</string>
+	<key>This session: %@
+Click to reclaim memory</key>
+	<string>这个会话 %@
+点击回收内存</string>
+	<key>This session: %@. Reclaim memory</key>
+	<string>这个会话 %@，回收内存</string>
+	<key>This table comes from this command. Click to copy.</key>
+	<string>这张表来自这条命令，点击复制</string>
+	<key>To use this pane, press Ctrl-C to end it (the program stops). To keep it running, open a new pane instead.</key>
+	<string>要用这个 pane 就按 Ctrl-C 结束它（程序会停止）；想让它继续跑，新开一个 pane 再操作。</string>
+	<key>Took %@</key>
+	<string>耗时 %@</string>
+	<key>Try Again</key>
+	<string>重试</string>
+	<key>Tunnel</key>
+	<string>隧道</string>
+	<key>Undo from the command panel (or press ⌘Z while it is open)</key>
+	<string>可在命令面板点「撤销」恢复（面板开着时也可按 ⌘Z）</string>
+	<key>Undone</key>
+	<string>已撤销</string>
+	<key>Unhide</key>
+	<string>恢复</string>
+	<key>Unknown; the check failed</key>
+	<string>未知，没查成</string>
+	<key>Unpin</key>
+	<string>取消固定</string>
+	<key>Unread output</key>
+	<string>有未看输出</string>
+	<key>Update Complete</key>
+	<string>更新完成</string>
+	<key>Update Hook</key>
+	<string>更新钩子</string>
+	<key>Update Now</key>
+	<string>立即更新</string>
+	<key>Update available</key>
+	<string>可更新</string>
+	<key>Update checking has not started.</key>
+	<string>更新检查未启动。</string>
+	<key>Updates</key>
+	<string>更新</string>
+	<key>Updating replaces only %@. Remove it any time in Settings → Shell Integration.</key>
+	<string>更新仅替换 %@。可在「设置 → Shell 集成」中随时移除。</string>
+	<key>Updating…</key>
+	<string>正在更新…</string>
+	<key>Upgrade tmux</key>
+	<string>升级 tmux</string>
+	<key>Upgrading doesn't touch the tmux server that's already running or the programs inside it. If iMux still can't connect afterwards, quit all tmux sessions when convenient so the server restarts on the new version.</key>
+	<string>升级不影响已经在运行的 tmux server 和里面的程序。如果升级后 iMux 仍然连不上，等方便时退出所有 tmux 会话，让 server 以新版本重新启动。</string>
+	<key>Upgrading in the %@ session…</key>
+	<string>正在 %@ 会话里升级…</string>
+	<key>Use the Matching tmux</key>
+	<string>使用匹配的 tmux</string>
+	<key>Use tmux %@</key>
+	<string>使用 tmux %@</string>
+	<key>User</key>
+	<string>用户</string>
+	<key>Using %@ now, about %@ after its last start; about %@ can be reclaimed. Usage grows again as it runs.</key>
+	<string>现在 %1$@，上次启动后约 %2$@，可回收约 %3$@。重启后会随运行回升。</string>
+	<key>Using %@ now, about %@ after its last start; very little can be reclaimed. Usage grows again as it runs.</key>
+	<string>现在 %1$@，上次启动后约 %2$@，可回收很少。重启后会随运行回升。</string>
+	<key>Using %@ now, about %@ at startup; about %@ can be reclaimed. Usage grows again as it runs.</key>
+	<string>现在 %1$@，启动时约 %2$@，可回收约 %3$@。重启后会随运行回升。</string>
+	<key>Using %@ now, about %@ at startup; very little can be reclaimed. Usage grows again as it runs.</key>
+	<string>现在 %1$@，启动时约 %2$@，可回收很少。重启后会随运行回升。</string>
+	<key>Using %@ now. It started before iMux began watching, so its startup usage is unknown: restarting frees at most %@, and it takes some back once it starts again. After one restart, iMux remembers its startup usage and gives an accurate estimate next time.</key>
+	<string>现在 %1$@。它在 iMux 开始观察之前就已启动，不知道刚启动时占多少：重启最多释放 %2$@，重新启动后会再占用一部分。重启一次之后，iMux 会记住它刚启动时的占用，下次给出准确的估算。</string>
+	<key>Using %@ now; all of it is freed when stopped.</key>
+	<string>现在 %@，停止后全部释放。</string>
+	<key>Version</key>
+	<string>版本</string>
+	<key>View</key>
+	<string>查看</string>
+	<key>Warning</key>
+	<string>警告</string>
+	<key>What it's for, what to check before running it…</key>
+	<string>做什么用的、运行前要注意什么…</string>
+	<key>When this list was taken</key>
+	<string>这份列表的时刻</string>
+	<key>Window “%@” (shell only)</key>
+	<string>window「%@」（只开 shell）</string>
+	<key>Working Folder</key>
+	<string>工作目录</string>
+	<key>You can reconnect on the right.</key>
+	<string>可以在右边重新连接。</string>
+	<key>Your shell setup may be slow to start, or tmux may be stuck. Click Check Again in a moment.</key>
+	<string>可能是 shell 配置启动太慢，或者 tmux 卡住了。稍后点「重新检测」。</string>
+	<key>Zoomed</key>
+	<string>已放大</string>
+	<key>a command timed out with no reply</key>
+	<string>命令超时无应答</string>
+	<key>appearance, theme, dark, light, system, language, input method, keyboard, english, terminal, error, highlight</key>
+	<string>外观, 主题, 深色, 浅色, 暗色, 跟随系统, 语言, 输入法, 键盘, 英文, 终端, 报错, 错误, 高亮</string>
+	<key>cd Here</key>
+	<string>cd 到这里</string>
+	<key>cd to %@ in the terminal</key>
+	<string>在终端里 cd 到 %@</string>
+	<key>didn't finish within 10 seconds</key>
+	<string>10 秒内没有完成</string>
+	<key>foreground process</key>
+	<string>前台进程</string>
+	<key>iMux %@ is available. Sessions keep running in tmux while iMux relaunches.</key>
+	<string>有新版本 iMux %@。重启 iMux 时，会话继续在 tmux 里运行。</string>
+	<key>iMux %@ is downloaded. Relaunch to finish; sessions keep running in tmux.</key>
+	<string>iMux %@ 已下载，重启即可完成安装；会话继续在 tmux 里运行。</string>
+	<key>iMux can't reach that server to restart it. When convenient, end its sessions from the Terminal where they run (or run tmux kill-server there), then click Check Again.</key>
+	<string>iMux 无法连到这个 server 去重启它。方便时在运行这些会话的终端里结束它们（或在那里运行 tmux kill-server），然后点「重新检测」。</string>
+	<key>iMux found %@, but it can't talk to the tmux server that's already running. The server was most likely started by a different version of tmux.</key>
+	<string>iMux 找到的是 %@，但它和已经在运行的 tmux server 说不上话。这个 server 多半是另一个版本的 tmux 启动的。</string>
+	<key>iMux found %@, but the tmux server that's already running is version %@. The two can't talk to each other; this usually happens when tmux is upgraded while the server keeps running.</key>
+	<string>iMux 找到的是 %@，但已经在运行的 tmux server 是 %@ 版本，两者连不上。通常是升级了 tmux、而旧的 server 还在运行。</string>
+	<key>iMux is up to date.</key>
+	<string>iMux 已是最新版本。</string>
+	<key>iMux uses the tmux installed on your Mac (3.3 or later) and couldn't find it.</key>
+	<string>iMux 用的是你 Mac 上安装的 tmux（需要 3.3 或更高），但没有找到。</string>
+	<key>ls -la (hidden files, details)</key>
+	<string>ls -la（含隐藏、详细）</string>
+	<key>ls -lh (readable sizes)</key>
+	<string>ls -lh（大小可读）</string>
+	<key>lsof gave no details, but netstat still sees this port in use</key>
+	<string>lsof 没给出细节，netstat 仍看见这个端口被占着</string>
+	<key>shell, zsh, bash, hook, osc 133, exit code, status bar, failed, zshrc, bashrc</key>
+	<string>shell, zsh, bash, 钩子, osc 133, 退出码, 状态条, 失败, zshrc, bashrc</string>
+	<key>ssh may still be connecting, or the connection is stuck. Wait a moment, or press Ctrl-C to give up (if connected but stuck, press Return, ~, . in turn to force a disconnect).</key>
+	<string>ssh 可能还在连接，或连接已经卡住。等一会儿；不想等就按 Ctrl-C 放弃（已连上但卡住时，依次按 回车、~、. 可以强制断开）。</string>
+	<key>tail -f (follow)</key>
+	<string>tail -f（跟随）</string>
+	<key>tmux %@ is installed.</key>
+	<string>tmux %@ 已安装。</string>
+	<key>tmux %@ is installed. The running tmux server is still %@; it switches over after all sessions are closed.</key>
+	<string>tmux %@ 已安装。正在运行的 tmux server 仍是 %@，所有会话关闭后才会换成新版本。</string>
+	<key>tmux (not in a current pane)</key>
+	<string>tmux（不在当前 pane 中）</string>
+	<key>tmux didn't report where the new window is</key>
+	<string>tmux 没有回报新 window 的位置</string>
+	<key>tmux has no sessions right now; the server exits on its own when the last one closes.</key>
+	<string>tmux 里现在没有会话：最后一个会话关掉时，server 会自己退出。</string>
+	<key>tmux is installed. Connecting…</key>
+	<string>tmux 已装好，正在连接…</string>
+	<key>tmux is needed first</key>
+	<string>需要先装好 tmux</string>
+	<key>tmux is unavailable</key>
+	<string>tmux 不可用</string>
+	<key>tmux isn't responding (the server may be stuck). Click Reconnect in a moment.</key>
+	<string>tmux 没有响应（server 可能卡住了），稍后再点「重新连接」</string>
+	<key>tmux name %@. Double-click the title to rename.</key>
+	<string>tmux 名 %@，双击标题改名</string>
+	<key>tmux not found</key>
+	<string>找不到 tmux</string>
+	<key>tmux sessions are saved here automatically, so you can restore them after the tmux server is gone.</key>
+	<string>tmux 的 session 自动保存在这里，tmux server 没了之后可以从这里恢复。</string>
+	<key>tmux upgrade didn't finish (exit code %lld). The output is in the %@ session; close it when you're done.</key>
+	<string>tmux 升级没有完成（退出码 %lld）。输出留在 %@ 会话里，看完可以关掉它。</string>
+	<key>tmux versions don't match</key>
+	<string>tmux 版本不一致</string>
+	<key>under a minute</key>
+	<string>不到 1 分钟</string>
+	<key>version, tmux, socket, update, upgrade, new version</key>
+	<string>版本, tmux, socket, 更新, 升级, 新版本</string>
+	<key>“%@” holds the foreground and isn't reading keyboard input</key>
+	<string>「%@」占着前台，没有在读键盘输入</string>
+	<key>“%@” is still running. Closing will end it.</key>
+	<string>「%@」还在运行，关闭会终止它。</string>
+	<key>“%@” was just started; it shows as running within a few seconds.</key>
+	<string>「%@」刚启动，几秒内会显示为运行中。</string>
+	<key>⌘-click to open %@</key>
+	<string>⌘ 点击打开 %@</string>
+	<key>⌘P Pin · Right-click for More</key>
+	<string>⌘P 固定 · 右键更多</string>
+</dict>
+</plist>

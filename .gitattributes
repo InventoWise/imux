@@ -1,0 +1,7 @@
+# Auto detect text files and perform LF normalization
+* text=auto
+
+# Protocol fixtures must be kept byte-for-byte.
+# tmux control mode ends lines with CRLF, and CRLF handling is exactly what ControlFrameDecoder is tested on —
+# letting git normalize to LF would turn the fixtures into lying samples and the tests would mean nothing.
+Tests/TmuxCoreTests/Fixtures/** -text

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%@ couldn't start</key>
+	<string>%@ couldn't start</string>
+	<key>%@ couldn't start: %@</key>
+	<string>%@ couldn't start: %@</string>
+	<key>%@ timed out</key>
+	<string>%@ timed out</string>
+	<key>The docker command is unavailable</key>
+	<string>The docker command is unavailable</string>
+	<key>Unrecognized last column</key>
+	<string>Unrecognized last column</string>
+	<key>docker didn't respond (the daemon may not be running)</key>
+	<string>docker didn't respond (the daemon may not be running)</string>
+</dict>
+</plist>

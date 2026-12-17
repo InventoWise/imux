@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>iMux — tmux without learning tmux</title>
+<meta name="description" content="A native macOS terminal whose sessions live in tmux. Quit, crash or update the app — every shell keeps running. Free and open source.">
+<meta property="og:title" content="iMux — tmux without learning tmux">
+<meta property="og:description" content="A native macOS terminal whose sessions live in tmux. Quit the app, your shells keep running.">
+<meta property="og:image" content="https://imux.iboto.org/icon.png">
+<meta property="og:url" content="https://imux.iboto.org/">
+<meta name="theme-color" content="#0d0f13">
+<link rel="icon" href="favicon.png">
+<link rel="alternate" hreflang="zh-Hans" href="https://imux.iboto.org/zh/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="wrap nav">
+  <a class="brand" href="./"><img src="icon.png" alt="">iMux</a>
+  <nav class="nav-links">
+    <a class="hide-sm" href="#how">How it works</a>
+    <a class="hide-sm" href="#features">Features</a>
+    <a href="https://github.com/InventoWise/imux">GitHub</a>
+    <a href="zh/" lang="zh-Hans">中文</a>
+  </nav>
+</header>
+
+<main>
+<div class="hero">
+  <div class="wrap">
+    <img class="icon" src="icon.png" alt="iMux app icon">
+    <h1>tmux, <span class="accent">without learning tmux.</span></h1>
+    <p class="lead">A native macOS terminal whose sessions live in tmux. Quit, crash or update the app — every shell and every running program is still there when you come back.</p>
+    <div class="cta">
+      <a class="btn primary" href="https://github.com/InventoWise/imux-releases/releases/latest">Download for macOS</a>
+      <a class="btn" href="https://github.com/InventoWise/imux">View source on GitHub</a>
+    </div>
+    <div class="req">Free &amp; open source (Apache 2.0) · macOS 14+ · Apple silicon &amp; Intel · needs tmux 3.3+</div>
+
+    <div class="window" aria-label="Illustration of the iMux window">
+      <div class="side">
+        <div class="lights"><i></i><i></i><i></i></div>
+        <div class="search">Search sessions</div>
+        <div class="group">tester@mac ~</div>
+        <div class="row"><span class="dot idle"></span>scratch</div>
+        <div class="group">app-api</div>
+        <div class="row sel"><span class="dot"></span>api<small>:3000</small></div>
+        <div class="row"><span class="dot idle"></span>worker</div>
+        <div class="group">app-web</div>
+        <div class="row"><span class="dot"></span>web<small>:5173</small></div>
+        <div class="row"><span class="dot fail"></span>tests</div>
+      </div>
+      <div class="term">
+<span class="p">~/Projects/app-api %</span> pnpm dev<br>
+<span class="dim">&gt; tsx watch src/index.ts</span><br>
+<span class="ok">listening on :3000</span><br>
+<br>
+<span class="dim">──── iMux quit · Mac slept · iMux reopened 2 h later ────</span><br>
+<br>
+<span class="dim">[tsx] change in src/routes.ts, restarting…</span><br>
+<span class="ok">listening on :3000</span><br>
+<span class="cursor"></span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<section id="how">
+  <div class="wrap">
+    <h2>Your shells don't belong to a window</h2>
+    <p class="sub">iMux connects to tmux through its control mode (<code>tmux -CC</code>). tmux owns every session, window and pane; iMux just draws them.</p>
+    <div class="steps">
+      <div class="step"><div class="n">01</div><h3>Nothing is lost</h3><p>Quit iMux, let it crash, install an update. Dev servers, SSH sessions and long builds keep running inside tmux.</p></div>
+      <div class="step"><div class="n">02</div><h3>The tmux you already have</h3><p>Sessions made in iMux show up in <code>tmux ls</code> in any terminal — and the other way round. No lock-in, no private format.</p></div>
+      <div class="step"><div class="n">03</div><h3>Zero tmux knowledge</h3><p>No prefix keys, no <code>attach</code>. Create, rename, split and close with the mouse and the shortcuts you know.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="features">
+  <div class="wrap">
+    <h2>Built for people who run a lot of things</h2>
+    <p class="sub">Everything here is free. No account, no telemetry — the only thing iMux fetches is its update feed.</p>
+    <div class="grid">
+      <div class="card"><h3>Sessions by project</h3><p>The sidebar groups sessions by directory and searches session, window and folder names as you type.</p></div>
+      <div class="card"><h3>Ports view <kbd>⇧⌘P</kbd></h3><p>Every TCP listener on your Mac and the pane that owns it. Port already taken? Stop or restart the culprit in one click.</p></div>
+      <div class="card"><h3>Runbook <kbd>⇧⌘R</kbd></h3><p>The commands you start, grouped by project. Run them again in one click; bring last session's set back after a reboot.</p></div>
+      <div class="card"><h3>Shell integration</h3><p>Opt-in zsh / bash hooks: exit code and duration for every command, failures flagged in the sidebar, history per session.</p></div>
+      <div class="card"><h3>Native rendering</h3><p>SwiftUI + SwiftTerm. ⌘-click links, ⌘F search, right-click menus, light and dark, English and 简体中文.</p></div>
+      <div class="card"><h3>Quick launch <kbd>⇧⌘K</kbd></h3><p>Start a saved command from anywhere, or right-click a folder in Finder and choose <em>Open in iMux</em>.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <h2>Get started</h2>
+    <p class="sub">Signed with a Developer ID and notarized by Apple. Updates install when you quit, so running sessions are never interrupted.</p>
+    <div class="install">
+      <div class="card">
+        <h3>Install</h3>
+        <p>Download the <code>.dmg</code> from the <a href="https://github.com/InventoWise/imux-releases/releases/latest">latest release</a> and drag iMux into Applications. iMux uses your own tmux:</p>
+<pre>brew install tmux</pre>
+      </div>
+      <div class="card">
+        <h3>Build from source</h3>
+        <p>Xcode 26 / Swift 6.2. See the <a href="https://github.com/InventoWise/imux#readme">README</a> for tests and architecture.</p>
+<pre>git clone https://github.com/InventoWise/imux.git
+cd imux &amp;&amp; swift build
+./scripts/run-app.sh</pre>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 InventoWise LLC · Apache License 2.0 · iMux name and icon are trademarks of InventoWise LLC</span>
+    <span><a href="https://github.com/InventoWise/imux">GitHub</a> · <a href="https://github.com/InventoWise/imux/issues">Issues</a> · <a href="https://github.com/InventoWise/imux/tree/main/docs/release-notes">Release notes</a></span>
+  </div>
+</footer>
+
+</body>
+</html>

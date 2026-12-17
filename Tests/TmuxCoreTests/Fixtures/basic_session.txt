@@ -1,0 +1,15 @@
+P1000p%begin 1786297086 276 0
+%end 1786297086 276 0
+%session-changed $0 fixture
+%output %0 \033[1m\033[7m%\033[27m\033[1m\033[0m                                                                               \015 \015\015\033[0m\033[27m\033[24m\033[Jtester@mac mux % \033[K\033[?2004h
+%begin 1786297086 281 1
+%0|80x24
+%end 1786297086 281 1
+%begin 1786297087 282 1
+parse error: unknown command: bogus-command
+%error 1786297087 282 1
+%begin 1786297087 283 1
+%end 1786297087 283 1
+%sessions-changed
+%exit
+\

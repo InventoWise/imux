@@ -1,0 +1,28 @@
+P1000p%begin 1794375477 315 0
+%end 1794375477 315 0
+%session-changed $0 fixture
+%output %0 \033[1m\033[7m%\033[27m\033[1m\033[0m                                                                               \015 \015
+%window-renamed @0 zsh
+%output %0 \033]133;D;0\007\033]133;A;cl=m\007
+%output %0 \015\033[0m\033[27m\033[24m\033[Jtester@mac mux % \033[K
+%output %0 \033]133;B\007
+%output %0 \033[?2004h
+%begin 1794375478 322 1
+%end 1794375478 322 1
+%output %0 split: â”
+%window-renamed @0 bash
+%output %0 €â
+%begin 1794375478 323 1
+wait1
+%end 1794375478 323 1
+%output %0 –ˆ end\015\012
+%begin 1794375479 324 1
+wait2
+%end 1794375479 324 1
+%begin 1794375479 325 1
+after-split
+%end 1794375479 325 1
+%begin 1794375479 326 1
+%end 1794375479 326 1
+%exit
+\

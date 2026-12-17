@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Complete and run</key>
+	<string>Complete and run</string>
+	<key>Pinned</key>
+	<string>Pinned</string>
+	<key>Project %lld</key>
+	<string>Project %lld</string>
+	<key>Recently Run</key>
+	<string>Recently Run</string>
+	<key>Restore sessions from the auto backup</key>
+	<string>Restore sessions from the auto backup</string>
+	<key>Results</key>
+	<string>Results</string>
+	<key>Run and switch to it</key>
+	<string>Run and switch to it</string>
+	<key>Show where it runs</key>
+	<string>Show where it runs</string>
+	<key>Start project “%@”</key>
+	<string>Start project “%@”</string>
+	<key>Stop collecting %@</key>
+	<string>Stop collecting %@</string>
+	<key>Stop collecting this command: %@</key>
+	<string>Stop collecting this command: %@</string>
+	<key>Switch to the running window</key>
+	<string>Switch to the running window</string>
+</dict>
+</plist>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>%lld commands stopped by a system restart</key>
+	<string>%lld 个命令因系统重启终止</string>
+	<key>%lld commands stopped when %@ quit</key>
+	<string>%lld 个命令已随 %@ 终止</string>
+	<key>%lld commands stopped when the terminal closed</key>
+	<string>%lld 个命令已随终端终止</string>
+	<key>%lld commands stopped when tmux exited</key>
+	<string>%lld 个命令已随 tmux 终止</string>
+	<key>%lld days ago</key>
+	<string>%lld 天前</string>
+	<key>%lld hours ago</key>
+	<string>%lld 小时前</string>
+	<key>Complete and run</key>
+	<string>补全后运行</string>
+	<key>Pinned</key>
+	<string>已固定</string>
+	<key>Project %lld</key>
+	<string>分组 %lld</string>
+	<key>Recently Run</key>
+	<string>最近运行</string>
+	<key>Restore sessions from the auto backup</key>
+	<string>从自动备份恢复 session</string>
+	<key>Results</key>
+	<string>结果</string>
+	<key>Run and switch to it</key>
+	<string>运行并切过去</string>
+	<key>Show where it runs</key>
+	<string>查看它在哪里运行</string>
+	<key>Start project “%@”</key>
+	<string>启动分组「%@」</string>
+	<key>Stop collecting %@</key>
+	<string>不再收录 %@</string>
+	<key>Stop collecting this command: %@</key>
+	<string>不再收录这条命令：%@</string>
+	<key>Switch to the running window</key>
+	<string>切到正在运行的 window</string>
+</dict>
+</plist>
