@@ -53,8 +53,15 @@ enum FileCommands {
         return [group]
     }
 
+    /// SF Symbol for "Show in Finder". `finder` is missing on macOS 15 (CI runner 15.8.3:
+    /// `NSImage(systemSymbolName: "finder")` is nil) but present on 26, so fall back to a symbol
+    /// that exists back to macOS 14, the deployment target. `folder` itself is taken by the
+    /// adjacent "Copy Folder" item in the runbook row menu.
+    static let finderIcon: String =
+        NSImage(systemSymbolName: "finder", accessibilityDescription: nil) != nil ? "finder" : "folder.circle"
+
     static func showInFinder(_ path: String) -> BlockMenuItem {
-        BlockMenuItem(title: L10n.tr("Show in Finder", comment: "File menu"), icon: "finder") {
+        BlockMenuItem(title: L10n.tr("Show in Finder", comment: "File menu"), icon: finderIcon) {
             NSWorkspace.shared.activateFileViewerSelecting([URL(fileURLWithPath: path)])
         }
     }
