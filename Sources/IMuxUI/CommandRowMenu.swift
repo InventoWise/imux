@@ -48,7 +48,7 @@ struct CommandRowMenu: View {
         Divider()
         item(L10n.tr("Copy Command", comment: "Command menu"), "doc.on.doc") { copy(row.entry.command, L10n.tr("Command copied", comment: "Notice")) }
         item(L10n.tr("Copy Folder", comment: "Port menu"), "folder") { copy(row.entry.cwd, L10n.tr("Folder copied", comment: "Notice")) }
-        item(L10n.tr("Show in Finder", comment: "File menu"), "finder") {
+        item(L10n.tr("Show in Finder", comment: "File menu"), FileCommands.finderIcon) {
             NSWorkspace.shared.activateFileViewerSelecting([URL(fileURLWithPath: row.entry.cwd)])
         }
         Divider()
