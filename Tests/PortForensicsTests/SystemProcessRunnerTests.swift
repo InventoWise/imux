@@ -152,10 +152,10 @@ struct SystemProcessRunnerTests {
             Issue.record("Didn't return within 15 seconds — the SIGKILL backstop didn't take effect, run() is stuck"); return
         }
         #expect(result.timedOut == true)
-        // // Timeout 1s + SIGKILL grace period 1s + scheduling margin: not done within 2.5s means
-        // // the SIGKILL backstop didn't take effect — run() would stay stuck until sleep 30 ends,
-        // // and that isn't a "timeout", it is a fake timeout.
-        #expect(elapsed < .seconds(5))
+        // // Timeout 1s + SIGKILL grace period 1s = about 2s when idle. Without the backstop run() stays stuck until
+        // // sleep 30 ends, and that isn't a "timeout", it is a fake timeout. The bound only has to tell 2s from 30s:
+        // // 5s was too tight for a loaded CI runner (5.27s with 945 tests in parallel, 2026-12-22).
+        #expect(elapsed < .seconds(10))
 
         let pidText = try String(contentsOf: pidURL, encoding: .utf8)
             .trimmingCharacters(in: .whitespacesAndNewlines)
