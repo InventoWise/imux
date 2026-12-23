@@ -18,9 +18,10 @@
 
 ---
 
-<!-- 截图：把 2 倍图放到 docs/images/screenshot.png 后取消注释。
-<p align="center"><img src="docs/images/screenshot.png" width="900" alt="iMux 窗口"></p>
--->
+<p align="center">
+  <img src="docs/images/zh/window.png" width="900" alt="iMux 窗口：左侧按项目分组的会话，右侧是正在运行的开发服务器"><br>
+  <sub>示意图，照真实界面绘制，项目名为虚构。</sub>
+</p>
 
 ## 为什么做 iMux
 
@@ -34,14 +35,85 @@ iMux 是 tmux 的图形前端，通过 tmux **控制模式**（`tmux -CC`）连�
 
 ## 功能
 
-- **会话侧栏**：按项目目录分组，可就地搜索（session、window、目录名）。
-- **原生终端渲染**（[SwiftTerm](https://github.com/migueldeicaza/SwiftTerm)）：⌘ 点击开链接、⌘F 搜索、右键菜单、按会话的命令历史。
-- **Shell 集成**（zsh / bash，需手动接入）：每条命令的退出码和耗时，失败的命令在侧栏标出来。
-- **端口视图**（⇧⌘P）：本机全部 TCP 监听、各归哪个 pane，端口被占时一键停止 / 重启。
-- **运行手册**（⇧⌘R）：iMux 见你跑过的命令按项目归好，一键重跑；重启电脑后恢复上次的会话。
-- **快速启动**（⇧⌘K），以及 Finder 右键「在 iMux 中打开」。
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/zh/status.png" alt="一眼看出哪个终端出了问题">
+<h4>一眼看出哪个终端出了问题</h4>
+侧栏会标出失败的命令、自己退出的程序、还在跑但输出了报错的服务，以及每个会话的内存占用（超过 100MB 显示，超过 1GB 变红）。
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/zh/ports.png" alt="端口被谁占了，一查就知道">
+<h4>端口被谁占了，一查就知道</h4>
+端口被占时，iMux 会找出占用它的程序、目录和所在终端，可以跳过去、停止或重启。查看全部端口：<kbd>⇧⌘P</kbd>。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/zh/scripts.png" alt="在菜单里跑 package.json 脚本">
+<h4>在菜单里跑 package.json 脚本</h4>
+右键终端、会话或目录就能列出脚本，自动识别 pnpm、yarn、bun、npm。有程序在跑时会先问你要不要停。
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/zh/runbook.png" alt="电脑重启后，全部恢复回来">
+<h4>电脑重启后，全部恢复回来</h4>
+运行手册（<kbd>⇧⌘R</kbd>）会记下你跑过的服务、隧道、监听命令和各自的目录，重启后可以重建会话、重新启动这些命令。
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="docs/images/zh/files.png" alt="不用敲 cd、ls，也能翻目录">
+<h4>不用敲 cd、ls，也能翻目录</h4>
+点一下终端上方的路径就展开文件列表：搜索、排序、显示隐藏文件，一键让终端 cd 过去，右键文件可以查看、跟随或编辑。
+</td>
+<td width="50%" valign="top">
+<img src="docs/images/zh/mouse.png" alt="鼠标用起来和别的 Mac 应用一样">
+<h4>鼠标用起来和别的 Mac 应用一样</h4>
+选中文字就已经复制；⌘ 点击打开链接；<kbd>⌘F</kbd> 查找时所有匹配一起高亮；点一下正在输入的命令，光标就移过去。
+</td>
+</tr>
+</table>
+
+### 把终端交给你的编程 agent
+
+右键会话，点「拷贝 tmux api ($8)」，粘贴给 Codex、Claude Code 或任何能执行 shell 命令的 agent。它用普通的 tmux 命令直接在这个终端里操作，每一行你都看得到，随时可以接手。会话改名后 ID 也不变。
+
+<p align="center"><img src="docs/images/zh/agent.png" width="900" alt="把终端交给你的编程 agent"></p>
+
+### 还有这些
+
+- **侧栏搜索**：按会话、window、目录名查找；**快速启动**（<kbd>⇧⌘K</kbd>）：用键盘启动任何一条保存过的命令。
+- **每个会话单独的命令历史**，以及每条命令的退出码和耗时（需开启可选的 zsh / bash 钩子）。
+- **从 Finder 打开**：右键文件夹，选「在 iMux 中打开」。
+- **自动切到英文输入**：开着中文输入法进入终端时，自动切成英文。
+- **关之前先问你**：终止会话前列出会被停掉的程序，默认按钮是「取消」。
+- **运行手册不存密钥**：命令参数里的 token、密码会先去掉再保存。
+- **解释 `^[[A`**：程序没有在读键盘时，告诉你是哪个程序，以及怎么结束它。
 - **应用内更新**（[Sparkle](https://sparkle-project.org)）：退出时安装，不打断正在跑的会话。
-- 界面支持简体中文和英文，浅色 / 深色外观。
+- 原生渲染（[SwiftTerm](https://github.com/migueldeicaza/SwiftTerm)）；简体中文与英文；浅色 / 深色外观。
+
+## 和其他终端比一比
+
+现在用的终端已经够用，就不用换。下面是它们不一样的地方。
+
+| | iMux | iTerm2 | Warp | Wave | macOS 终端 |
+|---|---|---|---|---|---|
+| **退出 app 之后** | 程序继续运行 | 按 ⌘Q 默认会停掉程序；崩溃、升级后，或用 `tmux -CC` 启动时会保留 | 恢复窗口、标签页和最近的输出，运行中的程序不保留 | 本地程序只在 Wave 打开时运行；持久会话仅支持 SSH | 程序会被停掉 |
+| **电脑重启之后** | 重建会话和目录，确认后重新启动命令 | 恢复窗口和里面的内容 | 恢复窗口、标签页和最近的输出；保存的标签页配置可以运行命令 | 恢复已保存工作区的标签页、布局和历史 | macOS 可以重新打开窗口 |
+| **tmux** | 直接建立在 tmux 上，不用学命令 | 输入 `tmux -CC` 后变成原生窗口 | 当作普通程序运行 | 当作普通程序运行 | 当作普通程序运行 |
+| **端口被占用** | 告诉你是哪个程序、目录和终端，可直接停止或重启 | — | — | 有进程列表，可发送信号，不显示端口 | — |
+| **package.json 脚本** | 在右键菜单里直接列出 | — | — | — | — |
+| **内置 AI** | 没有；可以把终端交给你自己的 agent | 有 AI 对话，用自己的 key | 有，内置 agent | 有，用自己的 key | — |
+| **支持的系统** | macOS 14 及以上 | macOS | macOS、Windows、Linux | macOS、Windows、Linux | macOS |
+| **账号与源码** | 不用账号，开源 | 不用账号，开源 | 账号可选，客户端开源 | 不用账号，开源 | 系统自带 |
+
+**这些情况更适合用别的**
+
+- 想要终端里自带 AI：选 **Warp** 或 **Wave**
+- 要在 Windows 或 Linux 上用：选 **Warp** 或 **Wave**
+- 熟悉 tmux，而且想什么都能自己调：选 **iTerm2**
+
+<sub>依据各产品官方文档，核对于 2026 年 12 月 22 日。「—」表示这些文档里没有提到该功能。来源：<a href="https://iterm2.com/documentation-restoration.html">iTerm2 会话恢复</a>、<a href="https://iterm2.com/documentation-tmux-integration.html">iTerm2 tmux</a>、<a href="https://docs.warp.dev/terminal/sessions/session-restoration/">Warp 会话恢复</a>、<a href="https://docs.warp.dev/terminal/windows/tab-configs/">Warp 标签页配置</a>、<a href="https://docs.waveterm.dev/durable-sessions">Wave 持久会话</a>、<a href="https://docs.waveterm.dev/widgets">Wave 组件</a>、<a href="https://support.apple.com/guide/terminal/change-profiles-shell-settings-trmlshll/mac">Apple 终端</a>。发现过时的内容，欢迎<a href="https://github.com/InventoWise/imux/issues">告诉我们</a>。</sub>
 
 ## 系统要求
 
