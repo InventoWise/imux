@@ -110,7 +110,7 @@ If your current terminal already does what you need, keep it. This is where they
 **Pick something else if**
 
 - you want AI built into the terminal: **Warp** or **Wave**
-- you work on Windows or Linux: **Warp** or **Wave**
+- you work on Windows or Linux: **Warp** or **Wave** ([iMux for Windows](docs/windows.md) is planned, not available yet)
 - you know tmux and want every option to be adjustable: **iTerm2**
 
 <sub>Checked against official documentation on December 22, 2026. “—” means those documents do not describe such a feature. Sources: <a href="https://iterm2.com/documentation-restoration.html">iTerm2 restoration</a>, <a href="https://iterm2.com/documentation-tmux-integration.html">iTerm2 tmux</a>, <a href="https://docs.warp.dev/terminal/sessions/session-restoration/">Warp sessions</a>, <a href="https://docs.warp.dev/terminal/windows/tab-configs/">Warp tab configs</a>, <a href="https://docs.waveterm.dev/durable-sessions">Wave sessions</a>, <a href="https://docs.waveterm.dev/widgets">Wave widgets</a>, <a href="https://support.apple.com/guide/terminal/change-profiles-shell-settings-trmlshll/mac">Apple Terminal</a>. Something out of date? <a href="https://github.com/InventoWise/imux/issues">Tell us</a>.</sub>
@@ -165,6 +165,12 @@ IMuxApp       main.swift only
 ```
 
 Design notes: [docs/mux-design.md](docs/mux-design.md) · Shell hooks: [docs/shell-integration.md](docs/shell-integration.md) · Release notes: [docs/release-notes](docs/release-notes)
+
+## Windows version: help wanted
+
+iMux runs on macOS only today. A Windows app that connects to tmux inside WSL is planned: a prototype has been measured, and the product itself has not been started. [The plan and current status](docs/windows.md) lists what is done, what comes next and what you can pick up.
+
+You don't have to write code. The result we need most is whether tmux survives on **WSL2** after every window is closed, which takes a Windows PC and a few commands. Rust, Tauri and xterm.js experience is just as welcome.
 
 ## Contributing
 

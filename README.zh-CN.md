@@ -110,7 +110,7 @@ iMux 是 tmux 的图形前端，通过 tmux **控制模式**（`tmux -CC`）连�
 **这些情况更适合用别的**
 
 - 想要终端里自带 AI：选 **Warp** 或 **Wave**
-- 要在 Windows 或 Linux 上用：选 **Warp** 或 **Wave**
+- 要在 Windows 或 Linux 上用：选 **Warp** 或 **Wave**（[iMux 的 Windows 版](docs/windows.md)在计划中，现在还不能用）
 - 熟悉 tmux，而且想什么都能自己调：选 **iTerm2**
 
 <sub>依据各产品官方文档，核对于 2026 年 12 月 22 日。「—」表示这些文档里没有提到该功能。来源：<a href="https://iterm2.com/documentation-restoration.html">iTerm2 会话恢复</a>、<a href="https://iterm2.com/documentation-tmux-integration.html">iTerm2 tmux</a>、<a href="https://docs.warp.dev/terminal/sessions/session-restoration/">Warp 会话恢复</a>、<a href="https://docs.warp.dev/terminal/windows/tab-configs/">Warp 标签页配置</a>、<a href="https://docs.waveterm.dev/durable-sessions">Wave 持久会话</a>、<a href="https://docs.waveterm.dev/widgets">Wave 组件</a>、<a href="https://support.apple.com/guide/terminal/change-profiles-shell-settings-trmlshll/mac">Apple 终端</a>。发现过时的内容，欢迎<a href="https://github.com/InventoWise/imux/issues">告诉我们</a>。</sub>
@@ -165,6 +165,12 @@ IMuxApp       只有 main.swift
 ```
 
 设计文档：[docs/mux-design.md](docs/mux-design.md) · Shell 钩子：[docs/shell-integration.md](docs/shell-integration.md) · 版本说明：[docs/release-notes](docs/release-notes)
+
+## Windows 版：欢迎一起做
+
+iMux 目前只支持 macOS。我们计划做一个 Windows 版，连接 WSL 里的 tmux：原型已经做完并测过，正式的产品还没有开始写。[计划和当前进度](docs/windows.md)（英文）写明了做完了什么、下一步是什么、哪些事你现在就能接手。
+
+不写代码也能帮忙。我们最缺的一个结果是：在 **WSL2** 上关掉所有窗口之后，tmux 还在不在。有一台 Windows 电脑、跑几条命令就能测。会 Rust、Tauri 或 xterm.js 的朋友也同样欢迎。Issue 和 PR 用中文写就可以。
 
 ## 参与贡献
 

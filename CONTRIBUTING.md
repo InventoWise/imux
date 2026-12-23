@@ -6,6 +6,7 @@ Thanks for your interest! This document covers how to build, test and send chang
 
 - **Bugs:** open an issue with the template. Include macOS version, `tmux -V`, iMux version, and steps to reproduce.
 - **Features or larger changes:** open an issue first so we can agree on the approach before you write code. iMux deliberately stays small; some ideas will be declined because they conflict with the design below.
+- **Windows version:** see [docs/windows.md](docs/windows.md) for the plan, the current status and the tasks that are open now.
 
 ## Design principles (please read)
 
