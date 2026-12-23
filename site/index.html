@@ -9,10 +9,10 @@
 <meta property="og:description" content="A native macOS terminal whose sessions live in tmux. Quit the app, your shells keep running.">
 <meta property="og:image" content="https://imux.iboto.org/icon.png">
 <meta property="og:url" content="https://imux.iboto.org/">
-<meta name="theme-color" content="#0d0f13">
+<meta name="theme-color" content="#0f0f11">
 <link rel="icon" href="favicon.png">
 <link rel="alternate" hreflang="zh-Hans" href="https://imux.iboto.org/zh/">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=20261222">
 <script defer src="https://stat.iboto.org/script.js" data-website-id="6e84aa42-4200-4e6e-b7c0-3c63b0bc5c25"></script>
 </head>
 <body>
@@ -21,6 +21,8 @@
   <a class="brand" href="./"><img src="icon.png" alt="">iMux</a>
   <nav class="nav-links">
     <a class="hide-sm" href="#how">How it works</a>
+    <a class="hide-sm" href="#agents">Agents</a>
+    <a class="hide-sm" href="#compare">Compare</a>
     <a class="hide-sm" href="#features">Features</a>
     <a href="https://github.com/InventoWise/imux">GitHub</a>
     <a href="zh/" lang="zh-Hans">中文</a>
@@ -31,7 +33,7 @@
 <div class="hero">
   <div class="wrap">
     <img class="icon" src="icon.png" alt="iMux app icon">
-    <h1>tmux, <span class="accent">without learning tmux.</span></h1>
+    <h1>tmux, without learning tmux.</h1>
     <p class="lead">A native macOS terminal whose sessions live in tmux. Quit, crash or update the app — every shell and every running program is still there when you come back.</p>
     <div class="cta">
       <a class="btn primary" href="https://github.com/InventoWise/imux-releases/releases/latest">Download for macOS</a>
@@ -53,6 +55,10 @@
       <symbol id="i-book" viewBox="0 0 16 16"><path d="M3 12.6V3.4C3 2.6 3.6 2 4.4 2H13v9.6H4.2c-.7 0-1.2.4-1.2 1s.5 1.4 1.2 1.4H13v-2.4M6 5h4.4M6 7.2h4.4"/></symbol>
       <symbol id="i-close" viewBox="0 0 16 16"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></symbol>
       <symbol id="i-down" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4"/></symbol>
+      <symbol id="i-file" viewBox="0 0 16 16"><path d="M4 1.8h5l3.2 3.2v9.2H4zM9 1.8V5h3.2"/></symbol>
+      <symbol id="i-right" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 16 16"><path d="M1.5 8S4 3.8 8 3.8 14.5 8 14.5 8 12 12.2 8 12.2 1.5 8 1.5 8z"/><circle cx="8" cy="8" r="1.9"/></symbol>
+      <symbol id="i-warn" viewBox="0 0 16 16"><path d="M8 2.2l6.3 11.3H1.7zM8 6.4v3.4M8 11.6h.1"/></symbol>
     </svg>
     <div class="window" role="img" aria-label="Illustration of the iMux window: sessions grouped by project on the left, the api dev server running on the right">
       <div class="side">
@@ -99,9 +105,9 @@
     <h2>Your shells don't belong to a window</h2>
     <p class="sub">iMux connects to tmux through its control mode (<code>tmux -CC</code>). tmux owns every session, window and pane; iMux just draws them.</p>
     <div class="steps">
-      <div class="step"><div class="n">01</div><h3>Nothing is lost</h3><p>Quit iMux, let it crash, install an update. Dev servers, SSH sessions and long builds keep running inside tmux.</p></div>
-      <div class="step"><div class="n">02</div><h3>The tmux you already have</h3><p>Sessions made in iMux show up in <code>tmux ls</code> in any terminal — and the other way round. No lock-in, no private format.</p></div>
-      <div class="step"><div class="n">03</div><h3>Zero tmux knowledge</h3><p>No prefix keys, no <code>attach</code>. Create, rename, split and close with the mouse and the shortcuts you know.</p></div>
+      <div class="step"><h3>Nothing is lost</h3><p>Quit iMux, let it crash, install an update. Dev servers, SSH sessions and long builds keep running inside tmux.</p></div>
+      <div class="step"><h3>The tmux you already have</h3><p>Sessions made in iMux show up in <code>tmux ls</code> in any terminal — and the other way round. No lock-in, no private format.</p></div>
+      <div class="step"><h3>Zero tmux knowledge</h3><p>No prefix keys, no <code>attach</code>. Create, rename, split and close with the mouse and the shortcuts you know.</p></div>
     </div>
   </div>
 </section>
@@ -134,16 +140,98 @@
 
 <section id="features">
   <div class="wrap">
-    <h2>Built for people who run a lot of things</h2>
-    <p class="sub">Everything here is free. No account, no telemetry — the only thing iMux fetches is its update feed.</p>
-    <div class="grid">
-      <div class="card"><h3>Sessions by project</h3><p>The sidebar groups sessions by directory and searches session, window and folder names as you type.</p></div>
-      <div class="card"><h3>Ports view <kbd>⇧⌘P</kbd></h3><p>Every TCP listener on your Mac and the pane that owns it. Port already taken? Stop or restart the culprit in one click.</p></div>
-      <div class="card"><h3>Runbook <kbd>⇧⌘R</kbd></h3><p>The commands you start, grouped by project. Run them again in one click; bring last session's set back after a reboot.</p></div>
-      <div class="card"><h3>Shell integration</h3><p>Opt-in zsh / bash hooks: exit code and duration for every command, failures flagged in the sidebar, history per session.</p></div>
-      <div class="card"><h3>Native rendering</h3><p>SwiftUI + SwiftTerm. ⌘-click links, ⌘F search, right-click menus, light and dark, English and 简体中文.</p></div>
-      <div class="card"><h3>Quick launch <kbd>⇧⌘K</kbd></h3><p>Start a saved command from anywhere, or right-click a folder in Finder and choose <em>Open in iMux</em>.</p></div>
+    <h2>The problems you hit every day</h2>
+    <p class="sub">Running several projects at once means keeping track of a lot. iMux keeps track of it for you.</p>
+    <div class="features">
+      <article class="feature" id="status">
+        <div class="say"><h3>Twelve terminals open, and one of them just broke</h3><p>iMux marks it in the sidebar, so you find out without clicking through every tab.</p><ul><li>Failed commands, with exit code and time (needs the optional shell hook)</li><li>Errors printed by a server that is still running, and programs that quit on their own</li><li>Memory per session: shown from 100MB, red from 1GB. Restart the program from the path bar to get it back</li></ul></div>
+        <div class="ui" role="img" aria-label="Illustration: sidebar rows marked with a failure, an error, an exit and high memory use"><div class="stats"><div class="stat"><span class="ico"><svg class="i"><use href="#i-shell"/></svg><b class="fail">!</b></span><b>tests</b><span>The last command failed (exit code 1), 16:08</span></div><div class="stat"><span class="ico"><svg class="i green"><use href="#i-run"/></svg><b class="fail tri">!</b></span><b>web</b><span>node printed an error, 16:12</span></div><div class="stat"><span class="ico"><svg class="i"><use href="#i-shell"/></svg><b class="fail out">■</b></span><b>worker</b><span>node exited, 15:47</span></div><div class="stat"><span class="ico"><svg class="i green"><use href="#i-run"/></svg></span><b>api</b><small class="crit">1.2GB</small><span>Memory 1.2GB: node 1.1GB · node 74MB</span></div></div></div>
+      </article>
+      <article class="feature" id="ports">
+        <div class="say"><h3>“Port 3000 is already in use.” By what?</h3><p>iMux spots the error as it is printed and finds the program behind the port, along with its folder and the terminal it runs in.</p><ul><li>Jump to that terminal, or stop or restart the program there</li><li>See every listening port on your Mac with <kbd>⇧⌘P</kbd></li><li>If Docker holds the port, iMux names the container to stop</li></ul></div>
+        <div class="ui" role="img" aria-label="Illustration: a port conflict notice and the program that holds the port"><div class="alert"><svg class="i"><use href="#i-warn"/></svg><b>Port 3000 is in use</b><i class="btnlet">View</i></div>
+<div class="portrow"><b>3000</b><span>node</span><span class="mut">PID 48213</span></div>
+<dl class="kv"><div><dt>Command</dt><dd>pnpm dev</dd></div><div><dt>Folder</dt><dd>~/Projects/app-api</dd></div><div><dt>Owner</dt><dd>api</dd></div></dl>
+<div class="acts"><i class="btnlet main-act">Go to Pane</i><i class="btnlet">Restart</i><i class="btnlet">Stop (Ctrl-C)</i></div></div>
+      </article>
+      <article class="feature" id="scripts">
+        <div class="say"><h3>What was the command to start this project?</h3><p>Right-click the terminal, a session or a project folder. iMux reads package.json and lists its scripts, ready to run.</p><ul><li>Uses pnpm, yarn, bun or npm, whichever the project uses</li><li>Asks before stopping a program that is already running</li><li>Never types into an editor, an SSH session or an AI assistant</li></ul></div>
+        <div class="ui" role="img" aria-label="Illustration: right-click menu listing the package.json scripts"><div class="menus"><div class="menu flat"><span>ls</span><span>ls -la (hidden files, details)</span><span class="on">package.json<svg class="i"><use href="#i-right"/></svg></span><hr><span>Command History<svg class="i"><use href="#i-right"/></svg></span><hr><span>Copy</span><span>Paste</span><hr><span>Show in Finder</span></div>
+<div class="menu flat scripts"><span>dev<em>vite</em></span><span class="on">build<em>tsc &amp;&amp; vite build</em></span><span>test<em>vitest run</em></span><span>lint<em>eslint .</em></span><span>db:migrate<em>drizzle-kit migrate</em></span></div></div></div>
+      </article>
+      <article class="feature" id="runbook">
+        <div class="say"><h3>Your Mac restarted. What was running?</h3><p>iMux keeps a list of the servers, tunnels and watchers you run, with the folder each one belongs to. After a restart it can rebuild your sessions and start them again.</p><ul><li>Double-click a command to run it again in the right folder</li><li>Group commands that belong together and start them all at once</li><li>Start any saved command from the keyboard with <kbd>⇧⌘K</kbd></li></ul></div>
+        <div class="ui" role="img" aria-label="Illustration: the Runbook with recorded commands and a restore notice"><div class="alert calm"><svg class="i"><use href="#i-book"/></svg><b>4 sessions can be restored from Auto Backup</b><i class="btnlet">Review and Restore…</i></div>
+<div class="seg"><i>Projects</i><i class="on">Frequent</i><i>All</i></div>
+<div class="rb head"><i></i><span>Name</span><span>Folder</span><span>Status</span></div><div class="rb"><i class="led on"></i><b>pnpm dev</b><span>app-api</span><span class="green">Running</span></div><div class="rb"><i class="led on"></i><b>pnpm worker</b><span>app-api</span><span class="green">Running</span></div><div class="rb"><i class="led"></i><b>pnpm dev</b><span>app-web</span><span class="mut">Not running</span></div><div class="rb"><i class="led"></i><b>ngrok http :3000</b><span>app-api</span><span class="mut">Not running</span></div></div>
+      </article>
+      <article class="feature" id="files">
+        <div class="say"><h3>Look around a folder without cd and ls</h3><p>Click the path above the terminal and its files drop down over it. The terminal keeps its size, so nothing running inside gets redrawn.</p><ul><li>Search, sort and show hidden files</li><li>Double-click a folder to browse it, and send the terminal there with one click</li><li>Right-click a file to view, follow or edit it, or to copy its path</li></ul></div>
+        <div class="ui" role="img" aria-label="Illustration: the file browser open below the path bar"><div class="path open"><svg class="i"><use href="#i-folder"/></svg>~/Projects/app-web<span class="find"><svg class="i"><use href="#i-search"/></svg>Search this folder</span></div>
+<div class="fr head"><i></i><span>Name</span><span>Modified</span><span>Size</span></div><div class="fr"><svg class="i blue"><use href="#i-folder"/></svg><b>public</b><span>26-12-02 10:20</span><span>–</span></div><div class="fr"><svg class="i blue"><use href="#i-folder"/></svg><b>src</b><span>26-12-22 16:04</span><span>–</span></div><div class="fr"><svg class="i blue"><use href="#i-folder"/></svg><b>tests</b><span>26-12-20 11:25</span><span>–</span></div><div class="fr sel"><svg class="i"><use href="#i-file"/></svg><b>package.json</b><span>26-12-19 13:53</span><span>2 KB</span></div><div class="fr"><svg class="i"><use href="#i-file"/></svg><b>README.md</b><span>26-12-11 09:41</span><span>4 KB</span></div><div class="fr"><svg class="i"><use href="#i-file"/></svg><b>vite.config.ts</b><span>26-11-30 18:12</span><span>1 KB</span></div><div class="foot">6 items<svg class="i"><use href="#i-eye"/></svg></div></div>
+      </article>
+      <article class="feature" id="mouse">
+        <div class="say"><h3>Select, click and right‑click like any Mac app</h3><p>The mouse does what you expect, even though everything runs in tmux.</p><ul><li>Select text and it is copied when you let go</li><li>⌘-click a link to open it, or right-click to choose the browser</li><li>Find text on screen with <kbd>⌘F</kbd>, with every match highlighted</li><li>Click inside the command you are typing to move the cursor there</li></ul></div>
+        <div class="ui" role="img" aria-label="Illustration: selected text in the terminal with a Copied hint"><pre class="term"><span class="band"><span class="dim">app-api</span> <span class="ok">%</span> <b>curl localhost:3000/api/health</b></span>
+{"status":"ok","version":"<span class="pick-text">0.4.2+8f31c0e</span>"}
+<span class="copied">Copied</span>
+<span class="band"><span class="dim">app-api</span> <span class="ok">%</span> <b>pnpm dev</b></span>
+<span class="ok">✓</span> API listening on <span class="url under">http://localhost:3000</span>
+<span class="dim">16:12:40</span>  GET /api/tasks <span class="ok">200</span></pre></div>
+      </article>
     </div>
+  </div>
+</section>
+
+<section id="more">
+  <div class="wrap">
+    <h2>And the small things</h2>
+    <div class="more">
+      <h3>Less typing</h3>
+      <div class="trio">
+        <article><div class="ui shot" aria-hidden="true"><div class="pop"><div class="q"><svg class="i"><use href="#i-search"/></svg>Search api history</div><code class="on">pnpm dev</code><code>pnpm db:migrate</code><code>git switch main</code></div></div><h4>History per session</h4><p>With the shell hook on, ↑ brings back this session’s commands first, not the ones from everywhere else.</p></article>
+        <article><div class="ui shot" aria-hidden="true"><div class="menu mini"><span>Open</span><hr><span class="on">Open in iMux</span><span>Copy Path</span></div></div><h4>Open in iMux from Finder</h4><p>Right-click any folder in Finder to open a terminal there.</p></article>
+        <article><div class="ui shot" aria-hidden="true"><div class="ime"><span class="key">拼</span><svg class="i"><use href="#i-right"/></svg><span class="key to">ABC</span></div><code class="line"><span class="mut">app-api</span> <span class="green">%</span> git status<i class="caret"></i></code></div><h4>Switches to English input</h4><p>Enter the terminal with a Chinese input method on, and iMux switches to English for you.</p></article>
+      </div>
+      <h3>Fewer surprises</h3>
+      <div class="trio">
+        <article><div class="ui shot" aria-hidden="true"><div class="sheet"><b>Kill session “api”?</b><code>1&nbsp; api <span class="mut">node</span></code><div><i class="btnlet red">Kill</i><i class="btnlet main-act">Cancel</i></div></div></div><h4>Shows what a close will end</h4><p>Killing a session lists the programs that will stop, and Cancel is the default.</p></article>
+        <article><div class="ui shot" aria-hidden="true"><div class="entry"><code>./deploy.sh --env prod --token=<mark>‹…›</mark></code><span class="amber">Needs completing</span></div></div><h4>Keeps secrets out of the Runbook</h4><p>Tokens and passwords passed as options are removed before a command is saved. rm, mv and kill are never recorded.</p></article>
+        <article><div class="ui shot" aria-hidden="true"><div class="upd"><svg class="i"><use href="#i-gear"/></svg>Settings<em>New Version</em></div><div class="upd2"><span>Sessions keep running in tmux while iMux relaunches.</span><i class="btnlet main-act">Install and Relaunch</i></div></div><h4>Updates wait for you</h4><p>New versions install when you quit, and your sessions keep running.</p></article>
+      </div>
+      <h3>Plain answers</h3>
+      <div class="trio">
+        <article><div class="ui shot" aria-hidden="true"><div class="hint"><b>“node” holds the foreground and isn’t reading keyboard input</b><i class="btnlet">End It (Ctrl-C)</i></div><code class="line mut">^[[A^[[A^[[B</code></div><h4>Arrow keys print ^[[A?</h4><p>iMux tells you which program is holding the terminal and how to end it.</p></article>
+        <article><div class="ui shot" aria-hidden="true"><code class="line band2"><i class="led on"></i><span class="mut">app-web</span> <span class="green">%</span> pnpm build</code><div class="tip">Exit code 0 · Took 42 s</div></div><h4>How long did that take?</h4><p>With the optional shell hook on, point at the dot beside a command to see its exit code and duration.</p></article>
+        <article><div class="ui shot" aria-hidden="true"><div class="sheet"><b>tmux not found</b><span class="mut">iMux installs it with Homebrew, then connects.</span><div><i class="btnlet main-act">Install tmux</i></div></div></div><h4>No tmux yet?</h4><p>With Homebrew, iMux installs it in one click and connects when it is done.</p></article>
+      </div>
+    </div>
+    <ul class="keys"><li><kbd>⌘T</kbd>New session</li><li><kbd>⌘D</kbd>Split right</li><li><kbd>⇧⌘D</kbd>Split down</li><li><kbd>⇧⌘↩</kbd>Zoom pane</li><li><kbd>⌘1–9</kbd>Go to session</li><li><kbd>⌘F</kbd>Find in terminal</li><li><kbd>⇧⌘K</kbd>Quick launch</li><li><kbd>⇧⌘P</kbd>Ports</li><li><kbd>⇧⌘R</kbd>Runbook</li></ul>
+    <p class="sub free">Everything is free. No account, no telemetry. Light and dark, English and 简体中文.</p>
+  </div>
+</section>
+
+<section id="compare">
+  <div class="wrap">
+    <h2>How it compares</h2>
+    <p class="sub">If your current terminal already does what you need, keep it. This is where they differ.</p>
+    <div class="cmp" tabindex="0" role="region" aria-label="How it compares">
+      <table>
+        <thead><tr><td></td><th scope="col">iMux</th><th scope="col">iTerm2</th><th scope="col">Warp</th><th scope="col">Wave</th><th scope="col">macOS Terminal</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">You quit the app</th><td>Programs keep running</td><td>⌘Q stops them by default; they survive a crash or an update, or when started in <code>tmux -CC</code></td><td>Windows, tabs and recent output come back; running programs do not</td><td>Local programs run while Wave is open; durable sessions cover SSH</td><td>Programs are stopped</td></tr>
+          <tr><th scope="row">Your Mac restarts</th><td>Sessions and folders are rebuilt; commands start again when you confirm</td><td>Windows and their contents come back</td><td>Windows, tabs and recent output come back; saved tab configs can run commands</td><td>Saved workspaces come back with tabs, layout and history</td><td>macOS can reopen the windows</td></tr>
+          <tr><th scope="row">tmux</th><td>Built on it, no commands to learn</td><td>Native windows after you type <code>tmux -CC</code></td><td>Runs as an ordinary program</td><td>Runs as an ordinary program</td><td>Runs as an ordinary program</td></tr>
+          <tr><th scope="row">A port is taken</th><td>Names the program, folder and terminal; stop or restart it there</td><td>—</td><td>—</td><td>Process list with signals, no ports</td><td>—</td></tr>
+          <tr><th scope="row">package.json scripts</th><td>Listed in the right-click menu</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+          <tr><th scope="row">Built-in AI</th><td>None; hand a terminal to your own agent</td><td>AI chat with your own key</td><td>Yes, a built-in agent</td><td>Yes, with your own key</td><td>—</td></tr>
+          <tr><th scope="row">Runs on</th><td>macOS 14+</td><td>macOS</td><td>macOS, Windows, Linux</td><td>macOS, Windows, Linux</td><td>macOS</td></tr>
+          <tr><th scope="row">Account and source</th><td>No account; open source</td><td>No account; open source</td><td>Account optional; open source client</td><td>No account; open source</td><td>Part of macOS</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="choose"><h3>Pick something else if</h3><ul><li>you want AI built into the terminal: <b>Warp</b> or <b>Wave</b></li><li>you work on Windows or Linux: <b>Warp</b> or <b>Wave</b></li><li>you know tmux and want every option to be adjustable: <b>iTerm2</b></li></ul></div>
+    <p class="cmp-note">Checked against official documentation on December 22, 2026. “—” means those documents do not describe such a feature. Sources: <a href="https://iterm2.com/documentation-restoration.html">iTerm2 restoration</a>, <a href="https://iterm2.com/documentation-tmux-integration.html">iTerm2 tmux</a>, <a href="https://docs.warp.dev/terminal/sessions/session-restoration/">Warp sessions</a>, <a href="https://docs.warp.dev/terminal/windows/tab-configs/">Warp tab configs</a>, <a href="https://docs.waveterm.dev/durable-sessions">Wave sessions</a>, <a href="https://docs.waveterm.dev/widgets">Wave widgets</a>, <a href="https://support.apple.com/guide/terminal/change-profiles-shell-settings-trmlshll/mac">Apple Terminal</a>. Something out of date? <a href="https://github.com/InventoWise/imux/issues">Tell us</a>.</p>
   </div>
 </section>
 
@@ -154,8 +242,11 @@
     <div class="install">
       <div class="card">
         <h3>Install</h3>
-        <p>Download the <code>.dmg</code> from the <a href="https://github.com/InventoWise/imux-releases/releases/latest">latest release</a> and drag iMux into Applications. iMux uses your own tmux:</p>
-<pre>brew install tmux</pre>
+        <ol class="todo">
+          <li>Download the <code>.dmg</code> from the <a href="https://github.com/InventoWise/imux-releases/releases/latest">latest release</a>.</li>
+          <li>Drag iMux into Applications and open it.</li>
+          <li>If your Mac has no tmux yet, click Install tmux. With Homebrew, iMux installs it and connects; without it, iMux walks you through in Terminal.</li>
+        </ol>
       </div>
       <div class="card">
         <h3>Build from source</h3>

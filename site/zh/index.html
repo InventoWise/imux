@@ -9,10 +9,10 @@
 <meta property="og:description" content="会话跑在 tmux 里的原生 macOS 终端：关掉 App，shell 照样在跑。">
 <meta property="og:image" content="https://imux.iboto.org/icon.png">
 <meta property="og:url" content="https://imux.iboto.org/zh/">
-<meta name="theme-color" content="#0d0f13">
+<meta name="theme-color" content="#0f0f11">
 <link rel="icon" href="../favicon.png">
 <link rel="alternate" hreflang="en" href="https://imux.iboto.org/">
-<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../style.css?v=20261222">
 <script defer src="https://stat.iboto.org/script.js" data-website-id="6e84aa42-4200-4e6e-b7c0-3c63b0bc5c25"></script>
 </head>
 <body>
@@ -21,6 +21,8 @@
   <a class="brand" href="./"><img src="../icon.png" alt="">iMux</a>
   <nav class="nav-links">
     <a class="hide-sm" href="#how">原理</a>
+    <a class="hide-sm" href="#agents">配合 agent</a>
+    <a class="hide-sm" href="#compare">对比</a>
     <a class="hide-sm" href="#features">功能</a>
     <a href="https://github.com/InventoWise/imux">GitHub</a>
     <a href="../" lang="en">English</a>
@@ -31,7 +33,7 @@
 <div class="hero">
   <div class="wrap">
     <img class="icon" src="../icon.png" alt="iMux 图标">
-    <h1>tmux，<span class="accent">不用学 tmux。</span></h1>
+    <h1>tmux，不用学 tmux。</h1>
     <p class="lead">会话跑在 tmux 里的原生 macOS 终端。关掉、崩溃、升级 App 都没关系——回来时每个 shell、每个在跑的程序都还在。</p>
     <div class="cta">
       <a class="btn primary" href="https://github.com/InventoWise/imux-releases/releases/latest">下载 macOS 版</a>
@@ -53,6 +55,10 @@
       <symbol id="i-book" viewBox="0 0 16 16"><path d="M3 12.6V3.4C3 2.6 3.6 2 4.4 2H13v9.6H4.2c-.7 0-1.2.4-1.2 1s.5 1.4 1.2 1.4H13v-2.4M6 5h4.4M6 7.2h4.4"/></symbol>
       <symbol id="i-close" viewBox="0 0 16 16"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></symbol>
       <symbol id="i-down" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4"/></symbol>
+      <symbol id="i-file" viewBox="0 0 16 16"><path d="M4 1.8h5l3.2 3.2v9.2H4zM9 1.8V5h3.2"/></symbol>
+      <symbol id="i-right" viewBox="0 0 16 16"><path d="M6 4l4 4-4 4"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 16 16"><path d="M1.5 8S4 3.8 8 3.8 14.5 8 14.5 8 12 12.2 8 12.2 1.5 8 1.5 8z"/><circle cx="8" cy="8" r="1.9"/></symbol>
+      <symbol id="i-warn" viewBox="0 0 16 16"><path d="M8 2.2l6.3 11.3H1.7zM8 6.4v3.4M8 11.6h.1"/></symbol>
     </svg>
     <div class="window" role="img" aria-label="iMux 窗口示意：左侧按项目分组的会话，右侧是正在运行的 api 开发服务器">
       <div class="side">
@@ -99,9 +105,9 @@
     <h2>shell 不再属于某个窗口</h2>
     <p class="sub">iMux 通过 tmux 的控制模式（<code>tmux -CC</code>）连接。session、window、pane 全归 tmux 管，iMux 只负责把它们画出来。</p>
     <div class="steps">
-      <div class="step"><div class="n">01</div><h3>什么都不丢</h3><p>退出 iMux、App 崩溃、装更新，开发服务器、SSH 会话、长时间的构建都照常在 tmux 里跑。</p></div>
-      <div class="step"><div class="n">02</div><h3>就是你在用的 tmux</h3><p>在 iMux 里建的会话，在任何终端里 <code>tmux ls</code> 都看得见，反过来也一样。没有私有格式，不绑定。</p></div>
-      <div class="step"><div class="n">03</div><h3>不需要会 tmux</h3><p>不用前缀键，不用 <code>attach</code>。新建、改名、分屏、关闭都用鼠标和你熟悉的快捷键。</p></div>
+      <div class="step"><h3>什么都不丢</h3><p>退出 iMux、App 崩溃、装更新，开发服务器、SSH 会话、长时间的构建都照常在 tmux 里跑。</p></div>
+      <div class="step"><h3>就是你在用的 tmux</h3><p>在 iMux 里建的会话，在任何终端里 <code>tmux ls</code> 都看得见，反过来也一样。没有私有格式，不绑定。</p></div>
+      <div class="step"><h3>不需要会 tmux</h3><p>不用前缀键，不用 <code>attach</code>。新建、改名、分屏、关闭都用鼠标和你熟悉的快捷键。</p></div>
     </div>
   </div>
 </section>
@@ -134,16 +140,98 @@
 
 <section id="features">
   <div class="wrap">
-    <h2>为同时跑很多东西的人做的</h2>
-    <p class="sub">以下功能全部免费。不用注册账号，不收集使用数据——iMux 唯一会联网读取的是更新源。</p>
-    <div class="grid">
-      <div class="card"><h3>按项目分组的会话</h3><p>侧栏按目录给会话分组，边输入边搜索会话名、window 名和目录。</p></div>
-      <div class="card"><h3>端口视图 <kbd>⇧⌘P</kbd></h3><p>本机所有 TCP 监听，以及各归哪个 pane。端口被占了？一键停止或重启占用它的程序。</p></div>
-      <div class="card"><h3>运行手册 <kbd>⇧⌘R</kbd></h3><p>你启动过的命令按项目归好，一键重跑；重启电脑后把上次的会话恢复回来。</p></div>
-      <div class="card"><h3>Shell 集成</h3><p>可选的 zsh / bash 钩子：每条命令的退出码和耗时，失败的在侧栏标出来，命令历史按会话分开。</p></div>
-      <div class="card"><h3>原生渲染</h3><p>SwiftUI + SwiftTerm。⌘ 点击开链接、⌘F 搜索、右键菜单、浅色 / 深色、简体中文与英文。</p></div>
-      <div class="card"><h3>快速启动 <kbd>⇧⌘K</kbd></h3><p>随处启动存好的命令；也可以在 Finder 里右键文件夹，选「在 iMux 中打开」。</p></div>
+    <h2>每天都会遇到的那些麻烦</h2>
+    <p class="sub">同时跑好几个项目，要记的东西太多。这些交给 iMux 来记。</p>
+    <div class="features">
+      <article class="feature" id="status">
+        <div class="say"><h3>开着十几个终端，其中一个刚刚挂了</h3><p>iMux 直接在侧栏标出来，不用一个个点开看。</p><ul><li>命令失败：带退出码和时间（需开启可选的 shell 钩子）</li><li>程序还在跑但输出了报错，或者自己退出了</li><li>每个会话的内存占用：超过 100MB 显示，超过 1GB 变红，在路径栏就能重启程序回收内存</li></ul></div>
+        <div class="ui" role="img" aria-label="示意图：侧栏会话标出失败、报错、退出和高内存占用"><div class="stats"><div class="stat"><span class="ico"><svg class="i"><use href="#i-shell"/></svg><b class="fail">!</b></span><b>tests</b><span>上一条命令失败（退出码 1），16:08</span></div><div class="stat"><span class="ico"><svg class="i green"><use href="#i-run"/></svg><b class="fail tri">!</b></span><b>web</b><span>node 输出了报错，16:12</span></div><div class="stat"><span class="ico"><svg class="i"><use href="#i-shell"/></svg><b class="fail out">■</b></span><b>worker</b><span>node 已退出，15:47</span></div><div class="stat"><span class="ico"><svg class="i green"><use href="#i-run"/></svg></span><b>api</b><small class="crit">1.2GB</small><span>内存 1.2GB：node 1.1GB · node 74MB</span></div></div></div>
+      </article>
+      <article class="feature" id="ports">
+        <div class="say"><h3>「端口 3000 已被占用」，被谁占了？</h3><p>报错一出现，iMux 就找出占用端口的程序、它的目录，以及它在哪个终端里。</p><ul><li>跳到那个终端，或直接停止、重启程序</li><li>按 <kbd>⇧⌘P</kbd> 查看本机所有在监听的端口</li><li>如果是 Docker 占的，会告诉你该停哪个容器</li></ul></div>
+        <div class="ui" role="img" aria-label="示意图：端口冲突提示和占用端口的程序"><div class="alert"><svg class="i"><use href="#i-warn"/></svg><b>端口 3000 被占用</b><i class="btnlet">查看</i></div>
+<div class="portrow"><b>3000</b><span>node</span><span class="mut">PID 48213</span></div>
+<dl class="kv"><div><dt>命令</dt><dd>pnpm dev</dd></div><div><dt>目录</dt><dd>~/Projects/app-api</dd></div><div><dt>归属</dt><dd>api</dd></div></dl>
+<div class="acts"><i class="btnlet main-act">转到 pane</i><i class="btnlet">重启</i><i class="btnlet">停止（Ctrl-C）</i></div></div>
+      </article>
+      <article class="feature" id="scripts">
+        <div class="say"><h3>这个项目的启动命令是什么来着？</h3><p>右键终端、会话或项目目录，iMux 会读取 package.json，把里面的脚本列出来，点一下就跑。</p><ul><li>自动识别项目用的是 pnpm、yarn、bun 还是 npm</li><li>终端里有程序在跑时，会先问你要不要停</li><li>不会把命令打进编辑器、SSH 或 AI 助手里</li></ul></div>
+        <div class="ui" role="img" aria-label="示意图：右键菜单列出 package.json 里的脚本"><div class="menus"><div class="menu flat"><span>ls</span><span>ls -la（含隐藏、详细）</span><span class="on">package.json<svg class="i"><use href="#i-right"/></svg></span><hr><span>命令历史<svg class="i"><use href="#i-right"/></svg></span><hr><span>复制</span><span>粘贴</span><hr><span>在 Finder 中显示</span></div>
+<div class="menu flat scripts"><span>dev<em>vite</em></span><span class="on">build<em>tsc &amp;&amp; vite build</em></span><span>test<em>vitest run</em></span><span>lint<em>eslint .</em></span><span>db:migrate<em>drizzle-kit migrate</em></span></div></div></div>
+      </article>
+      <article class="feature" id="runbook">
+        <div class="say"><h3>电脑重启了，之前都跑着什么？</h3><p>你跑过的服务、隧道、监听命令，iMux 都会记下来，连同各自的目录。重启之后可以重建会话，再把它们启动起来。</p><ul><li>双击就在对应的目录里重新运行</li><li>把要一起启动的命令归成一组，一次全部启动</li><li>按 <kbd>⇧⌘K</kbd> 用键盘启动任何一条</li></ul></div>
+        <div class="ui" role="img" aria-label="示意图：运行手册里记录的命令和恢复提示"><div class="alert calm"><svg class="i"><use href="#i-book"/></svg><b>有 4 个 session 可以按自动备份恢复</b><i class="btnlet">查看并恢复…</i></div>
+<div class="seg"><i>分组</i><i class="on">常用</i><i>全部</i></div>
+<div class="rb head"><i></i><span>名称</span><span>目录</span><span>状态</span></div><div class="rb"><i class="led on"></i><b>pnpm dev</b><span>app-api</span><span class="green">运行中</span></div><div class="rb"><i class="led on"></i><b>pnpm worker</b><span>app-api</span><span class="green">运行中</span></div><div class="rb"><i class="led"></i><b>pnpm dev</b><span>app-web</span><span class="mut">未运行</span></div><div class="rb"><i class="led"></i><b>ngrok http :3000</b><span>app-api</span><span class="mut">未运行</span></div></div>
+      </article>
+      <article class="feature" id="files">
+        <div class="say"><h3>不用敲 cd、ls，也能翻目录</h3><p>点一下终端上方的路径，文件列表就展开在终端上面。终端尺寸不变，里面跑着的程序不受影响。</p><ul><li>可以搜索、排序、显示隐藏文件</li><li>双击进入目录，一键让终端 cd 过去</li><li>右键文件可以查看、跟随日志、编辑、复制路径</li></ul></div>
+        <div class="ui" role="img" aria-label="示意图：路径栏下方展开的文件浏览器"><div class="path open"><svg class="i"><use href="#i-folder"/></svg>~/Projects/app-web<span class="find"><svg class="i"><use href="#i-search"/></svg>搜索这个目录</span></div>
+<div class="fr head"><i></i><span>名称</span><span>修改时间</span><span>大小</span></div><div class="fr"><svg class="i blue"><use href="#i-folder"/></svg><b>public</b><span>26-12-02 10:20</span><span>–</span></div><div class="fr"><svg class="i blue"><use href="#i-folder"/></svg><b>src</b><span>26-12-22 16:04</span><span>–</span></div><div class="fr"><svg class="i blue"><use href="#i-folder"/></svg><b>tests</b><span>26-12-20 11:25</span><span>–</span></div><div class="fr sel"><svg class="i"><use href="#i-file"/></svg><b>package.json</b><span>26-12-19 13:53</span><span>2 KB</span></div><div class="fr"><svg class="i"><use href="#i-file"/></svg><b>README.md</b><span>26-12-11 09:41</span><span>4 KB</span></div><div class="fr"><svg class="i"><use href="#i-file"/></svg><b>vite.config.ts</b><span>26-11-30 18:12</span><span>1 KB</span></div><div class="foot">6 项<svg class="i"><use href="#i-eye"/></svg></div></div>
+      </article>
+      <article class="feature" id="mouse">
+        <div class="say"><h3>选中、点击、右键，和别的 Mac 应用一样</h3><p>虽然底下是 tmux，鼠标用起来和普通应用没有区别。</p><ul><li>选中文字，松手就已经复制好</li><li>按住 ⌘ 点链接就打开，右键还能选用哪个浏览器</li><li>按 <kbd>⌘F</kbd> 查找，所有匹配一起高亮</li><li>点一下正在输入的命令，光标就移过去</li></ul></div>
+        <div class="ui" role="img" aria-label="示意图：终端里选中文字并提示已复制"><pre class="term"><span class="band"><span class="dim">app-api</span> <span class="ok">%</span> <b>curl localhost:3000/api/health</b></span>
+{"status":"ok","version":"<span class="pick-text">0.4.2+8f31c0e</span>"}
+<span class="copied">已复制</span>
+<span class="band"><span class="dim">app-api</span> <span class="ok">%</span> <b>pnpm dev</b></span>
+<span class="ok">✓</span> API listening on <span class="url under">http://localhost:3000</span>
+<span class="dim">16:12:40</span>  GET /api/tasks <span class="ok">200</span></pre></div>
+      </article>
     </div>
+  </div>
+</section>
+
+<section id="more">
+  <div class="wrap">
+    <h2>还有这些小事</h2>
+    <div class="more">
+      <h3>少敲键盘</h3>
+      <div class="trio">
+        <article><div class="ui shot" aria-hidden="true"><div class="pop"><div class="q"><svg class="i"><use href="#i-search"/></svg>搜索 api 的命令历史</div><code class="on">pnpm dev</code><code>pnpm db:migrate</code><code>git switch main</code></div></div><h4>每个会话单独的命令历史</h4><p>开启 shell 钩子后，按 ↑ 先出来的是这个会话的命令，不会和别的项目混在一起。</p></article>
+        <article><div class="ui shot" aria-hidden="true"><div class="menu mini"><span>打开</span><hr><span class="on">在 iMux 中打开</span><span>复制路径</span></div></div><h4>从 Finder 打开</h4><p>在 Finder 里右键文件夹，就在那里开一个终端。</p></article>
+        <article><div class="ui shot" aria-hidden="true"><div class="ime"><span class="key">拼</span><svg class="i"><use href="#i-right"/></svg><span class="key to">ABC</span></div><code class="line"><span class="mut">app-api</span> <span class="green">%</span> git status<i class="caret"></i></code></div><h4>自动切到英文输入</h4><p>开着中文输入法进入终端时，自动切成英文，不会把命令打成拼音。</p></article>
+      </div>
+      <h3>少踩坑</h3>
+      <div class="trio">
+        <article><div class="ui shot" aria-hidden="true"><div class="sheet"><b>终止会话「api」？</b><code>1&nbsp; api <span class="mut">node</span></code><div><i class="btnlet red">终止</i><i class="btnlet main-act">取消</i></div></div></div><h4>关之前先告诉你会停掉什么</h4><p>终止会话前列出会被停掉的程序，默认按钮是「取消」。</p></article>
+        <article><div class="ui shot" aria-hidden="true"><div class="entry"><code>./deploy.sh --env prod --token=<mark>‹需补全›</mark></code><span class="amber">需补全</span></div></div><h4>运行手册不存密钥</h4><p>命令参数里的 token、密码会先去掉再保存；rm、mv、kill 这类命令从不记录。</p></article>
+        <article><div class="ui shot" aria-hidden="true"><div class="upd"><svg class="i"><use href="#i-gear"/></svg>设置<em>新版本</em></div><div class="upd2"><span>重启 iMux 时，会话继续在 tmux 里运行。</span><i class="btnlet main-act">安装并重启</i></div></div><h4>更新不打断你</h4><p>新版本在退出时安装，会话照常运行。</p></article>
+      </div>
+      <h3>看得懂的提示</h3>
+      <div class="trio">
+        <article><div class="ui shot" aria-hidden="true"><div class="hint"><b>「node」占着前台，没有在读键盘输入</b><i class="btnlet">结束它（Ctrl-C）</i></div><code class="line mut">^[[A^[[A^[[B</code></div><h4>方向键打出 ^[[A？</h4><p>iMux 会告诉你是哪个程序占着终端，以及怎么结束它。</p></article>
+        <article><div class="ui shot" aria-hidden="true"><code class="line band2"><i class="led on"></i><span class="mut">app-web</span> <span class="green">%</span> pnpm build</code><div class="tip">退出码 0 · 耗时 42 秒</div></div><h4>这条命令跑了多久？</h4><p>开启可选的 shell 钩子后，指一下命令旁边的圆点，就能看到退出码和耗时。</p></article>
+        <article><div class="ui shot" aria-hidden="true"><div class="sheet"><b>找不到 tmux</b><span class="mut">iMux 会用 Homebrew 装好并自动连上。</span><div><i class="btnlet main-act">安装 tmux</i></div></div></div><h4>还没装 tmux？</h4><p>装了 Homebrew 的话，点一下就能装好，装完自动连接。</p></article>
+      </div>
+    </div>
+    <ul class="keys"><li><kbd>⌘T</kbd>新建会话</li><li><kbd>⌘D</kbd>左右分屏</li><li><kbd>⇧⌘D</kbd>上下分屏</li><li><kbd>⇧⌘↩</kbd>放大当前分屏</li><li><kbd>⌘1–9</kbd>切换会话</li><li><kbd>⌘F</kbd>终端内查找</li><li><kbd>⇧⌘K</kbd>快速启动</li><li><kbd>⇧⌘P</kbd>端口列表</li><li><kbd>⇧⌘R</kbd>运行手册</li></ul>
+    <p class="sub free">全部免费，不用注册账号，不收集使用数据。支持浅色 / 深色、简体中文与英文。</p>
+  </div>
+</section>
+
+<section id="compare">
+  <div class="wrap">
+    <h2>和其他终端比一比</h2>
+    <p class="sub">现在用的终端已经够用，就不用换。下面是它们不一样的地方。</p>
+    <div class="cmp" tabindex="0" role="region" aria-label="和其他终端比一比">
+      <table>
+        <thead><tr><td></td><th scope="col">iMux</th><th scope="col">iTerm2</th><th scope="col">Warp</th><th scope="col">Wave</th><th scope="col">macOS 终端</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">退出 app 之后</th><td>程序继续运行</td><td>按 ⌘Q 默认会停掉程序；崩溃、升级后，或用 <code>tmux -CC</code> 启动时会保留</td><td>恢复窗口、标签页和最近的输出，运行中的程序不保留</td><td>本地程序只在 Wave 打开时运行；持久会话仅支持 SSH</td><td>程序会被停掉</td></tr>
+          <tr><th scope="row">电脑重启之后</th><td>重建会话和目录，确认后重新启动命令</td><td>恢复窗口和里面的内容</td><td>恢复窗口、标签页和最近的输出；保存的标签页配置可以运行命令</td><td>恢复已保存工作区的标签页、布局和历史</td><td>macOS 可以重新打开窗口</td></tr>
+          <tr><th scope="row">tmux</th><td>直接建立在 tmux 上，不用学命令</td><td>输入 <code>tmux -CC</code> 后变成原生窗口</td><td>当作普通程序运行</td><td>当作普通程序运行</td><td>当作普通程序运行</td></tr>
+          <tr><th scope="row">端口被占用</th><td>告诉你是哪个程序、目录和终端，可直接停止或重启</td><td>—</td><td>—</td><td>有进程列表，可发送信号，不显示端口</td><td>—</td></tr>
+          <tr><th scope="row">package.json 脚本</th><td>在右键菜单里直接列出</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+          <tr><th scope="row">内置 AI</th><td>没有；可以把终端交给你自己的 agent</td><td>有 AI 对话，用自己的 key</td><td>有，内置 agent</td><td>有，用自己的 key</td><td>—</td></tr>
+          <tr><th scope="row">支持的系统</th><td>macOS 14 及以上</td><td>macOS</td><td>macOS、Windows、Linux</td><td>macOS、Windows、Linux</td><td>macOS</td></tr>
+          <tr><th scope="row">账号与源码</th><td>不用账号，开源</td><td>不用账号，开源</td><td>账号可选，客户端开源</td><td>不用账号，开源</td><td>系统自带</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="choose"><h3>这些情况更适合用别的</h3><ul><li>想要终端里自带 AI：选 <b>Warp</b> 或 <b>Wave</b></li><li>要在 Windows 或 Linux 上用：选 <b>Warp</b> 或 <b>Wave</b></li><li>熟悉 tmux，而且想什么都能自己调：选 <b>iTerm2</b></li></ul></div>
+    <p class="cmp-note">依据各产品官方文档，核对于 2026 年 12 月 22 日。「—」表示这些文档里没有提到该功能。来源：<a href="https://iterm2.com/documentation-restoration.html">iTerm2 会话恢复</a>、<a href="https://iterm2.com/documentation-tmux-integration.html">iTerm2 tmux</a>、<a href="https://docs.warp.dev/terminal/sessions/session-restoration/">Warp 会话恢复</a>、<a href="https://docs.warp.dev/terminal/windows/tab-configs/">Warp 标签页配置</a>、<a href="https://docs.waveterm.dev/durable-sessions">Wave 持久会话</a>、<a href="https://docs.waveterm.dev/widgets">Wave 组件</a>、<a href="https://support.apple.com/guide/terminal/change-profiles-shell-settings-trmlshll/mac">Apple 终端</a>。发现过时的内容，欢迎<a href="https://github.com/InventoWise/imux/issues">告诉我们</a>。</p>
   </div>
 </section>
 
@@ -154,8 +242,11 @@
     <div class="install">
       <div class="card">
         <h3>安装</h3>
-        <p>从<a href="https://github.com/InventoWise/imux-releases/releases/latest">最新版本</a>下载 <code>.dmg</code>，把 iMux 拖进「应用程序」。iMux 用的是你自己的 tmux：</p>
-<pre>brew install tmux</pre>
+        <ol class="todo">
+          <li>从<a href="https://github.com/InventoWise/imux-releases/releases/latest">最新版本</a>下载 <code>.dmg</code>。</li>
+          <li>把 iMux 拖进「应用程序」，打开它。</li>
+          <li>如果电脑上还没有 tmux，点一下「安装 tmux」。装过 Homebrew 的，iMux 会自动装好并连接；没装过的，iMux 会在「终端」里一步步带你装。</li>
+        </ol>
       </div>
       <div class="card">
         <h3>从源码构建</h3>
