@@ -44,6 +44,8 @@
 	<string>%@ · running for %@</string>
 	<key>%@ · window %lld · %@</key>
 	<string>%@ · window %lld · %@</string>
+	<key>%@ — a terminal I also type in. Before sending keys, look at its last line with capture-pane: if the prompt already has text I haven't run, don't press Enter or clear it; tell me instead.</key>
+	<string>%@ — a terminal I also type in. Before sending keys, look at its last line with capture-pane: if the prompt already has text I haven't run, don't press Enter or clear it; tell me instead.</string>
 	<key>%@, copied</key>
 	<string>%@, copied</string>
 	<key>%@. This command is hidden (%@); remove the rule under Not Collected in the command panel.</key>

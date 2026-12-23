@@ -612,7 +612,7 @@ public struct SessionSidebar: View {
     /// Right-click (`RightClickMenu`) and the trailing "…" (`moreButton`) pop the same native `NSMenu`, sharing this set of items.
     /// "Kill Session…" is marked `destructive`: red text, light-red hover background (`DestructiveMenuItemView`, owner decision, 2026-10-28).
     private func menuItems(for session: TmuxSessionInfo) -> [BlockMenuItem] {
-        // What is copied is the menu text itself: used to point an AI at a session (rules in `SessionRowText.copyTarget`).
+        // The menu shows the target; what is copied adds one rule for the agent it is pasted to (`SessionRowText.agentHandoff`).
         // The row does not show the ID (owner decision, 2026-10-28); this item is where to see and copy the ID.
         // Groups (owner decision, 2026-10-26, same as the terminal-area right-click menu): organize (rename, regroup) / copy / connection and kill.
         let target = SessionRowText.copyTarget(name: session.name, sessionID: session.sessionID)
@@ -636,7 +636,7 @@ public struct SessionSidebar: View {
         items += [.separator,
                   BlockMenuItem(title: L10n.tr("Copy \(target)", comment: "Session menu; argument is the session target"), icon: "doc.on.doc") {
                       NSPasteboard.general.clearContents()
-                      NSPasteboard.general.setString(target, forType: .string)
+                      NSPasteboard.general.setString(SessionRowText.agentHandoff(name: session.name, sessionID: session.sessionID), forType: .string)
                   },
                   .separator]
         // Appears only when other terminals are actually connected. tmux sizes a window by the smallest of all connected terminals,

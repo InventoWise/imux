@@ -130,12 +130,26 @@ extension SessionRowText {
         name.isEmpty || name.utf8.allSatisfy { $0 >= 0x30 && $0 <= 0x39 }
     }
 
-    /// Content of the right-click "Copy", used to point an AI at a session.
+    /// The session target: title of the right-click "Copy" and the start of what it copies (`agentHandoff`).
     /// The `$` prefix already means session in tmux, so "session" is not written again.
     /// The name is for humans, while the ID does not change after a rename and pins down the target precisely for the AI; when not renamed, the name and ID side by side would only be confusing, so only the ID is written.
     static func copyTarget(name: String, sessionID: String) -> String {
         isDefaultName(name) ? "tmux \(sessionID)" : "tmux \(name) (\(sessionID))"
     }
+
+    /// What "Copy" puts on the pasteboard: the target plus one rule for the agent that receives it.
+    ///
+    /// The user and the agent type into the same prompt, and the agent's `send-keys` goes straight to the tmux server, so iMux cannot
+    /// hold it back. Without the rule, Codex appended its command to a half-typed one and ran both (3 of 3 runs, codex-cli 0.180,
+    /// tmux 3.8, 2026-12-22); with it, it left the input alone and reported back (6 of 6, English and Chinese), and still ran
+    /// commands at an empty prompt and restarted a running service (4 of 4). The agent may ignore it: this is a request, not a lock.
+    static func agentHandoff(name: String, sessionID: String) -> String {
+        let target = copyTarget(name: name, sessionID: sessionID)
+        return L10n.tr("\(target) — a terminal I also type in. Before sending keys, look at its last line with capture-pane: if the prompt already has text I haven't run, don't press Enter or clear it; tell me instead.", comment: "Copied for a coding agent; argument is the session target. Keep it on one line")
+    }
+
+    /// Catalog key of `agentHandoff`, for checking its translation.
+    static let agentHandoffKey = "%@ — a terminal I also type in. Before sending keys, look at its last line with capture-pane: if the prompt already has text I haven't run, don't press Enter or clear it; tell me instead."
 }
 
 /// Display rules of the right-click menu (pure functions, easy to unit test).

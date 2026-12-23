@@ -102,6 +102,20 @@ struct SessionRowStyleTests {
         #expect(SessionRowText.copyTarget(name: name, sessionID: id) == expected)
     }
 
+    /// The copied text starts with the target shown in the menu, stays on one line (a line break would submit it in some
+    /// agents' input boxes), and carries the rule about unsent input in both languages.
+    @Test func agentHandoffCarriesTheRuleAboutUnsentInput() {
+        let text = SessionRowText.agentHandoff(name: "api", sessionID: "$8")
+        #expect(text.hasPrefix("tmux api ($8)"))
+        #expect(!text.contains("\n"))
+        #expect(text.contains("don't press Enter"))
+
+        let chinese = L10n.tr(key: SessionRowText.agentHandoffKey, language: "zh-Hans", "tmux api ($8)")
+        #expect(chinese.hasPrefix("tmux api ($8)"))
+        #expect(!chinese.contains("\n"))
+        #expect(chinese.contains("不要按回车"))
+    }
+
     @Test(arguments: [
         ("", true), ("0", true), ("12", true), ("007", true),
         ("ccpprodsp", false), ("web2", false), ("my proj", false), ("项目甲", false),

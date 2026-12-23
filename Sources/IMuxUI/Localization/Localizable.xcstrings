@@ -253,6 +253,18 @@
       },
       "comment": "Port owner"
     },
+    "%@ — a terminal I also type in. Before sending keys, look at its last line with capture-pane: if the prompt already has text I haven't run, don't press Enter or clear it; tell me instead.": {
+      "extractionState": "manual",
+      "localizations": {
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@（这个终端我也在用。发按键之前先用 capture-pane 看最后一行：如果提示符后面有我还没执行的内容，不要按回车，也不要清掉，先告诉我。）"
+          }
+        }
+      },
+      "comment": "Copied for a coding agent; argument is the session target. Keep it on one line"
+    },
     "%@, %lld sessions": {
       "extractionState": "manual",
       "localizations": {
