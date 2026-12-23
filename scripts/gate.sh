@@ -2,7 +2,7 @@
 # Three-tier gate (spec 2026-10-24-imux-gate-tiers-design):
 # the changed files decide how many tests run: touching a core module runs everything, touching a feature area runs
 # that area's end-to-end tests, UI / pure-logic changes run the quick tier (build + all unit tests), and
-# docs-only changes are skipped.
+# changes to docs or prototypes (spikes/) only are skipped.
 #
 #   scripts/gate.sh [--level=auto|skip|quick|main|full] [--base=<ref>] [--dry-run]
 #
@@ -62,6 +62,7 @@ classify() {
   case "$f" in
     docs/shell-integration.md) echo "quick"; return ;;   # the hook body is verbatim identical to it, checked by unit tests
     docs/*|*.md|LICENSE|.gitignore|assets/*) echo "skip"; return ;;
+    spikes/*) echo "skip"; return ;;   # prototypes outside the Swift package; nothing here builds or tests them
     Package.swift|Package.resolved|scripts/gate.sh) echo "full"; return ;;
     Sources/TmuxCore/*|Sources/TmuxRender/*|Sources/TmuxTestSupport/*|Sources/TestShellIsolation/*|Sources/IMuxApp/*)
       echo "full"; return ;;
@@ -89,7 +90,8 @@ classify() {
 AREAS=""
 if [ "$LEVEL" = auto ]; then
   git rev-parse -q --verify "$BASE^{commit}" >/dev/null || { echo "base does not exist: $BASE" >&2; exit 2; }
-  CHANGED="$( { git diff --name-only "$BASE" --; git ls-files --others --exclude-standard; } | sort -u)"
+  # --no-renames: a file moved out of Sources/ must be classified by its old path too, not only by the new one.
+  CHANGED="$( { git diff --no-renames --name-only "$BASE" --; git ls-files --others --exclude-standard; } | sort -u)"
   LEVEL=skip
   echo "Changes (relative to ${BASE}):"
   while IFS= read -r f; do
@@ -108,7 +110,7 @@ STAMP="$(TZ=America/New_York date +%Y%m%d-%H%M%S)"
 LOGS=".gate-logs/$STAMP"
 SKIP_INTEGRATION="^TmuxIntegrationTests\\."
 case "$LEVEL" in
-  skip)  DESC="skip: docs only"; CMD="" ;;
+  skip)  DESC="skip: docs or prototypes only"; CMD="" ;;
   quick) DESC="quick: build + all unit tests (no tmux)"
          CMD="MUX_GATE_AREAS= MUX_TMUX_PATH=$PWD/.gate-logs/bin/tmux swift test --skip-build --skip '$SKIP_INTEGRATION'" ;;
   main)  DESC="main: build + unit tests + end-to-end tests for areas [$AREAS]"

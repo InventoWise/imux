@@ -26,7 +26,7 @@ swift run imux-spike capture-procs --bench 100               # time of one colle
 
 Three gate tiers (spec 2026-10-24-imux-gate-tiers-design): `scripts/gate.sh [--level=auto|skip|quick|main|full] [--base=<ref>] [--dry-run]`. By default the tier is chosen automatically from the changes between `origin/main` and the working tree:
 
-- Docs-only changes: skip.
+- Docs-only changes and prototypes (`spikes/`, outside the Swift package): skip. CI uses the same rule on pull requests to leave out the Swift build; pushes to main always run everything, because a newer push cancels the run in progress.
 - UI / pure logic / PortForensics / unit tests: quick (build + all unit tests, about 10 seconds).
 - Feature files guarded by end-to-end tests: main (additionally runs that area's end-to-end tests; area = `GateArea`: session / commandBook / shell / tmuxSetup).
 - Core (TmuxCore, TmuxRender, test infrastructure, `Package.swift`, and the IMuxUI connection / pipeline / episode / model / rendering / keyboard-input files, listed in `CORE_IMUXUI` in `gate.sh`): full.

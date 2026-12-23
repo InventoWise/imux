@@ -1,0 +1,8 @@
+node_modules/
+dist/
+src-tauri/target/
+src-tauri/gen/
+bench-result.json
+# Results of your own runs; attach them to an issue instead of committing them.
+bench-results/mac-*
+bench-results/windows-2*

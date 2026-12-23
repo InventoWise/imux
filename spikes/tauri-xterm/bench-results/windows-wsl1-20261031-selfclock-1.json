@@ -1,0 +1,92 @@
+{
+  "when": "2026-10-31T20:43:16.902Z",
+  "target": "wsl:Ubuntu-24.04 -L imux-tauri",
+  "renderer": "webgl",
+  "user_agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36 Edg/156.0.0.0",
+  "size": "154x45",
+  "push": "selfclock",
+  "timer_1ms": false,
+  "mem_idle": {
+    "label": "idle",
+    "note": "sampled on Unix only; on Windows use Task Manager"
+  },
+  "utf8": {
+    "ok": true
+  },
+  "invoke_rtt": {
+    "n": 200,
+    "p50": 0.8,
+    "p95": 1,
+    "p99": 1.4,
+    "max": 2.6
+  },
+  "latency_ms": {
+    "written": {
+      "n": 200,
+      "p50": 4.1,
+      "p95": 6.7,
+      "p99": 12.5,
+      "max": 40.8
+    },
+    "painted": {
+      "n": 200,
+      "p50": 5.9,
+      "p95": 19.4,
+      "p99": 42.5,
+      "max": 45.3
+    }
+  },
+  "throughput": {
+    "bytes": 21388983,
+    "ms": 2902,
+    "mb_per_s": 7.03,
+    "frame_ms": {
+      "n": 173,
+      "p50": 16.7,
+      "p95": 17.6,
+      "p99": 32.8,
+      "max": 33.5
+    },
+    "frames_over_100ms": 0,
+    "frames_over_250ms": 0
+  },
+  "mem_after_throughput": {
+    "label": "after_throughput",
+    "note": "sampled on Unix only; on Windows use Task Manager"
+  },
+  "ctrl_c": {
+    "ms_to_prompt": 94
+  },
+  "multi_pane": {
+    "panes": 4,
+    "lines_per_pane": 2000000,
+    "bytes": 67555908,
+    "ms": 19312,
+    "mb_per_s": 3.34,
+    "frame_ms": {
+      "n": 1130,
+      "p50": 16.7,
+      "p95": 17.7,
+      "p99": 31.6,
+      "max": 128.2
+    },
+    "frames_over_100ms": 1,
+    "frames_over_250ms": 0,
+    "latency_under_load_ms": {
+      "written": {
+        "n": 150,
+        "p50": 14.2,
+        "p95": 25.5,
+        "p99": 31,
+        "max": 32.2
+      },
+      "painted": {
+        "n": 150,
+        "p50": 18.9,
+        "p95": 35.2,
+        "p99": 42.8,
+        "max": 44
+      }
+    }
+  }
+}

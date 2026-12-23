@@ -23,7 +23,7 @@ We want to build it, and help is welcome. [How you can help](#how-you-can-help) 
 
 Step 1 decides whether the rest goes ahead as planned. If WSL2 stops tmux while iMux is closed, "your programs keep running" would not be true on Windows, and that has to be solved first.
 
-The prototype's source is not in this repository yet.
+The prototype's source is in [`spikes/tauri-xterm`](../spikes/tauri-xterm), with build steps, all measurements and the raw data of the Windows runs below. It is a test of the pipeline, not the start of the product.
 
 ### What the prototype measured
 
@@ -90,6 +90,20 @@ Comment on an existing issue or [open one](https://github.com/InventoWise/imux/i
    ```
 
 Report both outputs for each wait, plus `wsl --version`, your Windows version, and the contents of `%UserProfile%\.wslconfig` if you have one.
+
+**Run the prototype.** This takes no coding either, but you need Rust with the MSVC toolchain and Bun 1.3 or later on Windows, and tmux 3.3 or later in the distribution. It measures typing and output speed, which we have only for WSL1 so far, and then checks whether tmux is still there 30 seconds and 5 minutes after the app has closed. Close Docker Desktop, VS Code and every WSL terminal first, then in PowerShell:
+
+```powershell
+git clone https://github.com/InventoWise/imux.git
+cd imux\spikes\tauri-xterm
+powershell -ExecutionPolicy Bypass -File .\windows-check.ps1 -Distro Ubuntu-24.04
+```
+
+A window opens for about a minute and closes by itself; do not type into it. Attach the new `bench-results\windows-<time>.json` and the script's output to your issue, with your processor and the same version details as above. An x64 PC with WSL2 helps most. To clean up afterwards:
+
+```powershell
+wsl.exe -d Ubuntu-24.04 --exec tmux -L imux-tauri kill-server
+```
 
 **Also useful:** which distribution and tmux version you use at work. Ubuntu 22.04 ships tmux 3.2a, below our current minimum of 3.3, and we need to know how many people that would leave out.
 

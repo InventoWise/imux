@@ -1,0 +1,16 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "iMux Spike",
+  "version": "0.1.0",
+  "identifier": "com.inventowise.imux.spike",
+  "build": {
+    "frontendDist": "../dist",
+    "beforeDevCommand": "bun run build",
+    "beforeBuildCommand": "bun run build"
+  },
+  "app": {
+    "windows": [{ "label": "main", "title": "iMux Spike", "width": 1100, "height": 720 }],
+    "security": { "csp": null }
+  },
+  "bundle": { "active": false, "icon": ["icons/icon.png"] }
+}

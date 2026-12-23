@@ -1,0 +1,9 @@
+html, body { margin: 0; height: 100%; background: #1e1e1e; color: #ccc; font: 12px -apple-system, "Segoe UI", sans-serif; }
+body { display: flex; flex-direction: column; }
+header { display: flex; justify-content: space-between; align-items: center; padding: 4px 8px; border-bottom: 1px solid #333; }
+#main { flex: 1; min-height: 0; position: relative; }
+#term { position: absolute; inset: 0; padding: 4px; }
+/* Covers the active pane during the 4-pane benchmark; the active pane keeps receiving and rendering output. */
+#grid { position: absolute; inset: 0; display: grid; grid-template: 1fr 1fr / 1fr 1fr; gap: 2px; background: #1e1e1e; }
+#grid[hidden] { display: none; }
+#grid > div { min-width: 0; min-height: 0; }
