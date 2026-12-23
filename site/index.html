@@ -39,31 +39,58 @@
     </div>
     <div class="req">Free &amp; open source (Apache 2.0) · macOS 14+ · Apple silicon &amp; Intel · needs tmux 3.3+</div>
 
-    <div class="window" aria-label="Illustration of the iMux window">
+    <svg class="sprite" aria-hidden="true">
+      <symbol id="i-shell" viewBox="0 0 16 16"><rect x="1.5" y="3" width="13" height="10" rx="1.6"/><path d="M4 6l1.8 1.5L4 9M7 9.5h2.4"/></symbol>
+      <symbol id="i-run" viewBox="0 0 16 16"><path d="M4 3.4v9.2l8.2-4.6z"/></symbol>
+      <symbol id="i-remote" viewBox="0 0 16 16"><rect x="1.5" y="3" width="13" height="10" rx="1.4"/><path d="M1.5 6.3h13M1.5 9.7h13M4 4.7h.1M4 8h.1M4 11.3h.1"/></symbol>
+      <symbol id="i-tunnel" viewBox="0 0 16 16"><path d="M14 5H2.5M5 2.5L2.5 5 5 7.5M2 11h11.5M11 8.5l2.5 2.5-2.5 2.5"/></symbol>
+      <symbol id="i-search" viewBox="0 0 16 16"><circle cx="6.8" cy="6.8" r="4.3"/><path d="M10 10l3.8 3.8"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 16 16"><path d="M8 3v10M3 8h10"/></symbol>
+      <symbol id="i-folder" viewBox="0 0 16 16"><path d="M1.8 12V4.2c0-.6.4-1 1-1h3l1.4 1.5h6c.6 0 1 .4 1 1V12c0 .6-.4 1-1 1H2.8c-.6 0-1-.4-1-1zM1.8 6.6h12.4"/></symbol>
+      <symbol id="i-gear" viewBox="0 0 16 16"><circle cx="8" cy="8" r="4.6"/><circle cx="8" cy="8" r="1.7"/><path d="M8 1.4v2M8 12.6v2M1.4 8h2M12.6 8h2M3.3 3.3l1.4 1.4M11.3 11.3l1.4 1.4M12.7 3.3l-1.4 1.4M4.7 11.3l-1.4 1.4"/></symbol>
+      <symbol id="i-sidebar" viewBox="0 0 16 16"><rect x="1.5" y="3" width="13" height="10" rx="1.6"/><path d="M6 3v10M3.2 5.5h1M3.2 7.5h1"/></symbol>
+      <symbol id="i-ports" viewBox="0 0 16 16"><circle cx="8" cy="8" r="6"/><ellipse cx="8" cy="8" rx="2.6" ry="6"/><path d="M2 8h12M3 4.8h10M3 11.2h10"/></symbol>
+      <symbol id="i-book" viewBox="0 0 16 16"><path d="M3 12.6V3.4C3 2.6 3.6 2 4.4 2H13v9.6H4.2c-.7 0-1.2.4-1.2 1s.5 1.4 1.2 1.4H13v-2.4M6 5h4.4M6 7.2h4.4"/></symbol>
+      <symbol id="i-close" viewBox="0 0 16 16"><path d="M3.5 3.5l9 9M12.5 3.5l-9 9"/></symbol>
+      <symbol id="i-down" viewBox="0 0 16 16"><path d="M4 6l4 4 4-4"/></symbol>
+    </svg>
+    <div class="window" role="img" aria-label="Illustration of the iMux window: sessions grouped by project on the left, the api dev server running on the right">
       <div class="side">
-        <div class="lights"><i></i><i></i><i></i></div>
-        <div class="search">Search sessions</div>
+        <div class="lights"><i></i><i></i><i></i><svg class="i"><use href="#i-sidebar"/></svg><svg class="i"><use href="#i-ports"/></svg><span class="ico"><svg class="i"><use href="#i-book"/></svg><b class="count">4</b></span></div>
+        <div class="search"><svg class="i"><use href="#i-search"/></svg><span>Search sessions…</span><svg class="i"><use href="#i-plus"/></svg><svg class="i"><use href="#i-folder"/></svg></div>
         <div class="group">tester@mac ~</div>
-        <div class="row"><span class="dot idle"></span>scratch</div>
+        <div class="row"><span class="ico"><svg class="i"><use href="#i-shell"/></svg></span>scratch</div>
+        <div class="row"><span class="ico"><svg class="i blue"><use href="#i-remote"/></svg></span>staging</div>
         <div class="group">app-api</div>
-        <div class="row sel"><span class="dot"></span>api<small>:3000</small></div>
-        <div class="row"><span class="dot idle"></span>worker</div>
+        <div class="row sel"><span class="ico"><svg class="i green"><use href="#i-run"/></svg></span>api</div>
+        <div class="row"><span class="ico"><svg class="i teal"><use href="#i-tunnel"/></svg></span>tunnel</div>
+        <div class="row"><span class="ico"><svg class="i green"><use href="#i-run"/></svg></span>worker</div>
         <div class="group">app-web</div>
-        <div class="row"><span class="dot"></span>web<small>:5173</small></div>
-        <div class="row"><span class="dot fail"></span>tests</div>
+        <div class="row"><span class="ico"><svg class="i"><use href="#i-shell"/></svg><b class="fail">!</b></span>tests</div>
+        <div class="row"><span class="ico"><svg class="i green"><use href="#i-run"/></svg></span>web<small>144MB</small></div>
+        <div class="settings"><svg class="i"><use href="#i-gear"/></svg>Settings</div>
       </div>
-      <div class="term">
-<span class="p">~/Projects/app-api %</span> pnpm dev<br>
-<span class="dim">&gt; tsx watch src/index.ts</span><br>
-<span class="ok">listening on :3000</span><br>
-<br>
-<span class="dim">──── iMux quit · Mac slept · iMux reopened 2 h later ────</span><br>
-<br>
-<span class="dim">[tsx] change in src/routes.ts, restarting…</span><br>
-<span class="ok">listening on :3000</span><br>
-<span class="cursor"></span>
+      <div class="main">
+        <div class="bar"><svg class="i green"><use href="#i-run"/></svg><strong>api</strong><span class="find"><svg class="i"><use href="#i-search"/></svg>Search terminal</span><span class="hist">Command History<svg class="i"><use href="#i-down"/></svg></span><span class="meta">1,482 lines · <em>16MB</em></span><svg class="i"><use href="#i-close"/></svg></div>
+        <div class="path"><svg class="i"><use href="#i-folder"/></svg>~/Projects/app-api<em>0:node</em></div>
+<pre class="term"><span class="band"><span class="dim">app-api</span> <span class="ok">%</span> <b>pnpm dev</b></span>
+<span class="dim">&gt; tsx watch src/index.ts</span>
+
+<span class="ok">✓</span> API listening on <span class="url">http://localhost:3000</span>
+<span class="dim">14:01:52</span>  GET /api/projects <span class="ok">200</span> <span class="dim">in 8ms</span>
+<span class="dim">14:01:58</span>  POST /api/tasks <span class="ok">201</span> <span class="dim">in 22ms</span>
+<span class="dim">14:26:07</span>  GET /api/health <span class="ok">200</span> <span class="dim">in 1ms</span>
+<span class="dim">14:51:33</span>  GET /api/health <span class="ok">200</span> <span class="dim">in 1ms</span>
+<span class="dim">15:16:20</span>  GET /api/health <span class="ok">200</span> <span class="dim">in 1ms</span>
+<span class="dim">15:42:46</span>  GET /api/health <span class="ok">200</span> <span class="dim">in 1ms</span>
+<span class="dim">15:58:12</span>  <span class="info">[tsx]</span> change in src/routes.ts, restarting…
+<span class="ok">✓</span> API listening on <span class="url">http://localhost:3000</span>
+<span class="dim">16:10:31</span>  GET /api/tasks?open=1 <span class="ok">200</span> <span class="dim">in 14ms</span>
+<span class="dim">16:10:33</span>  PATCH /api/tasks/42 <span class="ok">200</span> <span class="dim">in 11ms</span>
+<span class="cursor"></span></pre>
       </div>
     </div>
+    <p class="window-note">iMux was closed from 14:02 to 16:10. The <b>api</b> session kept logging the whole time.</p>
   </div>
 </div>
 
