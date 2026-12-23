@@ -124,6 +124,23 @@ section { padding: 72px 0; }
 section h2 { font-size: 30px; letter-spacing: -.4px; margin: 0 0 10px; text-align: center; }
 section .sub { color: var(--muted); text-align: center; max-width: 640px; margin: 0 auto 40px; }
 
+/* Agent hand-off: the session's right-click menu next to an agent conversation */
+.handoff { display: grid; grid-template-columns: 330px minmax(0, 1fr); gap: 18px; margin-bottom: 18px; }
+.handoff .window { display: block; margin: 0; max-width: none; box-shadow: none; }
+.pick { position: relative; min-height: 262px; padding: 12px 0; background: #212125; }
+.menu { position: absolute; top: 56px; left: 92px; right: 14px; padding: 5px; border: 1px solid rgba(255,255,255,.14); border-radius: 9px; background: #3a3a3f; box-shadow: 0 14px 34px rgba(0,0,0,.5); font-size: 13px; }
+.menu span { display: block; padding: 4px 10px; border-radius: 5px; white-space: nowrap; }
+.menu .on { background: #0a6cff; color: #fff; }
+.menu .kill { color: #ff6961; }
+.menu hr { margin: 5px 10px; border: 0; border-top: 1px solid rgba(255,255,255,.14); }
+.chat { padding: 18px 20px; font-size: 14.5px; }
+.chat p { margin: 0 0 14px; }
+.chat p:last-child { margin: 0; }
+.chat b { display: block; color: rgba(255,255,255,.5); font-size: 12px; font-weight: 600; }
+.chat mark { padding: 1px 6px; border-radius: 5px; background: rgba(63,155,255,.2); color: #8cc4ff; font: .9em var(--mono); white-space: nowrap; }
+.chat code { display: block; margin-top: 4px; color: #30d158; font-size: 12.5px; overflow-wrap: anywhere; }
+#how + section { padding-top: 0; }
+
 .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
 .step { background: var(--bg-2); border: 1px solid var(--line); border-radius: 12px; padding: 22px; }
 .step .n { font-family: var(--mono); color: var(--blue-2); font-size: 13px; }
@@ -152,6 +169,6 @@ footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wr
   .side, .bar .find, .bar .hist { display: none; }
   .bar .meta { margin-left: auto; }
   .window .term { font-size: 11px; }
-  .steps, .grid, .install { grid-template-columns: 1fr; }
+  .handoff, .steps, .grid, .install { grid-template-columns: 1fr; }
   .nav-links a.hide-sm { display: none; }
 }

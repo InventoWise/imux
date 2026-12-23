@@ -106,6 +106,32 @@
   </div>
 </section>
 
+<section id="agents">
+  <div class="wrap">
+    <h2>Hand a terminal to your coding agent</h2>
+    <p class="sub">Right-click a session, copy its tmux ID and paste it to Codex, Claude Code or any agent that can run shell commands. It works in that terminal directly, and you see every line.</p>
+    <div class="handoff" role="img" aria-label="Illustration: copying a session's tmux ID in iMux and pasting it to a coding agent">
+      <div class="window pick">
+        <div class="row sel"><span class="ico"><svg class="i green"><use href="#i-run"/></svg></span>api</div>
+        <div class="row"><span class="ico"><svg class="i teal"><use href="#i-tunnel"/></svg></span>tunnel</div>
+        <div class="row"><span class="ico"><svg class="i green"><use href="#i-run"/></svg></span>worker</div>
+        <div class="menu"><span>Rename…</span><span>Stop node (Ctrl-C)</span><hr><span class="on">Copy tmux api ($8)</span><hr><span class="kill">Kill Session…</span></div>
+      </div>
+      <div class="window chat">
+        <p><b>You</b>POST /api/tasks returns 500 in <mark>tmux api ($8)</mark>. Check the log, fix it and restart.</p>
+        <p><b>Agent</b>Read the terminal<code>tmux capture-pane -p -t '$8:'</code></p>
+        <p><b>Agent</b>Restart the server<code>tmux send-keys -t '$8:' C-c</code><code>tmux send-keys -t '$8:' 'pnpm dev' Enter</code></p>
+        <p><b>Agent</b>The dev server is running again in the same terminal.</p>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>Give it its own terminal</h3><p>Create a session for the agent, copy the ID, and it has a place to run servers, tests and builds.</p></div>
+      <div class="step"><h3>Step in any time</h3><p>It is the same terminal for both of you. Scroll back, type, or press Ctrl-C.</p></div>
+      <div class="step"><h3>Nothing to set up</h3><p>No plugin or API key. The agent uses ordinary tmux commands, and the ID stays the same when you rename the session.</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="features">
   <div class="wrap">
     <h2>Built for people who run a lot of things</h2>

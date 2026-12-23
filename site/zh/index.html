@@ -106,6 +106,32 @@
   </div>
 </section>
 
+<section id="agents">
+  <div class="wrap">
+    <h2>把终端交给你的编程 agent</h2>
+    <p class="sub">右键会话，复制它的 tmux ID，粘贴给 Codex、Claude Code 或任何能执行 shell 命令的 agent。它直接在这个终端里操作，每一行你都看得到。</p>
+    <div class="handoff" role="img" aria-label="示意图：在 iMux 里复制会话的 tmux ID，粘贴给编程 agent">
+      <div class="window pick">
+        <div class="row sel"><span class="ico"><svg class="i green"><use href="#i-run"/></svg></span>api</div>
+        <div class="row"><span class="ico"><svg class="i teal"><use href="#i-tunnel"/></svg></span>tunnel</div>
+        <div class="row"><span class="ico"><svg class="i green"><use href="#i-run"/></svg></span>worker</div>
+        <div class="menu"><span>重命名…</span><span>停止 node（Ctrl-C）</span><hr><span class="on">拷贝 tmux api ($8)</span><hr><span class="kill">终止会话…</span></div>
+      </div>
+      <div class="window chat">
+        <p><b>你</b>POST /api/tasks 返回 500，在 <mark>tmux api ($8)</mark> 里。看下日志，修好后重启。</p>
+        <p><b>Agent</b>读取终端输出<code>tmux capture-pane -p -t '$8:'</code></p>
+        <p><b>Agent</b>重启服务<code>tmux send-keys -t '$8:' C-c</code><code>tmux send-keys -t '$8:' 'pnpm dev' Enter</code></p>
+        <p><b>Agent</b>开发服务器已在原来的终端里重新跑起来。</p>
+      </div>
+    </div>
+    <div class="steps">
+      <div class="step"><h3>给它一个专属终端</h3><p>为 agent 新建一个会话，复制 ID 给它，服务、测试、构建都在里面跑。</p></div>
+      <div class="step"><h3>随时可以接手</h3><p>你和 agent 用的是同一个终端，可以往回翻、直接输入，或按 Ctrl-C 打断。</p></div>
+      <div class="step"><h3>不用额外配置</h3><p>不装插件，也不用 API key。agent 用的就是普通 tmux 命令；会话改名后 ID 也不变。</p></div>
+    </div>
+  </div>
+</section>
+
 <section id="features">
   <div class="wrap">
     <h2>为同时跑很多东西的人做的</h2>
