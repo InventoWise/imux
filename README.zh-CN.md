@@ -69,7 +69,7 @@ iMux 是 tmux 的图形前端，通过 tmux **控制模式**（`tmux -CC`）连�
 <td width="50%" valign="top">
 <img src="docs/images/zh/mouse.png" alt="鼠标用起来和别的 Mac 应用一样">
 <h4>鼠标用起来和别的 Mac 应用一样</h4>
-选中文字就已经复制；⌘ 点击打开链接；<kbd>⌘F</kbd> 查找时所有匹配一起高亮；点一下正在输入的命令，光标就移过去。
+选中文字就已经复制；⌘ 点击打开链接；<kbd>⌘F</kbd> 查找时所有匹配一起高亮；点一下正在输入的命令，光标就移过去（需开启可选的 shell 钩子）。
 </td>
 </tr>
 </table>

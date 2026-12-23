@@ -69,7 +69,7 @@ Click the path above the terminal. Search, sort, show hidden files, send the ter
 <td width="50%" valign="top">
 <img src="docs/images/en/mouse.png" alt="Use the mouse like in any Mac app">
 <h4>Use the mouse like in any Mac app</h4>
-Selecting text copies it. ⌘-click opens links, <kbd>⌘F</kbd> highlights every match, and clicking in the command you are typing moves the cursor.
+Selecting text copies it. ⌘-click opens links, <kbd>⌘F</kbd> highlights every match, and clicking in the command you are typing moves the cursor (with the optional shell hook).
 </td>
 </tr>
 </table>
